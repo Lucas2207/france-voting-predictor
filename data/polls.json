@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-29T14:53+01:00",
+ "fetched": "2026-11-30T17:24+01:00",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
  "polls": [
   {
@@ -1622,6 +1622,32 @@
    },
    "scenarios": 1,
    "scenarios_used": 1
+  },
+  {
+   "pollster": "Cluster 17",
+   "end_date": "2026-11-26",
+   "sample": 1534,
+   "url": "https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 20.0,
+    "Fabien Roussel": 2.0,
+    "Marine Tondelier": 2.0,
+    "Raphaël Glucksmann": 9.0,
+    "Gabriel Attal": 2.5,
+    "Édouard Philippe": 8.0,
+    "Dominique de Villepin": 3.0,
+    "Bruno Retailleau": 5.0,
+    "David Lisnard": 10.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 28.5,
+    "Éric Zemmour": 2.0,
+    "Teddy Riner": 2.0,
+    "Natacha Polony": 2.0,
+    "François Asselineau": 1.5
+   },
+   "scenarios": 5,
+   "scenarios_used": 1
   }
  ],
  "notes": [
@@ -1634,7 +1660,7 @@
   },
   {
    "date": "2026-11-20",
-   "text": "Dominique de Villepin, président de La France Humaniste, officialise sa candidature (20/11/2026).",
+   "text": "Dominique de Villepin, président de La France humaniste, officialise sa candidature (20/11/2026).",
    "sources": []
   },
   {
@@ -1718,11 +1744,6 @@
    ]
   },
   {
-   "date": "2026-10-11",
-   "text": "Le Front Populaire 2027 annonce l'organisation d'une primaire prévue le 11/10/2026 (15/11/2025).",
-   "sources": []
-  },
-  {
    "date": null,
    "text": "Marine Tondelier annonce sa candidature à l'élection présidentielle de 2027 dans le cadre d'une primaire à gauche (22 octobre 2025).",
    "sources": [
@@ -1756,11 +1777,6 @@
    "sources": [
     "https://www.franceinfo.fr/politique/gouvernement-de-francois-bayrou/direct-francois-bayrou-affronte-un-vote-de-confiance-a-l-assemblee-nationale-la-chute-du-gouvernement-parait-ineluctable_7478794.html"
    ]
-  },
-  {
-   "date": "2025-07-02",
-   "text": "L'Après, Debout !, Les Écologistes, Génération.s et le Parti socialiste lancent le Front populaire 2027 (02/07/2025).",
-   "sources": []
   },
   {
    "date": null,
