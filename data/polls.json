@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-01T13:27+01:00",
+ "fetched": "2026-12-02T00:19+01:00",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
  "polls": [
   {
@@ -1504,7 +1504,7 @@
   {
    "pollster": "Elabe",
    "end_date": "2026-11-13",
-   "sample": 1050,
+   "sample": 1500,
    "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
@@ -1554,7 +1554,7 @@
   {
    "pollster": "YouGov",
    "end_date": "2026-11-17",
-   "sample": 626,
+   "sample": 952,
    "url": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
@@ -1627,7 +1627,7 @@
    "pollster": "Cluster 17",
    "end_date": "2026-11-26",
    "sample": 1534,
-   "url": "https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf",
+   "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 20.0,
@@ -1647,6 +1647,32 @@
     "François Asselineau": 1.5
    },
    "scenarios": 5,
+   "scenarios_used": 1
+  },
+  {
+   "pollster": "Ifop",
+   "end_date": "2026-11-30",
+   "sample": 1694,
+   "url": "https://www.sudradio.fr/sud-radio/exclusif-presidentielle-2027-lisnard-au-second-tour-en-cas-de-candidature-unique-droite-centre",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 17.0,
+    "Fabien Roussel": 1.5,
+    "Marine Tondelier": 2.0,
+    "Raphaël Glucksmann": 8.0,
+    "Gabriel Attal": 3.0,
+    "Édouard Philippe": 8.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 3.0,
+    "David Lisnard": 15.0,
+    "Nicolas Dupont-Aignan": 1.5,
+    "Marine Le Pen": 34.0,
+    "Éric Zemmour": 2.0,
+    "Karim Bouamrane": 0.0,
+    "Natacha Polony": 1.0,
+    "Teddy Riner": 1.5
+   },
+   "scenarios": 7,
    "scenarios_used": 1
   }
  ],

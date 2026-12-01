@@ -1,6 +1,6 @@
 {
- "last_updated": "2026-12-01 13:31",
- "today": "2026-12-01",
+ "last_updated": "2026-12-02 00:23",
+ "today": "2026-12-02",
  "candidates": [
   {
    "id": "lepen",
@@ -239,173 +239,173 @@
  "projection": [
   {
    "id": "lepen",
-   "poll_avg": 30.6,
-   "poll_lo": 26.8,
-   "poll_hi": 34.4,
+   "poll_avg": 31.3,
+   "poll_lo": 26.7,
+   "poll_hi": 35.8,
    "n_polls": 7,
-   "change_7d": -0.2,
+   "change_7d": 0.5,
    "media": {
-    "articles_7d": 294,
-    "share_7d": 0.173,
+    "articles_7d": 287,
+    "share_7d": 0.178,
     "adjustment": 0.0,
     "status": "ok"
    },
-   "projected": 30.6,
-   "projected_lo": 26.8,
-   "projected_hi": 34.4
+   "projected": 31.3,
+   "projected_lo": 26.7,
+   "projected_hi": 35.8
   },
   {
    "id": "melenchon",
-   "poll_avg": 18.0,
+   "poll_avg": 17.8,
    "poll_lo": 15.0,
-   "poll_hi": 20.9,
+   "poll_hi": 20.6,
    "n_polls": 7,
-   "change_7d": 0.4,
+   "change_7d": 0.3,
    "media": {
-    "articles_7d": 219,
-    "share_7d": 0.129,
+    "articles_7d": 223,
+    "share_7d": 0.139,
     "adjustment": 0.0,
     "status": "ok"
    },
-   "projected": 18.0,
+   "projected": 17.8,
    "projected_lo": 15.0,
-   "projected_hi": 20.9
+   "projected_hi": 20.6
   },
   {
    "id": "lisnard",
-   "poll_avg": 9.8,
-   "poll_lo": 6.7,
-   "poll_hi": 12.9,
+   "poll_avg": 11.3,
+   "poll_lo": 6.4,
+   "poll_hi": 16.1,
    "n_polls": 7,
-   "change_7d": 0.6,
+   "change_7d": 2.1,
    "media": {
-    "articles_7d": 338,
-    "share_7d": 0.199,
+    "articles_7d": 298,
+    "share_7d": 0.185,
     "adjustment": 0.0,
     "status": "ok"
    },
-   "projected": 9.8,
-   "projected_lo": 6.7,
-   "projected_hi": 12.9
+   "projected": 11.3,
+   "projected_lo": 6.4,
+   "projected_hi": 16.1
   },
   {
    "id": "glucksmann",
-   "poll_avg": 9.5,
-   "poll_lo": 7.3,
-   "poll_hi": 11.6,
+   "poll_avg": 9.3,
+   "poll_lo": 7.0,
+   "poll_hi": 11.5,
    "n_polls": 7,
-   "change_7d": -0.1,
+   "change_7d": -0.3,
    "media": {
-    "articles_7d": 107,
-    "share_7d": 0.063,
+    "articles_7d": 118,
+    "share_7d": 0.073,
     "adjustment": 0.0,
     "status": "ok"
    },
-   "projected": 9.5,
-   "projected_lo": 7.3,
-   "projected_hi": 11.6
+   "projected": 9.3,
+   "projected_lo": 7.0,
+   "projected_hi": 11.5
   },
   {
    "id": "philippe",
-   "poll_avg": 8.6,
+   "poll_avg": 8.3,
    "poll_lo": 6.7,
-   "poll_hi": 10.6,
+   "poll_hi": 9.9,
    "n_polls": 7,
-   "change_7d": -0.8,
+   "change_7d": -1.0,
    "media": {
-    "articles_7d": 180,
-    "share_7d": 0.106,
+    "articles_7d": 166,
+    "share_7d": 0.103,
     "adjustment": 0.0,
     "status": "ok"
    },
-   "projected": 8.6,
+   "projected": 8.3,
    "projected_lo": 6.7,
-   "projected_hi": 10.6
+   "projected_hi": 9.9
   },
   {
    "id": "retailleau",
-   "poll_avg": 4.6,
-   "poll_lo": 3.3,
-   "poll_hi": 5.9,
-   "n_polls": 7,
-   "change_7d": 0.1,
-   "media": {
-    "articles_7d": 79,
-    "share_7d": 0.046,
-    "adjustment": 0.0,
-    "status": "ok"
-   },
-   "projected": 4.6,
-   "projected_lo": 3.3,
-   "projected_hi": 5.9
-  },
-  {
-   "id": "attal",
-   "poll_avg": 3.8,
-   "poll_lo": 1.6,
+   "poll_avg": 4.3,
+   "poll_lo": 2.4,
    "poll_hi": 6.1,
    "n_polls": 7,
-   "change_7d": -0.4,
+   "change_7d": -0.3,
    "media": {
-    "articles_7d": 81,
-    "share_7d": 0.048,
+    "articles_7d": 87,
+    "share_7d": 0.054,
     "adjustment": 0.0,
     "status": "ok"
    },
-   "projected": 3.8,
-   "projected_lo": 1.6,
+   "projected": 4.3,
+   "projected_lo": 2.4,
    "projected_hi": 6.1
   },
   {
-   "id": "riner",
-   "poll_avg": 3.0,
-   "poll_lo": 0.9,
-   "poll_hi": 5.2,
+   "id": "attal",
+   "poll_avg": 3.6,
+   "poll_lo": 1.5,
+   "poll_hi": 5.7,
    "n_polls": 7,
-   "change_7d": -0.8,
+   "change_7d": -0.6,
    "media": {
-    "articles_7d": 193,
-    "share_7d": 0.114,
+    "articles_7d": 82,
+    "share_7d": 0.051,
     "adjustment": 0.0,
     "status": "ok"
    },
-   "projected": 3.0,
-   "projected_lo": 0.9,
-   "projected_hi": 5.2
+   "projected": 3.6,
+   "projected_lo": 1.5,
+   "projected_hi": 5.7
   },
   {
    "id": "zemmour",
-   "poll_avg": 2.8,
-   "poll_lo": 1.6,
-   "poll_hi": 4.0,
+   "poll_avg": 2.6,
+   "poll_lo": 1.3,
+   "poll_hi": 3.9,
    "n_polls": 7,
-   "change_7d": -0.2,
+   "change_7d": -0.4,
    "media": {
-    "articles_7d": 71,
-    "share_7d": 0.042,
+    "articles_7d": 63,
+    "share_7d": 0.039,
     "adjustment": 0.0,
     "status": "ok"
    },
-   "projected": 2.8,
-   "projected_lo": 1.6,
-   "projected_hi": 4.0
+   "projected": 2.6,
+   "projected_lo": 1.3,
+   "projected_hi": 3.9
+  },
+  {
+   "id": "riner",
+   "poll_avg": 2.6,
+   "poll_lo": 0.3,
+   "poll_hi": 4.8,
+   "n_polls": 7,
+   "change_7d": -1.2,
+   "media": {
+    "articles_7d": 169,
+    "share_7d": 0.105,
+    "adjustment": 0.0,
+    "status": "ok"
+   },
+   "projected": 2.6,
+   "projected_lo": 0.3,
+   "projected_hi": 4.8
   },
   {
    "id": "villepin",
-   "poll_avg": 2.0,
-   "poll_lo": 0.7,
-   "poll_hi": 3.3,
+   "poll_avg": 2.1,
+   "poll_lo": 0.9,
+   "poll_hi": 3.2,
    "n_polls": 6,
-   "change_7d": 0.4,
+   "change_7d": 0.5,
    "media": {
-    "articles_7d": 38,
-    "share_7d": 0.022,
+    "articles_7d": 14,
+    "share_7d": 0.009,
     "adjustment": 0.0,
     "status": "ok"
    },
-   "projected": 2.0,
-   "projected_lo": 0.7,
-   "projected_hi": 3.3
+   "projected": 2.1,
+   "projected_lo": 0.9,
+   "projected_hi": 3.2
   },
   {
    "id": "ruffin",
@@ -415,8 +415,8 @@
    "n_polls": 2,
    "change_7d": 0.0,
    "media": {
-    "articles_7d": 12,
-    "share_7d": 0.007,
+    "articles_7d": 8,
+    "share_7d": 0.005,
     "adjustment": 0.0,
     "status": "ok"
    },
@@ -425,31 +425,14 @@
    "projected_hi": 2.8
   },
   {
-   "id": "roussel",
-   "poll_avg": 1.7,
-   "poll_lo": 0.7,
-   "poll_hi": 2.7,
-   "n_polls": 7,
-   "change_7d": 0.3,
-   "media": {
-    "articles_7d": 57,
-    "share_7d": 0.034,
-    "adjustment": 0.0,
-    "status": "ok"
-   },
-   "projected": 1.7,
-   "projected_lo": 0.7,
-   "projected_hi": 2.7
-  },
-  {
    "id": "dupontaignan",
    "poll_avg": 1.7,
    "poll_lo": 0.7,
    "poll_hi": 2.7,
    "n_polls": 7,
-   "change_7d": 0.1,
+   "change_7d": 0.0,
    "media": {
-    "articles_7d": 12,
+    "articles_7d": 11,
     "share_7d": 0.007,
     "adjustment": 0.0,
     "status": "ok"
@@ -459,21 +442,38 @@
    "projected_hi": 2.7
   },
   {
-   "id": "polony",
-   "poll_avg": 1.7,
-   "poll_lo": 0.7,
-   "poll_hi": 2.8,
-   "n_polls": 4,
+   "id": "roussel",
+   "poll_avg": 1.6,
+   "poll_lo": 0.6,
+   "poll_hi": 2.6,
+   "n_polls": 7,
    "change_7d": 0.1,
    "media": {
-    "articles_7d": 13,
-    "share_7d": 0.008,
+    "articles_7d": 64,
+    "share_7d": 0.04,
     "adjustment": 0.0,
     "status": "ok"
    },
-   "projected": 1.7,
-   "projected_lo": 0.7,
-   "projected_hi": 2.8
+   "projected": 1.6,
+   "projected_lo": 0.6,
+   "projected_hi": 2.6
+  },
+  {
+   "id": "polony",
+   "poll_avg": 1.6,
+   "poll_lo": 0.5,
+   "poll_hi": 2.7,
+   "n_polls": 4,
+   "change_7d": 0.1,
+   "media": {
+    "articles_7d": 12,
+    "share_7d": 0.007,
+    "adjustment": 0.0,
+    "status": "ok"
+   },
+   "projected": 1.6,
+   "projected_lo": 0.5,
+   "projected_hi": 2.7
   },
   {
    "id": "arthaud",
@@ -483,7 +483,7 @@
    "n_polls": 7,
    "change_7d": 0.0,
    "media": {
-    "articles_7d": 6,
+    "articles_7d": 7,
     "share_7d": 0.004,
     "adjustment": 0.0,
     "status": "trop_peu_articles"
@@ -494,83 +494,6 @@
   }
  ],
  "history": [
-  {
-   "date": "2026-06-04",
-   "polls": {
-    "lepen": {
-     "mean": 31.8,
-     "lo": 30.2,
-     "hi": 33.4,
-     "n_polls": 3
-    },
-    "melenchon": {
-     "mean": 14.1,
-     "lo": 11.8,
-     "hi": 16.3,
-     "n_polls": 4
-    },
-    "philippe": {
-     "mean": 16.8,
-     "lo": 14.1,
-     "hi": 19.5,
-     "n_polls": 4
-    },
-    "glucksmann": {
-     "mean": 11.0,
-     "lo": 9.3,
-     "hi": 12.8,
-     "n_polls": 4
-    },
-    "attal": {
-     "mean": 13.0,
-     "lo": 9.9,
-     "hi": 16.0,
-     "n_polls": 3
-    },
-    "zemmour": {
-     "mean": 4.8,
-     "lo": 2.7,
-     "hi": 6.8,
-     "n_polls": 4
-    },
-    "retailleau": {
-     "mean": 9.3,
-     "lo": 8.3,
-     "hi": 10.3,
-     "n_polls": 4
-    },
-    "roussel": {
-     "mean": 3.3,
-     "lo": 2.3,
-     "hi": 4.3,
-     "n_polls": 4
-    },
-    "dupontaignan": {
-     "mean": 1.9,
-     "lo": 0.9,
-     "hi": 2.9,
-     "n_polls": 4
-    },
-    "arthaud": {
-     "mean": 0.8,
-     "lo": 0,
-     "hi": 1.8,
-     "n_polls": 4
-    },
-    "ruffin": {
-     "mean": 3.0,
-     "lo": 2.0,
-     "hi": 4.0,
-     "n_polls": 1
-    },
-    "villepin": {
-     "mean": 2.6,
-     "lo": 1.6,
-     "hi": 3.6,
-     "n_polls": 1
-    }
-   }
-  },
   {
    "date": "2026-06-05",
    "polls": {
@@ -13532,31 +13455,31 @@
     "lepen": {
      "mean": 32.5,
      "lo": 25.9,
-     "hi": 39.2,
+     "hi": 39.0,
      "n_polls": 7
     },
     "melenchon": {
      "mean": 17.4,
-     "lo": 14.5,
-     "hi": 20.3,
+     "lo": 14.6,
+     "hi": 20.2,
      "n_polls": 7
     },
     "philippe": {
      "mean": 11.8,
      "lo": 4.8,
-     "hi": 18.9,
+     "hi": 18.7,
      "n_polls": 7
     },
     "glucksmann": {
      "mean": 11.4,
-     "lo": 6.5,
-     "hi": 16.3,
+     "lo": 6.6,
+     "hi": 16.2,
      "n_polls": 7
     },
     "attal": {
-     "mean": 6.0,
+     "mean": 5.9,
      "lo": 0,
-     "hi": 13.0,
+     "hi": 12.9,
      "n_polls": 7
     },
     "zemmour": {
@@ -13566,21 +13489,21 @@
      "n_polls": 7
     },
     "retailleau": {
-     "mean": 6.6,
+     "mean": 6.5,
      "lo": 0,
-     "hi": 13.3,
+     "hi": 13.2,
      "n_polls": 7
     },
     "lisnard": {
      "mean": 9.1,
      "lo": 4.3,
-     "hi": 14.0,
+     "hi": 13.8,
      "n_polls": 7
     },
     "roussel": {
      "mean": 1.8,
      "lo": 0.6,
-     "hi": 3.1,
+     "hi": 3.0,
      "n_polls": 7
     },
     "dupontaignan": {
@@ -13614,9 +13537,9 @@
      "n_polls": 5
     },
     "riner": {
-     "mean": 3.5,
-     "lo": 1.3,
-     "hi": 5.7,
+     "mean": 3.6,
+     "lo": 1.4,
+     "hi": 5.8,
      "n_polls": 3
     }
    }
@@ -13627,31 +13550,31 @@
     "lepen": {
      "mean": 32.5,
      "lo": 25.9,
-     "hi": 39.2,
+     "hi": 39.0,
      "n_polls": 7
     },
     "melenchon": {
      "mean": 17.4,
-     "lo": 14.5,
-     "hi": 20.3,
+     "lo": 14.6,
+     "hi": 20.2,
      "n_polls": 7
     },
     "philippe": {
      "mean": 11.8,
      "lo": 4.8,
-     "hi": 18.9,
+     "hi": 18.7,
      "n_polls": 7
     },
     "glucksmann": {
      "mean": 11.4,
-     "lo": 6.5,
-     "hi": 16.3,
+     "lo": 6.6,
+     "hi": 16.2,
      "n_polls": 7
     },
     "attal": {
-     "mean": 6.0,
+     "mean": 5.9,
      "lo": 0,
-     "hi": 13.0,
+     "hi": 12.9,
      "n_polls": 7
     },
     "zemmour": {
@@ -13661,21 +13584,21 @@
      "n_polls": 7
     },
     "retailleau": {
-     "mean": 6.6,
+     "mean": 6.5,
      "lo": 0,
-     "hi": 13.3,
+     "hi": 13.2,
      "n_polls": 7
     },
     "lisnard": {
      "mean": 9.1,
      "lo": 4.3,
-     "hi": 14.0,
+     "hi": 13.8,
      "n_polls": 7
     },
     "roussel": {
      "mean": 1.8,
      "lo": 0.6,
-     "hi": 3.1,
+     "hi": 3.0,
      "n_polls": 7
     },
     "dupontaignan": {
@@ -13709,9 +13632,9 @@
      "n_polls": 5
     },
     "riner": {
-     "mean": 3.5,
-     "lo": 1.3,
-     "hi": 5.7,
+     "mean": 3.6,
+     "lo": 1.4,
+     "hi": 5.8,
      "n_polls": 3
     }
    }
@@ -13720,57 +13643,57 @@
    "date": "2026-11-15",
    "polls": {
     "lepen": {
-     "mean": 32.4,
+     "mean": 32.3,
      "lo": 25.7,
-     "hi": 39.1,
+     "hi": 39.0,
      "n_polls": 6
     },
     "melenchon": {
      "mean": 17.6,
      "lo": 15.4,
-     "hi": 19.9,
+     "hi": 19.8,
      "n_polls": 6
     },
     "philippe": {
-     "mean": 12.0,
+     "mean": 11.9,
      "lo": 5.0,
-     "hi": 19.1,
+     "hi": 18.9,
      "n_polls": 6
     },
     "glucksmann": {
      "mean": 11.4,
      "lo": 6.4,
-     "hi": 16.4,
+     "hi": 16.3,
      "n_polls": 6
     },
     "attal": {
      "mean": 5.9,
      "lo": 0,
-     "hi": 13.2,
+     "hi": 13.0,
      "n_polls": 6
     },
     "zemmour": {
-     "mean": 3.2,
+     "mean": 3.1,
      "lo": 1.4,
      "hi": 4.9,
      "n_polls": 6
     },
     "retailleau": {
-     "mean": 6.7,
+     "mean": 6.6,
      "lo": 0,
-     "hi": 13.5,
+     "hi": 13.3,
      "n_polls": 6
     },
     "lisnard": {
-     "mean": 9.4,
+     "mean": 9.3,
      "lo": 4.9,
-     "hi": 13.8,
+     "hi": 13.7,
      "n_polls": 6
     },
     "roussel": {
      "mean": 1.8,
      "lo": 0.5,
-     "hi": 3.1,
+     "hi": 3.0,
      "n_polls": 6
     },
     "dupontaignan": {
@@ -13804,9 +13727,9 @@
      "n_polls": 4
     },
     "riner": {
-     "mean": 3.5,
-     "lo": 1.3,
-     "hi": 5.7,
+     "mean": 3.6,
+     "lo": 1.4,
+     "hi": 5.8,
      "n_polls": 3
     }
    }
@@ -13817,7 +13740,7 @@
     "lepen": {
      "mean": 31.5,
      "lo": 26.8,
-     "hi": 36.3,
+     "hi": 36.2,
      "n_polls": 6
     },
     "melenchon": {
@@ -13827,21 +13750,21 @@
      "n_polls": 6
     },
     "philippe": {
-     "mean": 10.5,
+     "mean": 10.4,
      "lo": 7.2,
-     "hi": 13.7,
+     "hi": 13.6,
      "n_polls": 6
     },
     "glucksmann": {
      "mean": 9.8,
-     "lo": 6.3,
+     "lo": 6.4,
      "hi": 13.3,
      "n_polls": 6
     },
     "attal": {
      "mean": 4.5,
-     "lo": 1.0,
-     "hi": 8.0,
+     "lo": 1.1,
+     "hi": 7.9,
      "n_polls": 6
     },
     "zemmour": {
@@ -13851,9 +13774,9 @@
      "n_polls": 6
     },
     "retailleau": {
-     "mean": 4.9,
+     "mean": 4.8,
      "lo": 2.6,
-     "hi": 7.2,
+     "hi": 7.1,
      "n_polls": 6
     },
     "lisnard": {
@@ -13887,7 +13810,7 @@
      "n_polls": 2
     },
     "polony": {
-     "mean": 1.6,
+     "mean": 1.5,
      "lo": 0.3,
      "hi": 2.8,
      "n_polls": 3
@@ -13901,7 +13824,7 @@
     "riner": {
      "mean": 3.7,
      "lo": 1.9,
-     "hi": 5.5,
+     "hi": 5.6,
      "n_polls": 4
     }
    }
@@ -13911,38 +13834,38 @@
    "polls": {
     "lepen": {
      "mean": 31.6,
-     "lo": 27.2,
-     "hi": 36.0,
+     "lo": 27.3,
+     "hi": 35.9,
      "n_polls": 7
     },
     "melenchon": {
      "mean": 17.4,
-     "lo": 15.3,
+     "lo": 15.4,
      "hi": 19.4,
      "n_polls": 7
     },
     "philippe": {
-     "mean": 10.0,
-     "lo": 6.1,
-     "hi": 13.8,
+     "mean": 9.9,
+     "lo": 6.0,
+     "hi": 13.7,
      "n_polls": 7
     },
     "glucksmann": {
      "mean": 9.7,
-     "lo": 6.4,
-     "hi": 13.0,
+     "lo": 6.5,
+     "hi": 12.9,
      "n_polls": 7
     },
     "attal": {
      "mean": 4.4,
-     "lo": 1.2,
-     "hi": 7.7,
+     "lo": 1.3,
+     "hi": 7.6,
      "n_polls": 7
     },
     "zemmour": {
      "mean": 2.9,
      "lo": 1.8,
-     "hi": 4.1,
+     "hi": 4.0,
      "n_polls": 7
     },
     "retailleau": {
@@ -13953,7 +13876,7 @@
     },
     "lisnard": {
      "mean": 8.4,
-     "lo": 6.8,
+     "lo": 6.9,
      "hi": 10.0,
      "n_polls": 7
     },
@@ -13982,7 +13905,7 @@
      "n_polls": 2
     },
     "polony": {
-     "mean": 1.6,
+     "mean": 1.5,
      "lo": 0.3,
      "hi": 2.8,
      "n_polls": 3
@@ -14006,38 +13929,38 @@
    "polls": {
     "lepen": {
      "mean": 31.6,
-     "lo": 27.2,
-     "hi": 36.0,
+     "lo": 27.3,
+     "hi": 35.9,
      "n_polls": 7
     },
     "melenchon": {
      "mean": 17.4,
-     "lo": 15.3,
+     "lo": 15.4,
      "hi": 19.4,
      "n_polls": 7
     },
     "philippe": {
-     "mean": 10.0,
-     "lo": 6.1,
-     "hi": 13.8,
+     "mean": 9.9,
+     "lo": 6.0,
+     "hi": 13.7,
      "n_polls": 7
     },
     "glucksmann": {
      "mean": 9.7,
-     "lo": 6.4,
-     "hi": 13.0,
+     "lo": 6.5,
+     "hi": 12.9,
      "n_polls": 7
     },
     "attal": {
      "mean": 4.4,
-     "lo": 1.2,
-     "hi": 7.7,
+     "lo": 1.3,
+     "hi": 7.6,
      "n_polls": 7
     },
     "zemmour": {
      "mean": 2.9,
      "lo": 1.8,
-     "hi": 4.1,
+     "hi": 4.0,
      "n_polls": 7
     },
     "retailleau": {
@@ -14048,7 +13971,7 @@
     },
     "lisnard": {
      "mean": 8.4,
-     "lo": 6.8,
+     "lo": 6.9,
      "hi": 10.0,
      "n_polls": 7
     },
@@ -14077,7 +14000,7 @@
      "n_polls": 2
     },
     "polony": {
-     "mean": 1.6,
+     "mean": 1.5,
      "lo": 0.3,
      "hi": 2.8,
      "n_polls": 3
@@ -14100,15 +14023,15 @@
    "date": "2026-11-19",
    "polls": {
     "lepen": {
-     "mean": 30.9,
-     "lo": 27.7,
+     "mean": 31.0,
+     "lo": 27.8,
      "hi": 34.2,
      "n_polls": 7
     },
     "melenchon": {
      "mean": 17.5,
      "lo": 15.4,
-     "hi": 19.7,
+     "hi": 19.6,
      "n_polls": 7
     },
     "philippe": {
@@ -14120,31 +14043,31 @@
     "glucksmann": {
      "mean": 9.8,
      "lo": 6.7,
-     "hi": 13.0,
+     "hi": 12.9,
      "n_polls": 7
     },
     "attal": {
      "mean": 4.3,
-     "lo": 1.9,
-     "hi": 6.7,
+     "lo": 2.0,
+     "hi": 6.6,
      "n_polls": 7
     },
     "zemmour": {
      "mean": 3.1,
-     "lo": 1.8,
+     "lo": 1.9,
      "hi": 4.3,
      "n_polls": 7
     },
     "retailleau": {
-     "mean": 4.7,
+     "mean": 4.8,
      "lo": 2.7,
      "hi": 6.8,
      "n_polls": 7
     },
     "lisnard": {
-     "mean": 9.1,
+     "mean": 9.0,
      "lo": 6.1,
-     "hi": 12.0,
+     "hi": 11.9,
      "n_polls": 7
     },
     "roussel": {
@@ -14154,9 +14077,9 @@
      "n_polls": 7
     },
     "dupontaignan": {
-     "mean": 1.6,
-     "lo": 0.6,
-     "hi": 2.6,
+     "mean": 1.7,
+     "lo": 0.7,
+     "hi": 2.7,
      "n_polls": 7
     },
     "arthaud": {
@@ -14172,7 +14095,7 @@
      "n_polls": 2
     },
     "polony": {
-     "mean": 1.6,
+     "mean": 1.5,
      "lo": 0.3,
      "hi": 2.8,
      "n_polls": 3
@@ -14195,15 +14118,15 @@
    "date": "2026-11-20",
    "polls": {
     "lepen": {
-     "mean": 30.9,
-     "lo": 27.7,
+     "mean": 31.0,
+     "lo": 27.8,
      "hi": 34.2,
      "n_polls": 7
     },
     "melenchon": {
      "mean": 17.5,
      "lo": 15.4,
-     "hi": 19.7,
+     "hi": 19.6,
      "n_polls": 7
     },
     "philippe": {
@@ -14215,31 +14138,31 @@
     "glucksmann": {
      "mean": 9.8,
      "lo": 6.7,
-     "hi": 13.0,
+     "hi": 12.9,
      "n_polls": 7
     },
     "attal": {
      "mean": 4.3,
-     "lo": 1.9,
-     "hi": 6.7,
+     "lo": 2.0,
+     "hi": 6.6,
      "n_polls": 7
     },
     "zemmour": {
      "mean": 3.1,
-     "lo": 1.8,
+     "lo": 1.9,
      "hi": 4.3,
      "n_polls": 7
     },
     "retailleau": {
-     "mean": 4.7,
+     "mean": 4.8,
      "lo": 2.7,
      "hi": 6.8,
      "n_polls": 7
     },
     "lisnard": {
-     "mean": 9.1,
+     "mean": 9.0,
      "lo": 6.1,
-     "hi": 12.0,
+     "hi": 11.9,
      "n_polls": 7
     },
     "roussel": {
@@ -14249,9 +14172,9 @@
      "n_polls": 7
     },
     "dupontaignan": {
-     "mean": 1.6,
-     "lo": 0.6,
-     "hi": 2.6,
+     "mean": 1.7,
+     "lo": 0.7,
+     "hi": 2.7,
      "n_polls": 7
     },
     "arthaud": {
@@ -14267,7 +14190,7 @@
      "n_polls": 2
     },
     "polony": {
-     "mean": 1.6,
+     "mean": 1.5,
      "lo": 0.3,
      "hi": 2.8,
      "n_polls": 3
@@ -14290,15 +14213,15 @@
    "date": "2026-11-21",
    "polls": {
     "lepen": {
-     "mean": 30.9,
-     "lo": 27.7,
+     "mean": 31.0,
+     "lo": 27.8,
      "hi": 34.2,
      "n_polls": 7
     },
     "melenchon": {
      "mean": 17.5,
      "lo": 15.4,
-     "hi": 19.7,
+     "hi": 19.6,
      "n_polls": 7
     },
     "philippe": {
@@ -14310,31 +14233,31 @@
     "glucksmann": {
      "mean": 9.8,
      "lo": 6.7,
-     "hi": 13.0,
+     "hi": 12.9,
      "n_polls": 7
     },
     "attal": {
      "mean": 4.3,
-     "lo": 1.9,
-     "hi": 6.7,
+     "lo": 2.0,
+     "hi": 6.6,
      "n_polls": 7
     },
     "zemmour": {
      "mean": 3.1,
-     "lo": 1.8,
+     "lo": 1.9,
      "hi": 4.3,
      "n_polls": 7
     },
     "retailleau": {
-     "mean": 4.7,
+     "mean": 4.8,
      "lo": 2.7,
      "hi": 6.8,
      "n_polls": 7
     },
     "lisnard": {
-     "mean": 9.1,
+     "mean": 9.0,
      "lo": 6.1,
-     "hi": 12.0,
+     "hi": 11.9,
      "n_polls": 7
     },
     "roussel": {
@@ -14344,9 +14267,9 @@
      "n_polls": 7
     },
     "dupontaignan": {
-     "mean": 1.6,
-     "lo": 0.6,
-     "hi": 2.6,
+     "mean": 1.7,
+     "lo": 0.7,
+     "hi": 2.7,
      "n_polls": 7
     },
     "arthaud": {
@@ -14362,7 +14285,7 @@
      "n_polls": 2
     },
     "polony": {
-     "mean": 1.6,
+     "mean": 1.5,
      "lo": 0.3,
      "hi": 2.8,
      "n_polls": 3
@@ -14386,31 +14309,31 @@
    "polls": {
     "lepen": {
      "mean": 30.8,
-     "lo": 27.6,
+     "lo": 27.7,
      "hi": 34.0,
      "n_polls": 6
     },
     "melenchon": {
-     "mean": 17.6,
+     "mean": 17.5,
      "lo": 15.4,
-     "hi": 19.8,
+     "hi": 19.7,
      "n_polls": 6
     },
     "philippe": {
-     "mean": 9.4,
-     "lo": 6.6,
+     "mean": 9.3,
+     "lo": 6.5,
      "hi": 12.2,
      "n_polls": 6
     },
     "glucksmann": {
      "mean": 9.6,
-     "lo": 7.0,
+     "lo": 7.1,
      "hi": 12.2,
      "n_polls": 6
     },
     "attal": {
      "mean": 4.2,
-     "lo": 2.0,
+     "lo": 2.1,
      "hi": 6.3,
      "n_polls": 6
     },
@@ -14421,27 +14344,27 @@
      "n_polls": 6
     },
     "retailleau": {
-     "mean": 4.5,
+     "mean": 4.6,
      "lo": 3.2,
-     "hi": 5.9,
+     "hi": 6.0,
      "n_polls": 6
     },
     "lisnard": {
      "mean": 9.2,
      "lo": 6.4,
-     "hi": 12.0,
+     "hi": 11.9,
      "n_polls": 6
     },
     "roussel": {
-     "mean": 1.4,
-     "lo": 0.4,
-     "hi": 2.4,
+     "mean": 1.5,
+     "lo": 0.5,
+     "hi": 2.5,
      "n_polls": 6
     },
     "dupontaignan": {
-     "mean": 1.6,
-     "lo": 0.6,
-     "hi": 2.6,
+     "mean": 1.7,
+     "lo": 0.7,
+     "hi": 2.7,
      "n_polls": 6
     },
     "arthaud": {
@@ -14457,7 +14380,7 @@
      "n_polls": 2
     },
     "polony": {
-     "mean": 1.6,
+     "mean": 1.5,
      "lo": 0.3,
      "hi": 2.8,
      "n_polls": 3
@@ -14481,31 +14404,31 @@
    "polls": {
     "lepen": {
      "mean": 30.8,
-     "lo": 27.6,
+     "lo": 27.7,
      "hi": 34.0,
      "n_polls": 6
     },
     "melenchon": {
-     "mean": 17.6,
+     "mean": 17.5,
      "lo": 15.4,
-     "hi": 19.8,
+     "hi": 19.7,
      "n_polls": 6
     },
     "philippe": {
-     "mean": 9.4,
-     "lo": 6.6,
+     "mean": 9.3,
+     "lo": 6.5,
      "hi": 12.2,
      "n_polls": 6
     },
     "glucksmann": {
      "mean": 9.6,
-     "lo": 7.0,
+     "lo": 7.1,
      "hi": 12.2,
      "n_polls": 6
     },
     "attal": {
      "mean": 4.2,
-     "lo": 2.0,
+     "lo": 2.1,
      "hi": 6.3,
      "n_polls": 6
     },
@@ -14516,27 +14439,27 @@
      "n_polls": 6
     },
     "retailleau": {
-     "mean": 4.5,
+     "mean": 4.6,
      "lo": 3.2,
-     "hi": 5.9,
+     "hi": 6.0,
      "n_polls": 6
     },
     "lisnard": {
      "mean": 9.2,
      "lo": 6.4,
-     "hi": 12.0,
+     "hi": 11.9,
      "n_polls": 6
     },
     "roussel": {
-     "mean": 1.4,
-     "lo": 0.4,
-     "hi": 2.4,
+     "mean": 1.5,
+     "lo": 0.5,
+     "hi": 2.5,
      "n_polls": 6
     },
     "dupontaignan": {
-     "mean": 1.6,
-     "lo": 0.6,
-     "hi": 2.6,
+     "mean": 1.7,
+     "lo": 0.7,
+     "hi": 2.7,
      "n_polls": 6
     },
     "arthaud": {
@@ -14552,7 +14475,7 @@
      "n_polls": 2
     },
     "polony": {
-     "mean": 1.6,
+     "mean": 1.5,
      "lo": 0.3,
      "hi": 2.8,
      "n_polls": 3
@@ -14576,31 +14499,31 @@
    "polls": {
     "lepen": {
      "mean": 30.8,
-     "lo": 27.6,
+     "lo": 27.7,
      "hi": 34.0,
      "n_polls": 6
     },
     "melenchon": {
-     "mean": 17.6,
+     "mean": 17.5,
      "lo": 15.4,
-     "hi": 19.8,
+     "hi": 19.7,
      "n_polls": 6
     },
     "philippe": {
-     "mean": 9.4,
-     "lo": 6.6,
+     "mean": 9.3,
+     "lo": 6.5,
      "hi": 12.2,
      "n_polls": 6
     },
     "glucksmann": {
      "mean": 9.6,
-     "lo": 7.0,
+     "lo": 7.1,
      "hi": 12.2,
      "n_polls": 6
     },
     "attal": {
      "mean": 4.2,
-     "lo": 2.0,
+     "lo": 2.1,
      "hi": 6.3,
      "n_polls": 6
     },
@@ -14611,27 +14534,27 @@
      "n_polls": 6
     },
     "retailleau": {
-     "mean": 4.5,
+     "mean": 4.6,
      "lo": 3.2,
-     "hi": 5.9,
+     "hi": 6.0,
      "n_polls": 6
     },
     "lisnard": {
      "mean": 9.2,
      "lo": 6.4,
-     "hi": 12.0,
+     "hi": 11.9,
      "n_polls": 6
     },
     "roussel": {
-     "mean": 1.4,
-     "lo": 0.4,
-     "hi": 2.4,
+     "mean": 1.5,
+     "lo": 0.5,
+     "hi": 2.5,
      "n_polls": 6
     },
     "dupontaignan": {
-     "mean": 1.6,
-     "lo": 0.6,
-     "hi": 2.6,
+     "mean": 1.7,
+     "lo": 0.7,
+     "hi": 2.7,
      "n_polls": 6
     },
     "arthaud": {
@@ -14647,7 +14570,7 @@
      "n_polls": 2
     },
     "polony": {
-     "mean": 1.6,
+     "mean": 1.5,
      "lo": 0.3,
      "hi": 2.8,
      "n_polls": 3
@@ -14671,31 +14594,31 @@
    "polls": {
     "lepen": {
      "mean": 30.8,
-     "lo": 27.6,
+     "lo": 27.7,
      "hi": 34.0,
      "n_polls": 6
     },
     "melenchon": {
-     "mean": 17.6,
+     "mean": 17.5,
      "lo": 15.4,
-     "hi": 19.8,
+     "hi": 19.7,
      "n_polls": 6
     },
     "philippe": {
-     "mean": 9.4,
-     "lo": 6.6,
+     "mean": 9.3,
+     "lo": 6.5,
      "hi": 12.2,
      "n_polls": 6
     },
     "glucksmann": {
      "mean": 9.6,
-     "lo": 7.0,
+     "lo": 7.1,
      "hi": 12.2,
      "n_polls": 6
     },
     "attal": {
      "mean": 4.2,
-     "lo": 2.0,
+     "lo": 2.1,
      "hi": 6.3,
      "n_polls": 6
     },
@@ -14706,27 +14629,27 @@
      "n_polls": 6
     },
     "retailleau": {
-     "mean": 4.5,
+     "mean": 4.6,
      "lo": 3.2,
-     "hi": 5.9,
+     "hi": 6.0,
      "n_polls": 6
     },
     "lisnard": {
      "mean": 9.2,
      "lo": 6.4,
-     "hi": 12.0,
+     "hi": 11.9,
      "n_polls": 6
     },
     "roussel": {
-     "mean": 1.4,
-     "lo": 0.4,
-     "hi": 2.4,
+     "mean": 1.5,
+     "lo": 0.5,
+     "hi": 2.5,
      "n_polls": 6
     },
     "dupontaignan": {
-     "mean": 1.6,
-     "lo": 0.6,
-     "hi": 2.6,
+     "mean": 1.7,
+     "lo": 0.7,
+     "hi": 2.7,
      "n_polls": 6
     },
     "arthaud": {
@@ -14742,7 +14665,7 @@
      "n_polls": 2
     },
     "polony": {
-     "mean": 1.6,
+     "mean": 1.5,
      "lo": 0.3,
      "hi": 2.8,
      "n_polls": 3
@@ -14766,19 +14689,19 @@
    "polls": {
     "lepen": {
      "mean": 30.6,
-     "lo": 26.8,
+     "lo": 26.9,
      "hi": 34.4,
      "n_polls": 7
     },
     "melenchon": {
-     "mean": 18.0,
+     "mean": 17.9,
      "lo": 15.0,
-     "hi": 20.9,
+     "hi": 20.8,
      "n_polls": 7
     },
     "philippe": {
      "mean": 8.6,
-     "lo": 6.7,
+     "lo": 6.6,
      "hi": 10.6,
      "n_polls": 7
     },
@@ -14802,7 +14725,7 @@
     },
     "retailleau": {
      "mean": 4.6,
-     "lo": 3.3,
+     "lo": 3.2,
      "hi": 5.9,
      "n_polls": 7
     },
@@ -14819,9 +14742,9 @@
      "n_polls": 7
     },
     "dupontaignan": {
-     "mean": 1.7,
-     "lo": 0.7,
-     "hi": 2.7,
+     "mean": 1.8,
+     "lo": 0.8,
+     "hi": 2.8,
      "n_polls": 7
     },
     "arthaud": {
@@ -14849,7 +14772,7 @@
      "n_polls": 6
     },
     "riner": {
-     "mean": 3.0,
+     "mean": 3.1,
      "lo": 0.9,
      "hi": 5.2,
      "n_polls": 7
@@ -14861,19 +14784,19 @@
    "polls": {
     "lepen": {
      "mean": 30.6,
-     "lo": 26.8,
+     "lo": 26.9,
      "hi": 34.4,
      "n_polls": 7
     },
     "melenchon": {
-     "mean": 18.0,
+     "mean": 17.9,
      "lo": 15.0,
-     "hi": 20.9,
+     "hi": 20.8,
      "n_polls": 7
     },
     "philippe": {
      "mean": 8.6,
-     "lo": 6.7,
+     "lo": 6.6,
      "hi": 10.6,
      "n_polls": 7
     },
@@ -14897,7 +14820,7 @@
     },
     "retailleau": {
      "mean": 4.6,
-     "lo": 3.3,
+     "lo": 3.2,
      "hi": 5.9,
      "n_polls": 7
     },
@@ -14914,9 +14837,9 @@
      "n_polls": 7
     },
     "dupontaignan": {
-     "mean": 1.7,
-     "lo": 0.7,
-     "hi": 2.7,
+     "mean": 1.8,
+     "lo": 0.8,
+     "hi": 2.8,
      "n_polls": 7
     },
     "arthaud": {
@@ -14944,7 +14867,7 @@
      "n_polls": 6
     },
     "riner": {
-     "mean": 3.0,
+     "mean": 3.1,
      "lo": 0.9,
      "hi": 5.2,
      "n_polls": 7
@@ -14956,19 +14879,19 @@
    "polls": {
     "lepen": {
      "mean": 30.6,
-     "lo": 26.8,
+     "lo": 26.9,
      "hi": 34.4,
      "n_polls": 7
     },
     "melenchon": {
-     "mean": 18.0,
+     "mean": 17.9,
      "lo": 15.0,
-     "hi": 20.9,
+     "hi": 20.8,
      "n_polls": 7
     },
     "philippe": {
      "mean": 8.6,
-     "lo": 6.7,
+     "lo": 6.6,
      "hi": 10.6,
      "n_polls": 7
     },
@@ -14992,7 +14915,7 @@
     },
     "retailleau": {
      "mean": 4.6,
-     "lo": 3.3,
+     "lo": 3.2,
      "hi": 5.9,
      "n_polls": 7
     },
@@ -15009,9 +14932,9 @@
      "n_polls": 7
     },
     "dupontaignan": {
-     "mean": 1.7,
-     "lo": 0.7,
-     "hi": 2.7,
+     "mean": 1.8,
+     "lo": 0.8,
+     "hi": 2.8,
      "n_polls": 7
     },
     "arthaud": {
@@ -15039,7 +14962,7 @@
      "n_polls": 6
     },
     "riner": {
-     "mean": 3.0,
+     "mean": 3.1,
      "lo": 0.9,
      "hi": 5.2,
      "n_polls": 7
@@ -15051,19 +14974,19 @@
    "polls": {
     "lepen": {
      "mean": 30.6,
-     "lo": 26.8,
+     "lo": 26.9,
      "hi": 34.4,
      "n_polls": 7
     },
     "melenchon": {
-     "mean": 18.0,
+     "mean": 17.9,
      "lo": 15.0,
-     "hi": 20.9,
+     "hi": 20.8,
      "n_polls": 7
     },
     "philippe": {
      "mean": 8.6,
-     "lo": 6.7,
+     "lo": 6.6,
      "hi": 10.6,
      "n_polls": 7
     },
@@ -15087,7 +15010,7 @@
     },
     "retailleau": {
      "mean": 4.6,
-     "lo": 3.3,
+     "lo": 3.2,
      "hi": 5.9,
      "n_polls": 7
     },
@@ -15104,9 +15027,9 @@
      "n_polls": 7
     },
     "dupontaignan": {
-     "mean": 1.7,
-     "lo": 0.7,
-     "hi": 2.7,
+     "mean": 1.8,
+     "lo": 0.8,
+     "hi": 2.8,
      "n_polls": 7
     },
     "arthaud": {
@@ -15134,7 +15057,7 @@
      "n_polls": 6
     },
     "riner": {
-     "mean": 3.0,
+     "mean": 3.1,
      "lo": 0.9,
      "hi": 5.2,
      "n_polls": 7
@@ -15145,57 +15068,57 @@
    "date": "2026-11-30",
    "polls": {
     "lepen": {
-     "mean": 30.6,
-     "lo": 26.8,
-     "hi": 34.4,
+     "mean": 31.3,
+     "lo": 26.7,
+     "hi": 35.8,
      "n_polls": 7
     },
     "melenchon": {
-     "mean": 18.0,
+     "mean": 17.8,
      "lo": 15.0,
-     "hi": 20.9,
+     "hi": 20.6,
      "n_polls": 7
     },
     "philippe": {
-     "mean": 8.6,
+     "mean": 8.3,
      "lo": 6.7,
-     "hi": 10.6,
+     "hi": 9.9,
      "n_polls": 7
     },
     "glucksmann": {
-     "mean": 9.5,
-     "lo": 7.3,
-     "hi": 11.6,
+     "mean": 9.3,
+     "lo": 7.0,
+     "hi": 11.5,
      "n_polls": 7
     },
     "attal": {
-     "mean": 3.8,
-     "lo": 1.6,
-     "hi": 6.1,
+     "mean": 3.6,
+     "lo": 1.5,
+     "hi": 5.7,
      "n_polls": 7
     },
     "zemmour": {
-     "mean": 2.8,
-     "lo": 1.6,
-     "hi": 4.0,
+     "mean": 2.6,
+     "lo": 1.3,
+     "hi": 3.9,
      "n_polls": 7
     },
     "retailleau": {
-     "mean": 4.6,
-     "lo": 3.3,
-     "hi": 5.9,
+     "mean": 4.3,
+     "lo": 2.4,
+     "hi": 6.1,
      "n_polls": 7
     },
     "lisnard": {
-     "mean": 9.8,
-     "lo": 6.7,
-     "hi": 12.9,
+     "mean": 11.3,
+     "lo": 6.4,
+     "hi": 16.1,
      "n_polls": 7
     },
     "roussel": {
-     "mean": 1.7,
-     "lo": 0.7,
-     "hi": 2.7,
+     "mean": 1.6,
+     "lo": 0.6,
+     "hi": 2.6,
      "n_polls": 7
     },
     "dupontaignan": {
@@ -15217,21 +15140,21 @@
      "n_polls": 2
     },
     "polony": {
-     "mean": 1.7,
-     "lo": 0.7,
-     "hi": 2.8,
+     "mean": 1.6,
+     "lo": 0.5,
+     "hi": 2.7,
      "n_polls": 4
     },
     "villepin": {
-     "mean": 2.0,
-     "lo": 0.7,
-     "hi": 3.3,
+     "mean": 2.1,
+     "lo": 0.9,
+     "hi": 3.2,
      "n_polls": 6
     },
     "riner": {
-     "mean": 3.0,
-     "lo": 0.9,
-     "hi": 5.2,
+     "mean": 2.6,
+     "lo": 0.3,
+     "hi": 4.8,
      "n_polls": 7
     }
    }
@@ -15240,57 +15163,57 @@
    "date": "2026-12-01",
    "polls": {
     "lepen": {
-     "mean": 30.6,
-     "lo": 26.8,
-     "hi": 34.4,
+     "mean": 31.3,
+     "lo": 26.7,
+     "hi": 35.8,
      "n_polls": 7
     },
     "melenchon": {
-     "mean": 18.0,
+     "mean": 17.8,
      "lo": 15.0,
-     "hi": 20.9,
+     "hi": 20.6,
      "n_polls": 7
     },
     "philippe": {
-     "mean": 8.6,
+     "mean": 8.3,
      "lo": 6.7,
-     "hi": 10.6,
+     "hi": 9.9,
      "n_polls": 7
     },
     "glucksmann": {
-     "mean": 9.5,
-     "lo": 7.3,
-     "hi": 11.6,
+     "mean": 9.3,
+     "lo": 7.0,
+     "hi": 11.5,
      "n_polls": 7
     },
     "attal": {
-     "mean": 3.8,
-     "lo": 1.6,
-     "hi": 6.1,
+     "mean": 3.6,
+     "lo": 1.5,
+     "hi": 5.7,
      "n_polls": 7
     },
     "zemmour": {
-     "mean": 2.8,
-     "lo": 1.6,
-     "hi": 4.0,
+     "mean": 2.6,
+     "lo": 1.3,
+     "hi": 3.9,
      "n_polls": 7
     },
     "retailleau": {
-     "mean": 4.6,
-     "lo": 3.3,
-     "hi": 5.9,
+     "mean": 4.3,
+     "lo": 2.4,
+     "hi": 6.1,
      "n_polls": 7
     },
     "lisnard": {
-     "mean": 9.8,
-     "lo": 6.7,
-     "hi": 12.9,
+     "mean": 11.3,
+     "lo": 6.4,
+     "hi": 16.1,
      "n_polls": 7
     },
     "roussel": {
-     "mean": 1.7,
-     "lo": 0.7,
-     "hi": 2.7,
+     "mean": 1.6,
+     "lo": 0.6,
+     "hi": 2.6,
      "n_polls": 7
     },
     "dupontaignan": {
@@ -15312,21 +15235,116 @@
      "n_polls": 2
     },
     "polony": {
-     "mean": 1.7,
-     "lo": 0.7,
-     "hi": 2.8,
+     "mean": 1.6,
+     "lo": 0.5,
+     "hi": 2.7,
      "n_polls": 4
     },
     "villepin": {
-     "mean": 2.0,
-     "lo": 0.7,
-     "hi": 3.3,
+     "mean": 2.1,
+     "lo": 0.9,
+     "hi": 3.2,
      "n_polls": 6
     },
     "riner": {
-     "mean": 3.0,
+     "mean": 2.6,
+     "lo": 0.3,
+     "hi": 4.8,
+     "n_polls": 7
+    }
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "polls": {
+    "lepen": {
+     "mean": 31.3,
+     "lo": 26.7,
+     "hi": 35.8,
+     "n_polls": 7
+    },
+    "melenchon": {
+     "mean": 17.8,
+     "lo": 15.0,
+     "hi": 20.6,
+     "n_polls": 7
+    },
+    "philippe": {
+     "mean": 8.3,
+     "lo": 6.7,
+     "hi": 9.9,
+     "n_polls": 7
+    },
+    "glucksmann": {
+     "mean": 9.3,
+     "lo": 7.0,
+     "hi": 11.5,
+     "n_polls": 7
+    },
+    "attal": {
+     "mean": 3.6,
+     "lo": 1.5,
+     "hi": 5.7,
+     "n_polls": 7
+    },
+    "zemmour": {
+     "mean": 2.6,
+     "lo": 1.3,
+     "hi": 3.9,
+     "n_polls": 7
+    },
+    "retailleau": {
+     "mean": 4.3,
+     "lo": 2.4,
+     "hi": 6.1,
+     "n_polls": 7
+    },
+    "lisnard": {
+     "mean": 11.3,
+     "lo": 6.4,
+     "hi": 16.1,
+     "n_polls": 7
+    },
+    "roussel": {
+     "mean": 1.6,
+     "lo": 0.6,
+     "hi": 2.6,
+     "n_polls": 7
+    },
+    "dupontaignan": {
+     "mean": 1.7,
+     "lo": 0.7,
+     "hi": 2.7,
+     "n_polls": 7
+    },
+    "arthaud": {
+     "mean": 0.7,
+     "lo": 0,
+     "hi": 1.7,
+     "n_polls": 7
+    },
+    "ruffin": {
+     "mean": 1.8,
+     "lo": 0.8,
+     "hi": 2.8,
+     "n_polls": 2
+    },
+    "polony": {
+     "mean": 1.6,
+     "lo": 0.5,
+     "hi": 2.7,
+     "n_polls": 4
+    },
+    "villepin": {
+     "mean": 2.1,
      "lo": 0.9,
-     "hi": 5.2,
+     "hi": 3.2,
+     "n_polls": 6
+    },
+    "riner": {
+     "mean": 2.6,
+     "lo": 0.3,
+     "hi": 4.8,
      "n_polls": 7
     }
    }
@@ -16284,7 +16302,7 @@
   {
    "pollster": "Elabe",
    "end_date": "2026-11-13",
-   "sample": 1050,
+   "sample": 1500,
    "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
@@ -16334,7 +16352,7 @@
   {
    "pollster": "YouGov",
    "end_date": "2026-11-17",
-   "sample": 626,
+   "sample": 952,
    "url": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
@@ -16407,7 +16425,7 @@
    "pollster": "Cluster 17",
    "end_date": "2026-11-26",
    "sample": 1534,
-   "url": "https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf",
+   "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 20.0,
@@ -16427,6 +16445,32 @@
     "François Asselineau": 1.5
    },
    "scenarios": 5,
+   "scenarios_used": 1
+  },
+  {
+   "pollster": "Ifop",
+   "end_date": "2026-11-30",
+   "sample": 1694,
+   "url": "https://www.sudradio.fr/sud-radio/exclusif-presidentielle-2027-lisnard-au-second-tour-en-cas-de-candidature-unique-droite-centre",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 17.0,
+    "Fabien Roussel": 1.5,
+    "Marine Tondelier": 2.0,
+    "Raphaël Glucksmann": 8.0,
+    "Gabriel Attal": 3.0,
+    "Édouard Philippe": 8.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 3.0,
+    "David Lisnard": 15.0,
+    "Nicolas Dupont-Aignan": 1.5,
+    "Marine Le Pen": 34.0,
+    "Éric Zemmour": 2.0,
+    "Karim Bouamrane": 0.0,
+    "Natacha Polony": 1.0,
+    "Teddy Riner": 1.5
+   },
+   "scenarios": 7,
    "scenarios_used": 1
   }
  ],
@@ -16987,7 +17031,7 @@
      "articles": 1
     },
     "retailleau": {
-     "articles": 3
+     "articles": 4
     },
     "melenchon": {
      "articles": 2
@@ -17825,13 +17869,13 @@
      "articles": 8
     },
     "lepen": {
-     "articles": 19
+     "articles": 20
     },
     "melenchon": {
      "articles": 4
     },
     "glucksmann": {
-     "articles": 8
+     "articles": 9
     },
     "retailleau": {
      "articles": 3
@@ -17968,7 +18012,7 @@
      "articles": 6
     },
     "lisnard": {
-     "articles": 7
+     "articles": 8
     },
     "lepen": {
      "articles": 5
@@ -18032,7 +18076,7 @@
    "date": "2026-09-04",
    "candidates": {
     "glucksmann": {
-     "articles": 18
+     "articles": 19
     },
     "lepen": {
      "articles": 5
@@ -18099,7 +18143,7 @@
      "articles": 17
     },
     "roussel": {
-     "articles": 13
+     "articles": 15
     },
     "lepen": {
      "articles": 4
@@ -18186,7 +18230,7 @@
    "date": "2026-09-09",
    "candidates": {
     "philippe": {
-     "articles": 15
+     "articles": 16
     },
     "attal": {
      "articles": 13
@@ -18215,7 +18259,7 @@
    "date": "2026-09-10",
    "candidates": {
     "lisnard": {
-     "articles": 6
+     "articles": 7
     },
     "roussel": {
      "articles": 2
@@ -18530,7 +18574,7 @@
      "articles": 3
     },
     "dupontaignan": {
-     "articles": 10
+     "articles": 11
     },
     "arthaud": {
      "articles": 2
@@ -18597,7 +18641,7 @@
    "date": "2026-09-21",
    "candidates": {
     "glucksmann": {
-     "articles": 22
+     "articles": 23
     },
     "roussel": {
      "articles": 2
@@ -18629,7 +18673,7 @@
      "articles": 3
     },
     "retailleau": {
-     "articles": 7
+     "articles": 8
     },
     "lepen": {
      "articles": 3
@@ -19002,7 +19046,7 @@
      "articles": 3
     },
     "glucksmann": {
-     "articles": 4
+     "articles": 5
     },
     "retailleau": {
      "articles": 1
@@ -19037,7 +19081,7 @@
      "articles": 2
     },
     "attal": {
-     "articles": 8
+     "articles": 9
     },
     "dupontaignan": {
      "articles": 1
@@ -19246,7 +19290,7 @@
      "articles": 9
     },
     "glucksmann": {
-     "articles": 17
+     "articles": 18
     },
     "attal": {
      "articles": 10
@@ -19281,13 +19325,13 @@
      "articles": 11
     },
     "lepen": {
-     "articles": 4
+     "articles": 5
     },
     "ruffin": {
      "articles": 1
     },
     "melenchon": {
-     "articles": 5
+     "articles": 6
     },
     "philippe": {
      "articles": 4
@@ -19374,7 +19418,7 @@
      "articles": 8
     },
     "lepen": {
-     "articles": 21
+     "articles": 22
     },
     "glucksmann": {
      "articles": 11
@@ -20661,6 +20705,9 @@
     "roussel": {
      "articles": 13
     },
+    "villepin": {
+     "articles": 1
+    },
     "glucksmann": {
      "articles": 11
     },
@@ -20697,7 +20744,7 @@
      "articles": 18
     },
     "lisnard": {
-     "articles": 24
+     "articles": 25
     },
     "roussel": {
      "articles": 4
@@ -20743,11 +20790,11 @@
     "lisnard": {
      "articles": 52
     },
+    "riner": {
+     "articles": 5
+    },
     "zemmour": {
      "articles": 6
-    },
-    "riner": {
-     "articles": 4
     },
     "roussel": {
      "articles": 3
@@ -20770,7 +20817,7 @@
      "articles": 28
     },
     "philippe": {
-     "articles": 38
+     "articles": 39
     },
     "attal": {
      "articles": 20
@@ -20788,7 +20835,7 @@
      "articles": 35
     },
     "riner": {
-     "articles": 14
+     "articles": 15
     },
     "arthaud": {
      "articles": 1
@@ -20873,7 +20920,7 @@
      "articles": 1
     },
     "lisnard": {
-     "articles": 25
+     "articles": 26
     },
     "glucksmann": {
      "articles": 7
@@ -20990,7 +21037,7 @@
      "articles": 75
     },
     "philippe": {
-     "articles": 56
+     "articles": 57
     },
     "lepen": {
      "articles": 41
@@ -21014,7 +21061,7 @@
      "articles": 12
     },
     "roussel": {
-     "articles": 3
+     "articles": 4
     },
     "retailleau": {
      "articles": 12
@@ -21149,7 +21196,7 @@
      "articles": 15
     },
     "lisnard": {
-     "articles": 64
+     "articles": 65
     },
     "glucksmann": {
      "articles": 9
@@ -21196,7 +21243,7 @@
      "articles": 20
     },
     "glucksmann": {
-     "articles": 9
+     "articles": 10
     },
     "zemmour": {
      "articles": 7
@@ -21222,16 +21269,16 @@
    "date": "2026-11-29",
    "candidates": {
     "lepen": {
-     "articles": 45
+     "articles": 46
     },
     "melenchon": {
-     "articles": 24
+     "articles": 25
     },
     "lisnard": {
      "articles": 26
     },
     "glucksmann": {
-     "articles": 9
+     "articles": 11
     },
     "attal": {
      "articles": 4
@@ -21263,25 +21310,25 @@
    "date": "2026-11-30",
    "candidates": {
     "riner": {
-     "articles": 23
+     "articles": 26
     },
     "lepen": {
      "articles": 36
     },
     "melenchon": {
-     "articles": 35
+     "articles": 37
     },
     "villepin": {
      "articles": 3
     },
     "lisnard": {
-     "articles": 33
+     "articles": 34
     },
     "attal": {
      "articles": 16
     },
     "retailleau": {
-     "articles": 16
+     "articles": 18
     },
     "zemmour": {
      "articles": 4
@@ -21293,9 +21340,12 @@
      "articles": 26
     },
     "glucksmann": {
-     "articles": 15
+     "articles": 18
     },
     "polony": {
+     "articles": 1
+    },
+    "arthaud": {
      "articles": 1
     }
    }
@@ -21304,40 +21354,84 @@
    "date": "2026-12-01",
    "candidates": {
     "polony": {
-     "articles": 1
+     "articles": 2
     },
     "philippe": {
-     "articles": 17
+     "articles": 34
     },
     "attal": {
-     "articles": 19
+     "articles": 32
     },
     "retailleau": {
-     "articles": 17
+     "articles": 32
     },
     "lisnard": {
-     "articles": 29
+     "articles": 65
     },
     "riner": {
-     "articles": 23
+     "articles": 30
     },
     "lepen": {
-     "articles": 25
+     "articles": 47
     },
     "melenchon": {
-     "articles": 39
+     "articles": 69
     },
     "glucksmann": {
-     "articles": 26
+     "articles": 37
     },
     "dupontaignan": {
      "articles": 1
     },
     "roussel": {
-     "articles": 15
+     "articles": 20
     },
     "zemmour": {
      "articles": 4
+    },
+    "villepin": {
+     "articles": 2
+    },
+    "ruffin": {
+     "articles": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "candidates": {
+    "roussel": {
+     "articles": 6
+    },
+    "philippe": {
+     "articles": 3
+    },
+    "lisnard": {
+     "articles": 11
+    },
+    "glucksmann": {
+     "articles": 9
+    },
+    "melenchon": {
+     "articles": 10
+    },
+    "lepen": {
+     "articles": 9
+    },
+    "villepin": {
+     "articles": 1
+    },
+    "riner": {
+     "articles": 7
+    },
+    "attal": {
+     "articles": 3
+    },
+    "zemmour": {
+     "articles": 1
+    },
+    "retailleau": {
+     "articles": 1
     }
    }
   }
@@ -21355,42 +21449,42 @@
    "lisnard": [
     37,
     57,
-    58,
+    60,
     197,
-    881,
-    19
+    885,
+    61
    ],
    "philippe": [
     129,
     196,
-    154,
+    155,
     225,
-    807,
-    8
+    809,
+    22
    ],
    "retailleau": [
-    111,
+    112,
     68,
-    163,
+    164,
     219,
-    404,
-    7
+    406,
+    17
    ],
    "attal": [
     118,
     127,
     136,
-    207,
+    208,
     390,
-    8
+    20
    ],
    "melenchon": [
     103,
     132,
     154,
-    289,
-    1139,
-    30
+    290,
+    1142,
+    64
    ],
    "ruffin": [
     42,
@@ -21398,20 +21492,20 @@
     75,
     45,
     140,
-    0
+    1
    ],
    "lepen": [
     249,
-    96,
+    97,
     171,
-    329,
-    877,
-    21
+    331,
+    878,
+    48
    ],
    "dupontaignan": [
     14,
     0,
-    34,
+    35,
     34,
     34,
     1
@@ -21421,24 +21515,24 @@
     40,
     64,
     80,
-    212,
-    0
+    213,
+    3
    ],
    "roussel": [
     32,
     13,
-    90,
+    92,
     57,
-    152,
-    15
+    153,
+    25
    ],
    "glucksmann": [
     39,
-    150,
-    149,
-    228,
-    523,
-    25
+    151,
+    151,
+    230,
+    529,
+    45
    ],
    "zemmour": [
     8,
@@ -21446,7 +21540,7 @@
     99,
     50,
     268,
-    4
+    5
    ],
    "polony": [
     2,
@@ -21454,22 +21548,22 @@
     22,
     65,
     60,
-    0
+    1
    ],
    "riner": [
     14,
     22,
     62,
     20,
-    636,
-    23
+    641,
+    37
    ],
    "arthaud": [
     0,
     3,
     7,
     23,
-    28,
+    29,
     0
    ]
   }
@@ -98988,32 +99082,32 @@
  },
  "media_by_outlet": {
   "BFMTV": {
-   "lisnard": 230,
-   "melenchon": 354,
-   "retailleau": 269,
+   "lisnard": 239,
+   "melenchon": 361,
+   "retailleau": 271,
    "dupontaignan": 31,
-   "philippe": 347,
-   "attal": 228,
+   "philippe": 350,
+   "attal": 231,
    "villepin": 154,
-   "roussel": 111,
-   "lepen": 311,
+   "roussel": 113,
+   "lepen": 319,
    "ruffin": 85,
    "zemmour": 85,
-   "glucksmann": 244,
+   "glucksmann": 246,
    "arthaud": 18,
    "polony": 50,
    "riner": 104
   },
   "Le Monde": {
    "philippe": 50,
-   "retailleau": 36,
+   "retailleau": 37,
    "attal": 38,
    "lepen": 122,
    "melenchon": 74,
    "roussel": 8,
    "glucksmann": 49,
    "villepin": 5,
-   "lisnard": 25,
+   "lisnard": 26,
    "ruffin": 4,
    "riner": 20,
    "zemmour": 10,
@@ -99022,16 +99116,16 @@
    "arthaud": 1
   },
   "La Provence": {
-   "retailleau": 4,
-   "philippe": 19,
+   "retailleau": 6,
+   "philippe": 20,
    "attal": 4,
    "roussel": 4,
    "lepen": 11,
-   "melenchon": 9,
+   "melenchon": 10,
    "villepin": 8,
    "dupontaignan": 3,
    "ruffin": 2,
-   "lisnard": 10,
+   "lisnard": 11,
    "glucksmann": 11,
    "zemmour": 6,
    "polony": 2,
@@ -99040,28 +99134,28 @@
   },
   "Le Figaro": {
    "attal": 68,
-   "retailleau": 91,
-   "melenchon": 99,
-   "philippe": 111,
-   "lisnard": 86,
+   "retailleau": 92,
+   "melenchon": 101,
+   "philippe": 112,
+   "lisnard": 89,
    "glucksmann": 50,
    "zemmour": 13,
    "villepin": 20,
    "roussel": 17,
-   "riner": 31,
-   "lepen": 86,
+   "riner": 32,
+   "lepen": 90,
    "polony": 5,
    "ruffin": 5,
    "dupontaignan": 1
   },
   "RTL": {
-   "melenchon": 47,
-   "philippe": 40,
+   "melenchon": 49,
+   "philippe": 41,
    "retailleau": 15,
-   "lisnard": 25,
-   "lepen": 41,
+   "lisnard": 26,
+   "lepen": 43,
    "ruffin": 5,
-   "glucksmann": 21,
+   "glucksmann": 22,
    "attal": 18,
    "villepin": 11,
    "riner": 21,
@@ -99071,15 +99165,15 @@
    "dupontaignan": 1
   },
   "franceinfo": {
-   "melenchon": 112,
-   "lepen": 162,
+   "melenchon": 113,
+   "lepen": 164,
    "philippe": 100,
-   "attal": 84,
+   "attal": 85,
    "retailleau": 49,
-   "riner": 45,
-   "roussel": 17,
+   "riner": 46,
+   "roussel": 18,
    "ruffin": 14,
-   "glucksmann": 87,
+   "glucksmann": 88,
    "villepin": 29,
    "lisnard": 52,
    "zemmour": 22,
@@ -99090,61 +99184,61 @@
   "Libération": {
    "ruffin": 19,
    "attal": 45,
-   "philippe": 45,
+   "philippe": 46,
    "retailleau": 46,
-   "melenchon": 86,
+   "melenchon": 87,
    "lepen": 74,
    "glucksmann": 73,
    "roussel": 12,
    "villepin": 21,
-   "lisnard": 46,
+   "lisnard": 47,
    "riner": 36,
    "zemmour": 6,
    "polony": 3,
    "dupontaignan": 1
   },
   "La Dépêche du Midi": {
-   "philippe": 49,
+   "philippe": 50,
    "retailleau": 16,
-   "attal": 30,
-   "lisnard": 29,
-   "melenchon": 60,
+   "attal": 31,
+   "lisnard": 32,
+   "melenchon": 63,
    "roussel": 7,
-   "glucksmann": 36,
-   "lepen": 50,
+   "glucksmann": 37,
+   "lepen": 51,
    "villepin": 6,
    "polony": 6,
    "ruffin": 7,
-   "riner": 21,
+   "riner": 24,
    "zemmour": 5
   },
   "Sud Ouest": {
-   "retailleau": 18,
+   "retailleau": 19,
    "philippe": 39,
-   "attal": 27,
+   "attal": 28,
    "ruffin": 8,
    "riner": 14,
    "roussel": 6,
    "zemmour": 6,
    "lepen": 32,
-   "villepin": 11,
+   "villepin": 12,
    "melenchon": 31,
    "glucksmann": 24,
    "arthaud": 3,
-   "lisnard": 25,
+   "lisnard": 26,
    "dupontaignan": 1,
-   "polony": 2
+   "polony": 3
   },
   "Europe 1": {
-   "retailleau": 40,
-   "philippe": 44,
+   "retailleau": 41,
+   "philippe": 45,
    "dupontaignan": 14,
-   "lisnard": 52,
+   "lisnard": 53,
    "roussel": 7,
    "melenchon": 48,
    "lepen": 51,
-   "glucksmann": 12,
-   "attal": 20,
+   "glucksmann": 15,
+   "attal": 22,
    "zemmour": 32,
    "polony": 2,
    "riner": 29,
@@ -99152,14 +99246,14 @@
    "ruffin": 1
   },
   "RMC": {
-   "lisnard": 40,
+   "lisnard": 42,
    "philippe": 51,
-   "retailleau": 22,
-   "attal": 28,
+   "retailleau": 23,
+   "attal": 29,
    "lepen": 31,
    "ruffin": 29,
    "melenchon": 53,
-   "glucksmann": 37,
+   "glucksmann": 39,
    "zemmour": 22,
    "villepin": 15,
    "roussel": 8,
@@ -99168,24 +99262,24 @@
    "polony": 14
   },
   "Ouest-France": {
-   "retailleau": 38,
+   "retailleau": 39,
    "attal": 33,
    "riner": 42,
    "dupontaignan": 4,
    "roussel": 16,
    "lepen": 38,
-   "glucksmann": 53,
+   "glucksmann": 57,
    "ruffin": 21,
-   "melenchon": 43,
+   "melenchon": 44,
    "philippe": 48,
    "villepin": 14,
    "arthaud": 6,
-   "lisnard": 32,
+   "lisnard": 33,
    "zemmour": 13,
    "polony": 9
   },
   "Nice-Matin": {
-   "lisnard": 49,
+   "lisnard": 50,
    "retailleau": 8,
    "roussel": 1,
    "melenchon": 10,
@@ -99200,30 +99294,30 @@
    "ruffin": 2
   },
   "TF1": {
-   "lepen": 94,
-   "retailleau": 40,
+   "lepen": 96,
+   "retailleau": 41,
    "attal": 68,
    "philippe": 81,
    "polony": 6,
-   "roussel": 22,
+   "roussel": 23,
    "ruffin": 18,
-   "melenchon": 78,
-   "glucksmann": 45,
-   "lisnard": 41,
+   "melenchon": 81,
+   "glucksmann": 47,
+   "lisnard": 44,
    "zemmour": 16,
-   "villepin": 16,
-   "riner": 30,
+   "villepin": 17,
+   "riner": 32,
    "dupontaignan": 10,
    "arthaud": 2
   },
   "CNews": {
-   "philippe": 55,
+   "philippe": 57,
    "attal": 44,
-   "retailleau": 37,
-   "lisnard": 51,
-   "dupontaignan": 18,
+   "retailleau": 38,
+   "lisnard": 53,
+   "dupontaignan": 19,
    "zemmour": 38,
-   "roussel": 8,
+   "roussel": 9,
    "melenchon": 68,
    "lepen": 57,
    "riner": 31,
@@ -99234,22 +99328,23 @@
   },
   "La Nouvelle République": {
    "villepin": 4,
-   "roussel": 2,
+   "roussel": 3,
    "retailleau": 11,
    "lepen": 18,
    "philippe": 20,
    "attal": 8,
    "glucksmann": 8,
-   "melenchon": 9,
+   "melenchon": 10,
    "polony": 5,
    "ruffin": 2,
    "lisnard": 10,
-   "zemmour": 1
+   "zemmour": 1,
+   "riner": 1
   },
   "L'Humanité": {
    "ruffin": 10,
    "roussel": 28,
-   "philippe": 12,
+   "philippe": 13,
    "glucksmann": 7,
    "retailleau": 9,
    "attal": 5,
@@ -99261,24 +99356,24 @@
    "riner": 5
   },
   "Le Parisien / Aujourd'hui en France": {
-   "attal": 152,
-   "riner": 247,
-   "roussel": 45,
-   "ruffin": 46,
-   "lepen": 398,
-   "retailleau": 147,
-   "glucksmann": 247,
-   "melenchon": 517,
-   "villepin": 72,
-   "philippe": 269,
-   "zemmour": 94,
-   "lisnard": 335,
+   "attal": 156,
+   "riner": 255,
+   "roussel": 52,
+   "ruffin": 47,
+   "lepen": 409,
+   "retailleau": 148,
+   "glucksmann": 259,
+   "melenchon": 528,
+   "villepin": 74,
+   "philippe": 273,
+   "zemmour": 95,
+   "lisnard": 350,
    "polony": 14,
    "arthaud": 1,
    "dupontaignan": 5
   },
   "Le Télégramme": {
-   "melenchon": 9,
+   "melenchon": 10,
    "retailleau": 7,
    "philippe": 13,
    "roussel": 2,
@@ -99286,7 +99381,7 @@
    "ruffin": 5,
    "lepen": 9,
    "attal": 13,
-   "glucksmann": 9,
+   "glucksmann": 10,
    "lisnard": 6,
    "villepin": 4,
    "polony": 2,
@@ -99301,7 +99396,7 @@
    "polony": 1,
    "melenchon": 4,
    "riner": 3,
-   "glucksmann": 6,
+   "glucksmann": 7,
    "arthaud": 6,
    "ruffin": 2,
    "lepen": 1,
@@ -99309,19 +99404,19 @@
    "lisnard": 1
   },
   "L'Équipe": {
-   "riner": 35,
+   "riner": 36,
    "lisnard": 1
   },
   "Midi Libre": {
-   "melenchon": 32,
+   "melenchon": 35,
    "roussel": 2,
-   "lepen": 26,
+   "lepen": 27,
    "retailleau": 13,
    "lisnard": 22,
    "attal": 19,
    "riner": 17,
    "glucksmann": 20,
-   "philippe": 25,
+   "philippe": 26,
    "villepin": 4,
    "zemmour": 7,
    "polony": 6,
@@ -99333,7 +99428,7 @@
    "philippe": 12,
    "melenchon": 9,
    "villepin": 1,
-   "lisnard": 13,
+   "lisnard": 14,
    "polony": 4,
    "lepen": 9,
    "glucksmann": 2,
@@ -99368,10 +99463,10 @@
    "villepin": 10,
    "attal": 11,
    "philippe": 24,
-   "glucksmann": 13,
+   "glucksmann": 14,
    "retailleau": 10,
-   "riner": 8,
-   "lisnard": 12,
+   "riner": 9,
+   "lisnard": 13,
    "zemmour": 8,
    "dupontaignan": 2,
    "polony": 3,
@@ -99408,7 +99503,7 @@
    "attal": 3,
    "polony": 2,
    "roussel": 1,
-   "melenchon": 1,
+   "melenchon": 2,
    "glucksmann": 1
   },
   "Radio Classique": {
@@ -99425,8 +99520,8 @@
    "philippe": 16,
    "glucksmann": 12,
    "roussel": 2,
-   "lisnard": 20,
-   "riner": 6,
+   "lisnard": 21,
+   "riner": 7,
    "polony": 1,
    "zemmour": 1,
    "villepin": 1,
@@ -99435,13 +99530,13 @@
   "Le Progrès": {
    "melenchon": 2,
    "lisnard": 4,
-   "arthaud": 4,
+   "arthaud": 5,
    "ruffin": 1,
    "attal": 1,
    "lepen": 1,
    "glucksmann": 4,
    "villepin": 1,
-   "retailleau": 3,
+   "retailleau": 4,
    "roussel": 1,
    "philippe": 1
   },
@@ -105650,7 +105745,8 @@
    "2026-11-28",
    "2026-11-29",
    "2026-11-30",
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-02"
   ],
   "candidates": [
    {
@@ -105694,7 +105790,8 @@
      107550930,
      108311857,
      109056142,
-     109692219
+     109692219,
+     109917216
     ],
     "change": [
      0,
@@ -105732,7 +105829,8 @@
      14359647,
      15120574,
      15864859,
-     16500936
+     16500936,
+     16725933
     ],
     "subscribers": [
      224000,
@@ -105770,17 +105868,18 @@
      234000,
      234000,
      234000,
+     235000,
      235000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "lepen",
      "kind": "candidate",
      "title": "Marine Le Pen",
      "channel_id": "UCU3z3px1_RCqYBwrs8LJVWg",
      "subscribers": 235000,
-     "views": 109692219,
-     "videos": 1285
+     "views": 109917216,
+     "videos": 1289
     }
    },
    {
@@ -105824,7 +105923,8 @@
      476296479,
      477154120,
      477661279,
-     478035715
+     478035715,
+     478179808
     ],
     "change": [
      0,
@@ -105862,7 +105962,8 @@
      21745951,
      22603592,
      23110751,
-     23485187
+     23485187,
+     23629280
     ],
     "subscribers": [
      1310000,
@@ -105900,17 +106001,18 @@
      1340000,
      1340000,
      1340000,
+     1340000,
      1340000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "melenchon",
      "kind": "candidate",
      "title": "JEAN-LUC MÉLENCHON",
      "channel_id": "UCk-_PEY3iC6DIGJKuoEe9bw",
      "subscribers": 1340000,
-     "views": 478035715,
-     "videos": 2285
+     "views": 478179808,
+     "videos": 2286
     }
    },
    {
@@ -105954,7 +106056,8 @@
      1808409,
      1815708,
      1822669,
-     1825938
+     1825938,
+     1829887
     ],
     "change": [
      0,
@@ -105992,7 +106095,8 @@
      214616,
      221915,
      228876,
-     232145
+     232145,
+     236094
     ],
     "subscribers": [
      9360,
@@ -106030,17 +106134,18 @@
      9650,
      9650,
      9650,
+     9660,
      9660
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "philippe",
      "kind": "candidate",
      "title": "Edouard Philippe",
      "channel_id": "UCoDttl6w1T-Stuw_pvNOvLA",
      "subscribers": 9660,
-     "views": 1825938,
-     "videos": 222
+     "views": 1829887,
+     "videos": 223
     }
    },
    {
@@ -106051,6 +106156,7 @@
     "views": [
      392290,
      392418,
+     null,
      null,
      null,
      null,
@@ -106122,11 +106228,13 @@
      null,
      null,
      null,
+     null,
      null
     ],
     "subscribers": [
      2930,
      2930,
+     null,
      null,
      null,
      null,
@@ -106214,7 +106322,8 @@
      2380967,
      2391676,
      2408468,
-     2415149
+     2415149,
+     2416890
     ],
     "change": [
      0,
@@ -106252,7 +106361,8 @@
      354002,
      364711,
      381503,
-     388184
+     388184,
+     389925
     ],
     "subscribers": [
      12100,
@@ -106290,17 +106400,18 @@
      12400,
      12400,
      12500,
+     12500,
      12500
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "attal",
      "kind": "candidate",
      "title": "Gabriel Attal",
      "channel_id": "UCOcDPuYTuxoRBtfmTBXtqBA",
      "subscribers": 12500,
-     "views": 2415149,
-     "videos": 286
+     "views": 2416890,
+     "videos": 287
     }
    },
    {
@@ -106344,7 +106455,8 @@
      141261260,
      141332941,
      141410021,
-     141560683
+     141560683,
+     141632996
     ],
     "change": [
      0,
@@ -106382,7 +106494,8 @@
      5089589,
      5161270,
      5238350,
-     5389012
+     5389012,
+     5461325
     ],
     "subscribers": [
      498000,
@@ -106420,16 +106533,17 @@
      501000,
      501000,
      501000,
+     501000,
      501000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "zemmour",
      "kind": "candidate",
      "title": "Éric Zemmour",
      "channel_id": "UCjTbZBXEw-gplUAnMXLYHpg",
      "subscribers": 501000,
-     "views": 141560683,
+     "views": 141632996,
      "videos": 587
     }
    },
@@ -106474,7 +106588,8 @@
      457175,
      457538,
      457969,
-     458247
+     458247,
+     458343
     ],
     "change": [
      0,
@@ -106512,7 +106627,8 @@
      81517,
      81880,
      82311,
-     82589
+     82589,
+     82685
     ],
     "subscribers": [
      4450,
@@ -106550,16 +106666,17 @@
      4630,
      4630,
      4630,
+     4630,
      4630
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "retailleau",
      "kind": "candidate",
      "title": "Bruno Retailleau",
      "channel_id": "UCRkuLQabW1hsihpZuHJSbEA",
      "subscribers": 4630,
-     "views": 458247,
+     "views": 458343,
      "videos": 106
     }
    },
@@ -106604,7 +106721,8 @@
      12481322,
      12714400,
      12921152,
-     13114460
+     13114460,
+     13176742
     ],
     "change": [
      0,
@@ -106642,7 +106760,8 @@
      5405795,
      5638873,
      5845625,
-     6038933
+     6038933,
+     6101215
     ],
     "subscribers": [
      25800,
@@ -106680,17 +106799,18 @@
      38800,
      39100,
      39400,
-     39500
+     39500,
+     39700
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "lisnard",
      "kind": "candidate",
      "title": "David Lisnard",
      "channel_id": "UC2XZY-bjIEmyLZ9MPJQytZg",
-     "subscribers": 39500,
-     "views": 13114460,
-     "videos": 470
+     "subscribers": 39700,
+     "views": 13176742,
+     "videos": 473
     }
    },
    {
@@ -106734,6 +106854,7 @@
      7666,
      7666,
      7668,
+     7670,
      7670
     ],
     "change": [
@@ -106772,6 +106893,7 @@
      103,
      103,
      105,
+     107,
      107
     ],
     "subscribers": [
@@ -106810,15 +106932,16 @@
      1030,
      1030,
      1030,
-     1030
+     1030,
+     1040
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "roussel",
      "kind": "candidate",
      "title": "Fabien Roussel",
      "channel_id": "UCHQbUAkpnkf_Yg6-xAqj-ZA",
-     "subscribers": 1030,
+     "subscribers": 1040,
      "views": 7670,
      "videos": 25
     }
@@ -106864,7 +106987,8 @@
      69002814,
      69027695,
      69054498,
-     69087247
+     69087247,
+     69107431
     ],
     "change": [
      0,
@@ -106902,9 +107026,11 @@
      771306,
      796187,
      822990,
-     855739
+     855739,
+     875923
     ],
     "subscribers": [
+     233000,
      233000,
      233000,
      233000,
@@ -106943,14 +107069,14 @@
      233000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "dupontaignan",
      "kind": "candidate",
      "title": "Nicolas Dupont-Aignan",
      "channel_id": "UCfA5DnCDX3Ixy5QOAMGtBlA",
      "subscribers": 233000,
-     "views": 69087247,
-     "videos": 3974
+     "views": 69107431,
+     "videos": 3975
     }
    },
    {
@@ -106994,7 +107120,8 @@
      1549200,
      1551241,
      1559197,
-     1562526
+     1562526,
+     1563238
     ],
     "change": [
      0,
@@ -107032,7 +107159,8 @@
      131706,
      133747,
      141703,
-     145032
+     145032,
+     145744
     ],
     "subscribers": [
      9050,
@@ -107070,17 +107198,18 @@
      9270,
      9290,
      9300,
+     9300,
      9300
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "arthaud",
      "kind": "candidate",
      "title": "Nathalie Arthaud",
      "channel_id": "UCZsh-MrJftAOP_-ZgRgLScw",
      "subscribers": 9300,
-     "views": 1562526,
-     "videos": 859
+     "views": 1563238,
+     "videos": 861
     }
    },
    {
@@ -107124,7 +107253,8 @@
      10068218,
      10104420,
      10135565,
-     10159938
+     10159938,
+     10168458
     ],
     "change": [
      0,
@@ -107162,7 +107292,8 @@
      1313276,
      1349478,
      1380623,
-     1404996
+     1404996,
+     1413516
     ],
     "subscribers": [
      52800,
@@ -107200,16 +107331,17 @@
      55300,
      55400,
      55400,
+     55500,
      55500
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "villepin",
      "kind": "candidate",
      "title": "Dominique de Villepin",
      "channel_id": "UCMIpCiZdVlMoqfra4hT6d4Q",
      "subscribers": 55500,
-     "views": 10159938,
+     "views": 10168458,
      "videos": 407
     }
    },
@@ -107254,7 +107386,8 @@
      15525269,
      15534589,
      15541913,
-     15550033
+     15550033,
+     15553203
     ],
     "change": [
      null,
@@ -107292,7 +107425,8 @@
      8107,
      17427,
      24751,
-     32871
+     32871,
+     36041
     ],
     "subscribers": [
      null,
@@ -107330,16 +107464,17 @@
      59600,
      59600,
      59600,
+     59600,
      59600
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "riner",
      "kind": "candidate",
      "title": "Teddy Riner",
      "channel_id": "UCmpEDKyH2H2Byq40kx8N0RA",
      "subscribers": 59600,
-     "views": 15550033,
+     "views": 15553203,
      "videos": 77
     }
    },
@@ -107384,7 +107519,8 @@
      1515330,
      1524199,
      1533769,
-     1541715
+     1541715,
+     1545924
     ],
     "change": [
      null,
@@ -107422,7 +107558,8 @@
      9355,
      18224,
      27794,
-     35740
+     35740,
+     39949
     ],
     "subscribers": [
      null,
@@ -107460,17 +107597,18 @@
      14800,
      14800,
      14800,
+     14800,
      14800
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "polony",
      "kind": "candidate",
      "title": "Natacha Polony",
      "channel_id": "UCLHtMktVQ8_TwNUVOAeJa6w",
      "subscribers": 14800,
-     "views": 1541715,
-     "videos": 77
+     "views": 1545924,
+     "videos": 78
     }
    }
   ],
@@ -107516,7 +107654,8 @@
      1969918173,
      1970679880,
      1971342890,
-     1972134660
+     1972134660,
+     1972520236
     ],
     "change": [
      0,
@@ -107554,7 +107693,8 @@
      21262821,
      22024528,
      22687538,
-     23479308
+     23479308,
+     23864884
     ],
     "subscribers": [
      2710000,
@@ -107592,17 +107732,18 @@
      2720000,
      2720000,
      2720000,
+     2720000,
      2720000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "media-bfmtv",
      "kind": "media",
      "title": "BFMTV",
      "channel_id": "UCXwDLMDV86ldKoFVc_g8P0g",
      "subscribers": 2720000,
-     "views": 1972134660,
-     "videos": 85439
+     "views": 1972520236,
+     "videos": 85459
     }
    },
    {
@@ -107646,7 +107787,8 @@
      814569667,
      818121020,
      823294508,
-     828586026
+     828586026,
+     830343895
     ],
     "change": [
      0,
@@ -107684,7 +107826,8 @@
      144152710,
      147704063,
      152877551,
-     158169069
+     158169069,
+     159926938
     ],
     "subscribers": [
      1090000,
@@ -107722,17 +107865,18 @@
      1130000,
      1130000,
      1130000,
+     1140000,
      1140000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "media-franceinfo",
      "kind": "media",
      "title": "franceinfo",
      "channel_id": "UCO6K_kkdP-lnSCiO3tPx7WA",
      "subscribers": 1140000,
-     "views": 828586026,
-     "videos": 32094
+     "views": 830343895,
+     "videos": 32155
     }
    },
    {
@@ -107776,7 +107920,8 @@
      10111430,
      10127052,
      10149898,
-     10165072
+     10165072,
+     10169635
     ],
     "change": [
      0,
@@ -107814,7 +107959,8 @@
      1359869,
      1375491,
      1398337,
-     1413511
+     1413511,
+     1418074
     ],
     "subscribers": [
      361000,
@@ -107852,16 +107998,17 @@
      363000,
      363000,
      363000,
+     363000,
      363000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "media-tf1info",
      "kind": "media",
      "title": "TF1",
      "channel_id": "UC26vXhYofHiZDM2ar1zUuwQ",
      "subscribers": 363000,
-     "views": 10165072,
+     "views": 10169635,
      "videos": 65
     }
    },
@@ -107906,7 +108053,8 @@
      1673999688,
      1674850719,
      1675770768,
-     1676791982
+     1676791982,
+     1677133721
     ],
     "change": [
      0,
@@ -107944,7 +108092,8 @@
      25336179,
      26187210,
      27107259,
-     28128473
+     28128473,
+     28470212
     ],
     "subscribers": [
      2240000,
@@ -107982,17 +108131,18 @@
      2250000,
      2250000,
      2250000,
+     2250000,
      2250000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "media-lci",
      "kind": "media",
      "title": "LCI",
      "channel_id": "UCewhc0fvja891XkpIPGRMxQ",
      "subscribers": 2250000,
-     "views": 1676791982,
-     "videos": 14226
+     "views": 1677133721,
+     "videos": 14235
     }
    },
    {
@@ -108036,7 +108186,8 @@
      561015405,
      562831010,
      564463942,
-     565706100
+     565706100,
+     566087255
     ],
     "change": [
      0,
@@ -108074,7 +108225,8 @@
      53601603,
      55417208,
      57050140,
-     58292298
+     58292298,
+     58673453
     ],
     "subscribers": [
      652000,
@@ -108112,17 +108264,18 @@
      663000,
      664000,
      664000,
-     664000
+     664000,
+     665000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "media-cnews",
      "kind": "media",
      "title": "CNEWS",
      "channel_id": "UCXKJrYczY2_fJEZgFPGY0HQ",
-     "subscribers": 664000,
-     "views": 565706100,
-     "videos": 43429
+     "subscribers": 665000,
+     "views": 566087255,
+     "videos": 43478
     }
    },
    {
@@ -108166,7 +108319,8 @@
      865540915,
      866828764,
      868538369,
-     870286303
+     870286303,
+     870887751
     ],
     "change": [
      null,
@@ -108204,7 +108358,8 @@
      70320598,
      71608447,
      73318052,
-     75065986
+     75065986,
+     75667434
     ],
     "subscribers": [
      null,
@@ -108242,17 +108397,18 @@
      324000,
      325000,
      325000,
-     325000
+     325000,
+     326000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "media-m6info",
      "kind": "media",
      "title": "M6 Info",
      "channel_id": "UC3Sk_YpjPd_Lz_oPQfhPQXQ",
-     "subscribers": 325000,
-     "views": 870286303,
-     "videos": 15325
+     "subscribers": 326000,
+     "views": 870887751,
+     "videos": 15342
     }
    },
    {
@@ -108296,7 +108452,8 @@
      271728888,
      271761584,
      271794167,
-     271822218
+     271822218,
+     271831587
     ],
     "change": [
      null,
@@ -108334,7 +108491,8 @@
      1001270,
      1033966,
      1066549,
-     1094600
+     1094600,
+     1103969
     ],
     "subscribers": [
      null,
@@ -108372,17 +108530,18 @@
      419000,
      419000,
      419000,
+     419000,
      419000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "media-francetelevisions",
      "kind": "media",
      "title": "France Télévisions",
      "channel_id": "UCCBR4hxc0hMbWs0IfBljQMg",
      "subscribers": 419000,
-     "views": 271822218,
-     "videos": 7258
+     "views": 271831587,
+     "videos": 7259
     }
    },
    {
@@ -108426,7 +108585,8 @@
      2270767640,
      2271539305,
      2272468289,
-     2273391447
+     2273391447,
+     2273937006
     ],
     "change": [
      0,
@@ -108464,7 +108624,8 @@
      31749835,
      32521500,
      33450484,
-     34373642
+     34373642,
+     34919201
     ],
     "subscribers": [
      1440000,
@@ -108502,17 +108663,18 @@
      1450000,
      1450000,
      1450000,
+     1450000,
      1450000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "media-france-inter",
      "kind": "media",
      "title": "France Inter",
      "channel_id": "UCJldRgT_D7Am-ErRHQZ90uw",
      "subscribers": 1450000,
-     "views": 2273391447,
-     "videos": 53654
+     "views": 2273937006,
+     "videos": 53674
     }
    },
    {
@@ -108556,7 +108718,8 @@
      2018452017,
      2019385301,
      2020182747,
-     2021030026
+     2021030026,
+     2021262821
     ],
     "change": [
      0,
@@ -108594,7 +108757,8 @@
      33770401,
      34703685,
      35501131,
-     36348410
+     36348410,
+     36581205
     ],
     "subscribers": [
      2300000,
@@ -108632,17 +108796,18 @@
      2310000,
      2310000,
      2310000,
+     2310000,
      2310000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "media-europe1",
      "kind": "media",
      "title": "Europe 1",
      "channel_id": "UCIMGfEAERXjmWwQeg15BFsg",
      "subscribers": 2310000,
-     "views": 2021030026,
-     "videos": 182593
+     "views": 2021262821,
+     "videos": 182611
     }
    },
    {
@@ -108686,7 +108851,8 @@
      486141185,
      486923398,
      487974464,
-     489760111
+     489760111,
+     490238297
     ],
     "change": [
      0,
@@ -108724,7 +108890,8 @@
      41434542,
      42216755,
      43267821,
-     45053468
+     45053468,
+     45531654
     ],
     "subscribers": [
      697000,
@@ -108762,17 +108929,18 @@
      722000,
      722000,
      723000,
-     723000
+     723000,
+     724000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "media-radionova",
      "kind": "media",
      "title": "Radio Nova",
      "channel_id": "UCGvjUWz3mGV9cssraATuEsw",
-     "subscribers": 723000,
-     "views": 489760111,
-     "videos": 7766
+     "subscribers": 724000,
+     "views": 490238297,
+     "videos": 7775
     }
    },
    {
@@ -108816,7 +108984,8 @@
      775291372,
      775492349,
      775682036,
-     775846395
+     775846395,
+     775902893
     ],
     "change": [
      0,
@@ -108854,7 +109023,8 @@
      11026237,
      11227214,
      11416901,
-     11581260
+     11581260,
+     11637758
     ],
     "subscribers": [
      2280000,
@@ -108892,17 +109062,18 @@
      2290000,
      2290000,
      2290000,
+     2290000,
      2290000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "media-lemonde",
      "kind": "media",
      "title": "Le Monde",
      "channel_id": "UCYpRDnhk5H8h16jpS84uqsA",
      "subscribers": 2290000,
-     "views": 775846395,
-     "videos": 5519
+     "views": 775902893,
+     "videos": 5521
     }
    },
    {
@@ -108946,7 +109117,8 @@
      338644033,
      338841222,
      339012739,
-     339159078
+     339159078,
+     339215932
     ],
     "change": [
      0,
@@ -108984,7 +109156,8 @@
      10489083,
      10686272,
      10857789,
-     11004128
+     11004128,
+     11060982
     ],
     "subscribers": [
      1190000,
@@ -109022,17 +109195,18 @@
      1210000,
      1210000,
      1210000,
+     1210000,
      1210000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "media-mediapart",
      "kind": "media",
      "title": "Mediapart",
      "channel_id": "UCdnaDhU-LDQrIEEmSIfq0-Q",
      "subscribers": 1210000,
-     "views": 339159078,
-     "videos": 4641
+     "views": 339215932,
+     "videos": 4642
     }
    },
    {
@@ -109076,7 +109250,8 @@
      3843893070,
      3845581922,
      3847339395,
-     3849318544
+     3849318544,
+     3849790426
     ],
     "change": [
      null,
@@ -109114,7 +109289,8 @@
      64758366,
      66447218,
      68204691,
-     70183840
+     70183840,
+     70655722
     ],
     "subscribers": [
      null,
@@ -109152,17 +109328,18 @@
      2140000,
      2140000,
      2140000,
+     2140000,
      2140000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "media-leparisien",
      "kind": "media",
      "title": "Le Parisien",
      "channel_id": "UCfHn_8-ehdem86fEvlFg-Gw",
      "subscribers": 2140000,
-     "views": 3849318544,
-     "videos": 24746
+     "views": 3849790426,
+     "videos": 24750
     }
    },
    {
@@ -109206,7 +109383,8 @@
      186649699,
      187255056,
      187695189,
-     188105927
+     188105927,
+     188304980
     ],
     "change": [
      null,
@@ -109244,7 +109422,8 @@
      18333403,
      18938760,
      19378893,
-     19789631
+     19789631,
+     19988684
     ],
     "subscribers": [
      null,
@@ -109282,17 +109461,18 @@
      99800,
      99900,
      100000,
+     100000,
      100000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "media-w9",
      "kind": "media",
      "title": "W9",
      "channel_id": "UCRpM3yXo53-Ko13G4lKavZg",
      "subscribers": 100000,
-     "views": 188105927,
-     "videos": 3742
+     "views": 188304980,
+     "videos": 3748
     }
    }
   ],
@@ -109338,7 +109518,8 @@
      146266673,
      146442468,
      146609771,
-     146741515
+     146741515,
+     146822801
     ],
     "change": [
      0,
@@ -109376,7 +109557,8 @@
      4380949,
      4556744,
      4724047,
-     4855791
+     4855791,
+     4937077
     ],
     "subscribers": [
      231000,
@@ -109414,17 +109596,18 @@
      233000,
      233000,
      233000,
+     233000,
      233000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "bardella",
      "kind": "influencer",
      "title": "Jordan Bardella",
      "channel_id": "UC3U0VIDgANFaXeOAtt1m5Mw",
      "subscribers": 233000,
-     "views": 146741515,
-     "videos": 1085
+     "views": 146822801,
+     "videos": 1090
     }
    },
    {
@@ -109468,7 +109651,8 @@
      2610,
      2614,
      2614,
-     2614
+     2614,
+     2617
     ],
     "change": [
      0,
@@ -109506,7 +109690,8 @@
      86,
      90,
      90,
-     90
+     90,
+     93
     ],
     "subscribers": [
      738,
@@ -109544,16 +109729,17 @@
      900,
      921,
      925,
-     951
+     951,
+     962
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "tondelier",
      "kind": "influencer",
      "title": "Marine Tondelier",
      "channel_id": "UCziKYvao-gVX9qRaHLBIuBQ",
-     "subscribers": 951,
-     "views": 2614,
+     "subscribers": 962,
+     "views": 2617,
      "videos": 2
     }
    },
@@ -109598,7 +109784,8 @@
      85127657,
      85132109,
      85137696,
-     85141336
+     85141336,
+     85142529
     ],
     "change": [
      0,
@@ -109636,9 +109823,11 @@
      731224,
      735676,
      741263,
-     744903
+     744903,
+     746096
     ],
     "subscribers": [
+     250000,
      250000,
      250000,
      250000,
@@ -109677,13 +109866,13 @@
      250000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "ruffin",
      "kind": "influencer",
      "title": "FRANÇOIS RUFFIN",
      "channel_id": "UCIQGSp79vVch0vO3Efqif_w",
      "subscribers": 250000,
-     "views": 85141336,
+     "views": 85142529,
      "videos": 1279
     }
    },
@@ -109728,7 +109917,8 @@
      123099765,
      123656842,
      124200382,
-     124671138
+     124671138,
+     124829358
     ],
     "change": [
      0,
@@ -109766,7 +109956,8 @@
      28099441,
      28656518,
      29200058,
-     29670814
+     29670814,
+     29829034
     ],
     "subscribers": [
      157000,
@@ -109804,16 +109995,17 @@
      183000,
      183000,
      184000,
+     184000,
      184000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "knafo",
      "kind": "influencer",
      "title": "Sarah Knafo",
      "channel_id": "UC8ba7bn2fuU_lsVweb4YM4Q",
      "subscribers": 184000,
-     "views": 124671138,
+     "views": 124829358,
      "videos": 693
     }
    },
@@ -109858,7 +110050,8 @@
      41011550,
      41036805,
      41063075,
-     41087288
+     41087288,
+     41098225
     ],
     "change": [
      0,
@@ -109896,7 +110089,8 @@
      2239286,
      2264541,
      2290811,
-     2315024
+     2315024,
+     2325961
     ],
     "subscribers": [
      127000,
@@ -109934,16 +110128,17 @@
      129000,
      129000,
      129000,
+     129000,
      129000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "marechal",
      "kind": "influencer",
      "title": "Marion Maréchal",
      "channel_id": "UCwupzUX-SYyt3y4yx8cYdpg",
      "subscribers": 129000,
-     "views": 41087288,
+     "views": 41098225,
      "videos": 579
     }
    },
@@ -109988,7 +110183,8 @@
      62138,
      62158,
      62183,
-     62202
+     62202,
+     62224
     ],
     "change": [
      null,
@@ -110026,7 +110222,8 @@
      502,
      522,
      547,
-     566
+     566,
+     588
     ],
     "subscribers": [
      null,
@@ -110064,16 +110261,17 @@
      454,
      455,
      455,
+     456,
      456
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "chenu",
      "kind": "influencer",
      "title": "Sébastien Chenu",
      "channel_id": "UCLIkvB45uDsLB5VXtkdWi0w",
      "subscribers": 456,
-     "views": 62202,
+     "views": 62224,
      "videos": 83
     }
    },
@@ -110118,7 +110316,8 @@
      10114234,
      10116531,
      10118963,
-     10122753
+     10122753,
+     10123865
     ],
     "change": [
      0,
@@ -110156,7 +110355,8 @@
      121621,
      123918,
      126350,
-     130140
+     130140,
+     131252
     ],
     "subscribers": [
      60400,
@@ -110194,16 +110394,17 @@
      61000,
      61000,
      61000,
+     61000,
      61000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "hassan",
      "kind": "influencer",
      "title": "Rima Hassan",
      "channel_id": "UC33gQfThN0fxgwfwFlNn6XQ",
      "subscribers": 61000,
-     "views": 10122753,
+     "views": 10123865,
      "videos": 138
     }
    },
@@ -110248,7 +110449,8 @@
      47562752,
      47579038,
      47592027,
-     47603172
+     47603172,
+     47607442
     ],
     "change": [
      0,
@@ -110286,7 +110488,8 @@
      765395,
      781681,
      794670,
-     805815
+     805815,
+     810085
     ],
     "subscribers": [
      136000,
@@ -110324,16 +110527,17 @@
      138000,
      138000,
      138000,
+     138000,
      138000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "guiraud",
      "kind": "influencer",
      "title": "David Guiraud",
      "channel_id": "UCNlu6bn_Vu37IDINEpVlEog",
      "subscribers": 138000,
-     "views": 47603172,
+     "views": 47607442,
      "videos": 334
     }
    },
@@ -110378,7 +110582,8 @@
      35607616,
      35652440,
      35720735,
-     35845741
+     35845741,
+     35881327
     ],
     "change": [
      0,
@@ -110416,7 +110621,8 @@
      4924892,
      4969716,
      5038011,
-     5163017
+     5163017,
+     5198603
     ],
     "subscribers": [
      95300,
@@ -110454,17 +110660,18 @@
      104000,
      104000,
      104000,
-     104000
+     104000,
+     105000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "guette",
      "kind": "influencer",
      "title": "Clémence Guetté",
      "channel_id": "UCpU9riAixpc1Xn9Q4i7AkOw",
-     "subscribers": 104000,
-     "views": 35845741,
-     "videos": 617
+     "subscribers": 105000,
+     "views": 35881327,
+     "videos": 618
     }
    },
    {
@@ -110508,7 +110715,8 @@
      107829351,
      107898144,
      107962026,
-     108015223
+     108015223,
+     108078631
     ],
     "change": [
      0,
@@ -110546,7 +110754,8 @@
      3733163,
      3801956,
      3865838,
-     3919035
+     3919035,
+     3982443
     ],
     "subscribers": [
      225000,
@@ -110584,17 +110793,18 @@
      229000,
      229000,
      229000,
+     229000,
      229000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "bompard",
      "kind": "influencer",
      "title": "Manuel Bompard",
      "channel_id": "UCr7r7gh9N45WVwYAmHQ3m3w",
      "subscribers": 229000,
-     "views": 108015223,
-     "videos": 1089
+     "views": 108078631,
+     "videos": 1092
     }
    },
    {
@@ -110638,6 +110848,7 @@
      2157,
      2157,
      2159,
+     2159,
      2159
     ],
     "change": [
@@ -110675,6 +110886,7 @@
      10,
      11,
      11,
+     13,
      13,
      13
     ],
@@ -110714,10 +110926,11 @@
      1080,
      1080,
      1080,
+     1080,
      1080
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "darmanin",
      "kind": "influencer",
      "title": "Gérald DARMANIN",
@@ -110768,7 +110981,8 @@
      101852,
      101866,
      101893,
-     101931
+     101931,
+     101939
     ],
     "change": [
      0,
@@ -110806,7 +111020,8 @@
      2853,
      2867,
      2894,
-     2932
+     2932,
+     2940
     ],
     "subscribers": [
      135,
@@ -110844,16 +111059,17 @@
      141,
      141,
      141,
+     141,
      141
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "faure",
      "kind": "influencer",
      "title": "Olivier Faure",
      "channel_id": "UCZ77yq9aznMT9slLfWOCSlg",
      "subscribers": 141,
-     "views": 101931,
+     "views": 101939,
      "videos": 37
     }
    },
@@ -110898,6 +111114,7 @@
      49008,
      49013,
      49013,
+     49015,
      49015
     ],
     "change": [
@@ -110936,6 +111153,7 @@
      165,
      170,
      170,
+     172,
      172
     ],
     "subscribers": [
@@ -110974,10 +111192,11 @@
      399,
      399,
      399,
+     399,
      399
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "delga",
      "kind": "influencer",
      "title": "La République En Commun",
@@ -111028,6 +111247,7 @@
      15352,
      15353,
      15355,
+     15355,
      15355
     ],
     "change": [
@@ -111065,6 +111285,7 @@
      -1304382,
      -1304382,
      -1304381,
+     -1304379,
      -1304379,
      -1304379
     ],
@@ -111104,10 +111325,11 @@
      7,
      7,
      7,
+     7,
      7
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "wauquiez",
      "kind": "influencer",
      "title": "laurentwauquiez",
@@ -111158,7 +111380,8 @@
      1105657,
      1105838,
      1106044,
-     1106201
+     1106201,
+     1106264
     ],
     "change": [
      0,
@@ -111196,7 +111419,8 @@
      6222,
      6403,
      6609,
-     6766
+     6766,
+     6829
     ],
     "subscribers": [
      5410,
@@ -111234,17 +111458,18 @@
      5420,
      5420,
      5420,
-     5420
+     5420,
+     5410
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "pecresse",
      "kind": "influencer",
      "title": "Valérie Pécresse",
      "channel_id": "UCXAKlEXGwoavQuOMaNBeaXw",
-     "subscribers": 5420,
-     "views": 1106201,
-     "videos": 444
+     "subscribers": 5410,
+     "views": 1106264,
+     "videos": 445
     }
    },
    {
@@ -111288,7 +111513,8 @@
      99402318,
      99418004,
      99498367,
-     99676131
+     99676131,
+     99708708
     ],
     "change": [
      null,
@@ -111326,7 +111552,8 @@
      2114221,
      2129907,
      2210270,
-     2388034
+     2388034,
+     2420611
     ],
     "subscribers": [
      null,
@@ -111364,17 +111591,18 @@
      360000,
      360000,
      360000,
+     360000,
      360000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "panot",
      "kind": "influencer",
      "title": "Mathilde Panot",
      "channel_id": "UCilxiEGEQHVZ25GU_cnyCzg",
      "subscribers": 360000,
-     "views": 99676131,
-     "videos": 1218
+     "views": 99708708,
+     "videos": 1219
     }
    },
    {
@@ -111418,7 +111646,8 @@
      12636436,
      12646142,
      12650886,
-     12681204
+     12681204,
+     12684446
     ],
     "change": [
      null,
@@ -111456,7 +111685,8 @@
      852706,
      862412,
      867156,
-     897474
+     897474,
+     900716
     ],
     "subscribers": [
      null,
@@ -111494,16 +111724,17 @@
      59900,
      59900,
      59900,
-     59900
+     59900,
+     60000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "aubry",
      "kind": "influencer",
      "title": "Manon Aubry",
      "channel_id": "UCyX-_BipdNpdFgeZEQBNstA",
-     "subscribers": 59900,
-     "views": 12681204,
+     "subscribers": 60000,
+     "views": 12684446,
      "videos": 903
     }
    },
@@ -111548,7 +111779,8 @@
      39080,
      39146,
      39173,
-     39204
+     39204,
+     39210
     ],
     "change": [
      null,
@@ -111586,7 +111818,8 @@
      2950,
      3016,
      3043,
-     3074
+     3074,
+     3080
     ],
     "subscribers": [
      null,
@@ -111624,16 +111857,17 @@
      352,
      351,
      351,
-     351
+     351,
+     357
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "vallaud",
      "kind": "influencer",
      "title": "BorisVallaud",
      "channel_id": "UCScGc5Cd6h3Y_djPloqI7UA",
-     "subscribers": 351,
-     "views": 39204,
+     "subscribers": 357,
+     "views": 39210,
      "videos": 55
     }
    },
@@ -111678,7 +111912,8 @@
      253964,
      254191,
      254297,
-     254439
+     254439,
+     254464
     ],
     "change": [
      null,
@@ -111716,7 +111951,8 @@
      3382,
      3609,
      3715,
-     3857
+     3857,
+     3882
     ],
     "subscribers": [
      null,
@@ -111754,16 +111990,17 @@
      623,
      623,
      624,
+     623,
      623
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "guedj",
      "kind": "influencer",
      "title": "Jérôme Guedj",
      "channel_id": "UCWsy5JK3eZSZp2YVekifHNQ",
      "subscribers": 623,
-     "views": 254439,
+     "views": 254464,
      "videos": 216
     }
    },
@@ -111808,6 +112045,7 @@
      1243,
      1243,
      1246,
+     1246,
      1246
     ],
     "change": [
@@ -111845,6 +112083,7 @@
      4,
      4,
      4,
+     7,
      7,
      7
     ],
@@ -111884,10 +112123,11 @@
      15,
      15,
      15,
+     15,
      15
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "geoffroy",
      "kind": "influencer",
      "title": "Hélène Geoffroy 2020",
@@ -111938,7 +112178,8 @@
      4363804,
      4366463,
      4367643,
-     4381582
+     4381582,
+     4384648
     ],
     "change": [
      null,
@@ -111976,7 +112217,8 @@
      64896,
      67555,
      68735,
-     82674
+     82674,
+     85740
     ],
     "subscribers": [
      null,
@@ -112014,16 +112256,17 @@
      19400,
      19400,
      19400,
+     19400,
      19400
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "bellamy",
      "kind": "influencer",
      "title": "François-Xavier Bellamy",
      "channel_id": "UC7dqnnA1NyHvUiZgyK_vMiQ",
      "subscribers": 19400,
-     "views": 4381582,
+     "views": 4384648,
      "videos": 899
     }
    },
@@ -112068,6 +112311,7 @@
      20277,
      20278,
      20278,
+     20278,
      20278
     ],
     "change": [
@@ -112104,6 +112348,7 @@
      11,
      11,
      11,
+     12,
      12,
      12,
      12
@@ -112144,15 +112389,16 @@
      59,
      59,
      59,
-     59
+     59,
+     60
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "bertrand",
      "kind": "influencer",
      "title": "Xavier Bertrand Officiel",
      "channel_id": "UCZgZMerNKBkXf0seibfKzJQ",
-     "subscribers": 59,
+     "subscribers": 60,
      "views": 20278,
      "videos": 22
     }
@@ -112198,6 +112444,7 @@
      47106,
      47112,
      47120,
+     47129,
      47129
     ],
     "change": [
@@ -112236,6 +112483,7 @@
      0,
      6,
      14,
+     23,
      23
     ],
     "subscribers": [
@@ -112274,10 +112522,11 @@
      326,
      326,
      326,
+     326,
      326
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "maillard",
      "kind": "influencer",
      "title": "Sylvain Maillard",
@@ -112328,7 +112577,8 @@
      814750,
      814767,
      814777,
-     814791
+     814791,
+     814807
     ],
     "change": [
      null,
@@ -112366,7 +112616,8 @@
      922,
      939,
      949,
-     963
+     963,
+     979
     ],
     "subscribers": [
      null,
@@ -112404,16 +112655,17 @@
      3360,
      3360,
      3360,
+     3360,
      3360
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "jadot",
      "kind": "influencer",
      "title": "Yannick Jadot 2022",
      "channel_id": "UCw7v4zI01GNLUO6jYgIHx0w",
      "subscribers": 3360,
-     "views": 814791,
+     "views": 814807,
      "videos": 248
     }
    },
@@ -112458,7 +112710,8 @@
      27522,
      27522,
      27522,
-     27523
+     27523,
+     27526
     ],
     "change": [
      null,
@@ -112496,7 +112749,8 @@
      27522,
      27522,
      27522,
-     27523
+     27523,
+     27526
     ],
     "subscribers": [
      null,
@@ -112534,16 +112788,17 @@
      207,
      207,
      207,
+     207,
      207
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "bournazel",
      "kind": "influencer",
      "title": "Pierre-Yves Bournazel",
      "channel_id": "UCODxvcNsW3aadQfVaUvpNYQ",
      "subscribers": 207,
-     "views": 27523,
+     "views": 27526,
      "videos": 225
     }
    },
@@ -112588,7 +112843,8 @@
      109141994,
      109173194,
      109199146,
-     109210733
+     109210733,
+     109214619
     ],
     "change": [
      null,
@@ -112626,7 +112882,8 @@
      1610477,
      1641677,
      1667629,
-     1679216
+     1679216,
+     1683102
     ],
     "subscribers": [
      null,
@@ -112664,17 +112921,18 @@
      374000,
      374000,
      374000,
+     374000,
      374000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "leaument",
      "kind": "influencer",
      "title": "Antoine Léaument",
      "channel_id": "UC3q3FLPQtuWWv1uTkTfpEtw",
      "subscribers": 374000,
-     "views": 109210733,
-     "videos": 1265
+     "views": 109214619,
+     "videos": 1266
     }
    },
    {
@@ -112718,7 +112976,8 @@
      331383716,
      331635717,
      331836157,
-     332117851
+     332117851,
+     332213878
     ],
     "change": [
      null,
@@ -112756,7 +113015,8 @@
      0,
      252001,
      452441,
-     734135
+     734135,
+     830162
     ],
     "subscribers": [
      null,
@@ -112794,17 +113054,18 @@
      687000,
      687000,
      687000,
+     687000,
      687000
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "philippot",
      "kind": "influencer",
      "title": "FLORIAN PHILIPPOT",
      "channel_id": "UClaa_CwoQEmSo9Mb_M1f91g",
      "subscribers": 687000,
-     "views": 332117851,
-     "videos": 2727
+     "views": 332213878,
+     "videos": 2728
     }
    },
    {
@@ -112848,7 +113109,8 @@
      112902,
      112939,
      112955,
-     112982
+     112982,
+     112987
     ],
     "change": [
      null,
@@ -112886,7 +113148,8 @@
      0,
      37,
      53,
-     80
+     80,
+     85
     ],
     "subscribers": [
      null,
@@ -112924,22 +113187,100 @@
      869,
      869,
      869,
+     869,
      869
     ],
     "latest": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "id": "toussaint",
      "kind": "influencer",
      "title": "Marie Toussaint Officiel",
      "channel_id": "UCLf-Ae7mCggCvwMnbKeUw7Q",
      "subscribers": 869,
-     "views": 112982,
+     "views": 112987,
      "videos": 184
     }
    }
   ]
  },
  "interview_videos": [
+  {
+   "video_id": "BNn6VFq2UUU",
+   "title": "Kevin Bossuet : «Bien sûr que le Rassemblement national a peur de David Lisnard.»",
+   "channel": "CNews",
+   "published": "2026-12-01T22:04:33Z",
+   "candidates": [
+    "David Lisnard"
+   ],
+   "views": 774,
+   "url": "https://www.youtube.com/watch?v=BNn6VFq2UUU"
+  },
+  {
+   "video_id": "LPC1UnhseYU",
+   "title": "Hélène Roué : «David Lisnard prouve à tout le monde qu’il a des choses à dire aux Français.»",
+   "channel": "CNews",
+   "published": "2026-12-01T22:00:09Z",
+   "candidates": [
+    "David Lisnard"
+   ],
+   "views": 362,
+   "url": "https://www.youtube.com/watch?v=LPC1UnhseYU"
+  },
+  {
+   "video_id": "XN5lDAtuy9g",
+   "title": "Gabrielle Cluzel réagit aux propos de Jean-Luc Mélenchon qui affirme que «La France n’existe pas».",
+   "channel": "CNews",
+   "published": "2026-12-01T18:45:42Z",
+   "candidates": [
+    "Jean-Luc Mélenchon"
+   ],
+   "views": 11833,
+   "url": "https://www.youtube.com/watch?v=XN5lDAtuy9g"
+  },
+  {
+   "video_id": "tOJNFqcvtK8",
+   "title": "Raphaël Glucksmann revient sur son apparition dans \"OSS 117\"｜LCI",
+   "channel": "LCI",
+   "published": "2026-12-01T16:37:41Z",
+   "candidates": [
+    "Raphaël Glucksmann"
+   ],
+   "views": 4268,
+   "url": "https://www.youtube.com/watch?v=tOJNFqcvtK8"
+  },
+  {
+   "video_id": "RURxeM6Q0QI",
+   "title": "Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
+   "channel": "BFM TV",
+   "published": "2026-12-01T14:52:07Z",
+   "candidates": [
+    "Jean-Luc Mélenchon"
+   ],
+   "views": 54072,
+   "url": "https://www.youtube.com/watch?v=RURxeM6Q0QI"
+  },
+  {
+   "video_id": "YLuuBl4lj9E",
+   "title": "Accord entre LFI et les Écologistes: \"Une très bonne nouvelle\" salue Jean-Luc Mélenchon",
+   "channel": "BFM TV",
+   "published": "2026-12-01T14:46:36Z",
+   "candidates": [
+    "Jean-Luc Mélenchon"
+   ],
+   "views": 16278,
+   "url": "https://www.youtube.com/watch?v=YLuuBl4lj9E"
+  },
+  {
+   "video_id": "r1SH-SP2dbE",
+   "title": "Jean-Luc Mélenchon peut-il gagner la présidentielle ?",
+   "channel": "LCI",
+   "published": "2026-12-01T13:30:05Z",
+   "candidates": [
+    "Jean-Luc Mélenchon"
+   ],
+   "views": 53683,
+   "url": "https://www.youtube.com/watch?v=r1SH-SP2dbE"
+  },
   {
    "video_id": "HVt_wNVy17U",
    "title": "Présidentielle : Raphaël Glucksmann invité de Darius Rochebin｜LCI",
@@ -112948,7 +113289,7 @@
    "candidates": [
     "Raphaël Glucksmann"
    ],
-   "views": 11709,
+   "views": 37013,
    "url": "https://www.youtube.com/watch?v=HVt_wNVy17U"
   },
   {
@@ -112959,7 +113300,7 @@
    "candidates": [
     "Fabien Roussel"
    ],
-   "views": 2055,
+   "views": 6269,
    "url": "https://www.youtube.com/watch?v=aJZni9H68Nk"
   },
   {
@@ -112970,7 +113311,7 @@
    "candidates": [
     "Fabien Roussel"
    ],
-   "views": 677,
+   "views": 1691,
    "url": "https://www.youtube.com/watch?v=k7LxYB3qz3k"
   },
   {
@@ -112981,7 +113322,7 @@
    "candidates": [
     "Fabien Roussel"
    ],
-   "views": 1391,
+   "views": 2032,
    "url": "https://www.youtube.com/watch?v=L_I5Odiz96g"
   },
   {
@@ -112992,7 +113333,7 @@
    "candidates": [
     "Fabien Roussel"
    ],
-   "views": 550,
+   "views": 1218,
    "url": "https://www.youtube.com/watch?v=_HdSIqckxnw"
   },
   {
@@ -113003,7 +113344,7 @@
    "candidates": [
     "Fabien Roussel"
    ],
-   "views": 155,
+   "views": 439,
    "url": "https://www.youtube.com/watch?v=pYNVb4n_M6M"
   },
   {
@@ -113014,7 +113355,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 2601,
+   "views": 3204,
    "url": "https://www.youtube.com/watch?v=y1Hkmt7CZXE"
   },
   {
@@ -113025,7 +113366,7 @@
    "candidates": [
     "Gabriel Attal"
    ],
-   "views": 23362,
+   "views": 51303,
    "url": "https://www.youtube.com/watch?v=2Et0nBITyJg"
   },
   {
@@ -113036,7 +113377,7 @@
    "candidates": [
     "Édouard Philippe"
    ],
-   "views": 8582,
+   "views": 10281,
    "url": "https://www.youtube.com/watch?v=Hpq3Kc_mkXY"
   },
   {
@@ -113047,7 +113388,7 @@
    "candidates": [
     "Édouard Philippe"
    ],
-   "views": 38433,
+   "views": 53047,
    "url": "https://www.youtube.com/watch?v=wz192ZI-Vrg"
   },
   {
@@ -113058,7 +113399,7 @@
    "candidates": [
     "Teddy Riner"
    ],
-   "views": 9946,
+   "views": 11573,
    "url": "https://www.youtube.com/watch?v=kEJ-1i0Bumg"
   },
   {
@@ -113069,7 +113410,7 @@
    "candidates": [
     "Jean-Luc Mélenchon"
    ],
-   "views": 7184,
+   "views": 9694,
    "url": "https://www.youtube.com/watch?v=3IRPwkSUMX4"
   },
   {
@@ -113080,7 +113421,7 @@
    "candidates": [
     "Jean-Luc Mélenchon"
    ],
-   "views": 1611,
+   "views": 1835,
    "url": "https://www.youtube.com/watch?v=XrcrEC--aw4"
   },
   {
@@ -113091,7 +113432,7 @@
    "candidates": [
     "Jean-Luc Mélenchon"
    ],
-   "views": 17606,
+   "views": 21375,
    "url": "https://www.youtube.com/watch?v=Xh63_VssRpQ"
   },
   {
@@ -113102,7 +113443,7 @@
    "candidates": [
     "Teddy Riner"
    ],
-   "views": 2359,
+   "views": 2527,
    "url": "https://www.youtube.com/watch?v=PwL0-s1IWOM"
   },
   {
@@ -113113,7 +113454,7 @@
    "candidates": [
     "Fabien Roussel"
    ],
-   "views": 23478,
+   "views": 24615,
    "url": "https://www.youtube.com/watch?v=VAPx9BZXXHk"
   },
   {
@@ -113124,7 +113465,7 @@
    "candidates": [
     "Fabien Roussel"
    ],
-   "views": 14180,
+   "views": 14512,
    "url": "https://www.youtube.com/watch?v=BDi6gAZIzL0"
   },
   {
@@ -113136,7 +113477,7 @@
     "Marine Le Pen",
     "David Lisnard"
    ],
-   "views": 31794,
+   "views": 32763,
    "url": "https://www.youtube.com/watch?v=0FR7634naqw"
   },
   {
@@ -113147,7 +113488,7 @@
    "candidates": [
     "Gabriel Attal"
    ],
-   "views": 24327,
+   "views": 24694,
    "url": "https://www.youtube.com/watch?v=K5MgoESjAJs"
   },
   {
@@ -113159,7 +113500,7 @@
     "Gabriel Attal",
     "Éric Zemmour"
    ],
-   "views": 6951,
+   "views": 6956,
    "url": "https://www.youtube.com/watch?v=KQ87fsQySrQ"
   },
   {
@@ -113170,7 +113511,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 56995,
+   "views": 58545,
    "url": "https://www.youtube.com/watch?v=fZJFYCJY5nA"
   },
   {
@@ -113181,7 +113522,7 @@
    "candidates": [
     "Teddy Riner"
    ],
-   "views": 50388,
+   "views": 50543,
    "url": "https://www.youtube.com/watch?v=UFhZvYzOY5g"
   },
   {
@@ -113192,7 +113533,7 @@
    "candidates": [
     "Teddy Riner"
    ],
-   "views": 7038,
+   "views": 7305,
    "url": "https://www.youtube.com/watch?v=-3gBtvDLvh8"
   },
   {
@@ -113204,7 +113545,7 @@
     "Marine Le Pen",
     "Jean-Luc Mélenchon"
    ],
-   "views": 14511,
+   "views": 14560,
    "url": "https://www.youtube.com/watch?v=UsLL-1ufb7o"
   },
   {
@@ -113215,7 +113556,7 @@
    "candidates": [
     "Teddy Riner"
    ],
-   "views": 19225,
+   "views": 19675,
    "url": "https://www.youtube.com/watch?v=aTO8y7qpD_0"
   },
   {
@@ -113226,7 +113567,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 6069,
+   "views": 6066,
    "url": "https://www.youtube.com/watch?v=iYdo7poLbd4"
   },
   {
@@ -113237,7 +113578,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 16350,
+   "views": 16423,
    "url": "https://www.youtube.com/watch?v=Pwg1mF9hi1A"
   },
   {
@@ -113248,7 +113589,7 @@
    "candidates": [
     "Teddy Riner"
    ],
-   "views": 4545,
+   "views": 4548,
    "url": "https://www.youtube.com/watch?v=p4Ad6UViY-0"
   },
   {
@@ -113260,7 +113601,7 @@
     "Marine Le Pen",
     "David Lisnard"
    ],
-   "views": 13361,
+   "views": 13457,
    "url": "https://www.youtube.com/watch?v=ssIsf31K9q0"
   },
   {
@@ -113271,7 +113612,7 @@
    "candidates": [
     "Jean-Luc Mélenchon"
    ],
-   "views": 61990,
+   "views": 62814,
    "url": "https://www.youtube.com/watch?v=Yy0Vizar3hU"
   },
   {
@@ -113282,7 +113623,7 @@
    "candidates": [
     "Teddy Riner"
    ],
-   "views": 88395,
+   "views": 90603,
    "url": "https://www.youtube.com/watch?v=tZLT9oeDWHU"
   },
   {
@@ -113293,7 +113634,7 @@
    "candidates": [
     "Jean-Luc Mélenchon"
    ],
-   "views": 148888,
+   "views": 150947,
    "url": "https://www.youtube.com/watch?v=Vd_OHv9cR6k"
   },
   {
@@ -113304,7 +113645,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 9172,
+   "views": 9285,
    "url": "https://www.youtube.com/watch?v=6225WG7cMxA"
   },
   {
@@ -113315,7 +113656,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 6912,
+   "views": 6940,
    "url": "https://www.youtube.com/watch?v=Eg_ZgdbKrGU"
   },
   {
@@ -113326,7 +113667,7 @@
    "candidates": [
     "Teddy Riner"
    ],
-   "views": 28943,
+   "views": 29029,
    "url": "https://www.youtube.com/watch?v=49z9vm0qOFg"
   },
   {
@@ -113337,7 +113678,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 8997,
+   "views": 9043,
    "url": "https://www.youtube.com/watch?v=t2gtsqX_QWk"
   },
   {
@@ -113348,7 +113689,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 27196,
+   "views": 27252,
    "url": "https://www.youtube.com/watch?v=QzW1C0eRT0k"
   },
   {
@@ -113359,7 +113700,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 17010,
+   "views": 17128,
    "url": "https://www.youtube.com/watch?v=oXTux_ZagFk"
   },
   {
@@ -113370,7 +113711,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 20134,
+   "views": 20171,
    "url": "https://www.youtube.com/watch?v=sIHzBynZNo8"
   },
   {
@@ -113381,7 +113722,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 15593,
+   "views": 15610,
    "url": "https://www.youtube.com/watch?v=bpAKxwK_e04"
   },
   {
@@ -113392,7 +113733,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 20333,
+   "views": 20379,
    "url": "https://www.youtube.com/watch?v=ZXUxWqvS_Ts"
   },
   {
@@ -113403,7 +113744,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 128287,
+   "views": 132309,
    "url": "https://www.youtube.com/watch?v=y_l_CyVM9DY"
   },
   {
@@ -113414,7 +113755,7 @@
    "candidates": [
     "Jean-Luc Mélenchon"
    ],
-   "views": 21063,
+   "views": 21143,
    "url": "https://www.youtube.com/watch?v=eoPhcO2x1Mc"
   },
   {
@@ -113425,7 +113766,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 4597,
+   "views": 4543,
    "url": "https://www.youtube.com/watch?v=gQd5sxZ-Y_E"
   },
   {
@@ -113436,7 +113777,7 @@
    "candidates": [
     "Jean-Luc Mélenchon"
    ],
-   "views": 36369,
+   "views": 36491,
    "url": "https://www.youtube.com/watch?v=vZaABIAfj84"
   },
   {
@@ -113447,7 +113788,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 2967,
+   "views": 2968,
    "url": "https://www.youtube.com/watch?v=i9wKe9tt1V0"
   },
   {
@@ -113458,7 +113799,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 18570,
+   "views": 18576,
    "url": "https://www.youtube.com/watch?v=hakcYrqoC7I"
   },
   {
@@ -113469,7 +113810,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 4775,
+   "views": 4821,
    "url": "https://www.youtube.com/watch?v=RQ72lr4YeFI"
   },
   {
@@ -113480,7 +113821,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 2640,
+   "views": 2642,
    "url": "https://www.youtube.com/watch?v=HUgjfkGG94c"
   },
   {
@@ -113491,7 +113832,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 23157,
+   "views": 23206,
    "url": "https://www.youtube.com/watch?v=Bt-Q2eLH8Ok"
   },
   {
@@ -113502,7 +113843,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 28275,
+   "views": 28282,
    "url": "https://www.youtube.com/watch?v=IxIxPNWuMkc"
   },
   {
@@ -113513,7 +113854,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 1931,
+   "views": 1933,
    "url": "https://www.youtube.com/watch?v=QcvOOO4YJSE"
   },
   {
@@ -113524,88 +113865,319 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 8235,
+   "views": 8284,
    "url": "https://www.youtube.com/watch?v=2o7x50VY9NM"
-  },
-  {
-   "video_id": "AI4hKyE842w",
-   "title": "Eric Zemmour : «Nous voulons réduire la durée du chômage de 18 mois à un an d'indemnisation»",
-   "channel": "CNews",
-   "published": "2026-11-26T21:02:46Z",
-   "candidates": [
-    "Éric Zemmour"
-   ],
-   "views": 17087,
-   "url": "https://www.youtube.com/watch?v=AI4hKyE842w"
-  },
-  {
-   "video_id": "Vb2WvG72p00",
-   "title": "Eric Zemmour : «Chez Reconquête!, nous avons un plan pour améliorer le taux d'emploi»",
-   "channel": "CNews",
-   "published": "2026-11-26T20:57:16Z",
-   "candidates": [
-    "Éric Zemmour"
-   ],
-   "views": 9259,
-   "url": "https://www.youtube.com/watch?v=Vb2WvG72p00"
-  },
-  {
-   "video_id": "jBM9F3Cs28E",
-   "title": "Éric Zemmour : «Le système par répartition est mauvais»",
-   "channel": "CNews",
-   "published": "2026-11-26T20:54:17Z",
-   "candidates": [
-    "Éric Zemmour"
-   ],
-   "views": 5886,
-   "url": "https://www.youtube.com/watch?v=jBM9F3Cs28E"
-  },
-  {
-   "video_id": "A-rsxL2wgj4",
-   "title": "Eric Zemmour : «Je pense qu'il faut supprimer l'Arcom»",
-   "channel": "CNews",
-   "published": "2026-11-26T20:50:35Z",
-   "candidates": [
-    "Éric Zemmour"
-   ],
-   "views": 2607,
-   "url": "https://www.youtube.com/watch?v=A-rsxL2wgj4"
-  },
-  {
-   "video_id": "NK6_4CGqswU",
-   "title": "Eric Zemmour réagit à la demande de suspension de CNEWS",
-   "channel": "CNews",
-   "published": "2026-11-26T20:47:56Z",
-   "candidates": [
-    "Éric Zemmour"
-   ],
-   "views": 6076,
-   "url": "https://www.youtube.com/watch?v=NK6_4CGqswU"
-  },
-  {
-   "video_id": "vtDeWCTuF2M",
-   "title": "Eric Zemmour : «Le vrai problème de l'école est l'effondrement du niveau scolaire»",
-   "channel": "CNews",
-   "published": "2026-11-26T20:42:02Z",
-   "candidates": [
-    "Éric Zemmour"
-   ],
-   "views": 12494,
-   "url": "https://www.youtube.com/watch?v=vtDeWCTuF2M"
-  },
-  {
-   "video_id": "0USjhFFpFJ0",
-   "title": "Éric Zemmour : «Le collège unique est la mère de toutes les catastrophes»",
-   "channel": "CNews",
-   "published": "2026-11-26T20:41:50Z",
-   "candidates": [
-    "Éric Zemmour"
-   ],
-   "views": 2987,
-   "url": "https://www.youtube.com/watch?v=0USjhFFpFJ0"
   }
  ],
  "own_videos": [
+  {
+   "video_id": "qvhDvTK4yAQ",
+   "title": "Au centre pénitentiaire de Ducos, en Martinique.",
+   "channel": "Jordan Bardella",
+   "published": "2026-12-01T22:55:12Z",
+   "candidates": [
+    "Jordan Bardella"
+   ],
+   "views": 1187,
+   "url": "https://www.youtube.com/watch?v=qvhDvTK4yAQ"
+  },
+  {
+   "video_id": "tPYm47_Ows8",
+   "title": "Jordan Bardella sur France Info : « Aux Antilles, 1 habitant sur 3 n'a pas accès à l'eau potable. »",
+   "channel": "Jordan Bardella",
+   "published": "2026-12-01T22:00:20Z",
+   "candidates": [
+    "Jordan Bardella"
+   ],
+   "views": 700,
+   "url": "https://www.youtube.com/watch?v=tPYm47_Ows8"
+  },
+  {
+   "video_id": "QkqtgbhdxXI",
+   "title": "La révolte des jeunes est un point de départ | Nathalie Arthaud sur BFM TV",
+   "channel": "Nathalie Arthaud",
+   "published": "2026-12-01T21:22:29Z",
+   "candidates": [
+    "Nathalie Arthaud"
+   ],
+   "views": 86,
+   "url": "https://www.youtube.com/watch?v=QkqtgbhdxXI"
+  },
+  {
+   "video_id": "j6Tio6_SHVY",
+   "title": "Les étudiants qui font l'effort de travailler doivent toucher une prime d'activité !",
+   "channel": "Marine Le Pen",
+   "published": "2026-12-01T20:30:31Z",
+   "candidates": [
+    "Marine Le Pen"
+   ],
+   "views": 974,
+   "url": "https://www.youtube.com/watch?v=j6Tio6_SHVY"
+  },
+  {
+   "video_id": "ik9CsL5CS54",
+   "title": "🫶🏻",
+   "channel": "Marine Le Pen",
+   "published": "2026-12-01T20:09:08Z",
+   "candidates": [
+    "Marine Le Pen"
+   ],
+   "views": 4904,
+   "url": "https://www.youtube.com/watch?v=ik9CsL5CS54"
+  },
+  {
+   "video_id": "mD9mtUQuDhI",
+   "title": "« Le pari de la vérité », à retrouver dès maintenant en pré-commande.",
+   "channel": "Édouard Philippe",
+   "published": "2026-12-01T19:21:28Z",
+   "candidates": [
+    "Édouard Philippe"
+   ],
+   "views": 1674,
+   "url": "https://www.youtube.com/watch?v=mD9mtUQuDhI"
+  },
+  {
+   "video_id": "uad1Dz4EHww",
+   "title": "Robert Ménard condamné pour avoir refusé de marier un ressortissant algérien sous OQTF.",
+   "channel": "Nicolas Dupont-Aignan",
+   "published": "2026-12-01T18:58:07Z",
+   "candidates": [
+    "Nicolas Dupont-Aignan"
+   ],
+   "views": 3610,
+   "url": "https://www.youtube.com/watch?v=uad1Dz4EHww"
+  },
+  {
+   "video_id": "1keBITybQ4Y",
+   "title": "EN DIRECT | Je vous présente ma vision pour que la France prenne un temps d'avance.",
+   "channel": "Gabriel Attal",
+   "published": "2026-12-01T18:51:23Z",
+   "candidates": [
+    "Gabriel Attal"
+   ],
+   "views": 0,
+   "url": "https://www.youtube.com/watch?v=1keBITybQ4Y"
+  },
+  {
+   "video_id": "TrSWVHv8N_8",
+   "title": "La jeunesse n’a pas à attendre demain pour être souveraine. Le droit de vote doit commencer à 16 ans",
+   "channel": "Mathilde Panot",
+   "published": "2026-12-01T18:18:01Z",
+   "candidates": [
+    "Mathilde Panot"
+   ],
+   "views": 4665,
+   "url": "https://www.youtube.com/watch?v=TrSWVHv8N_8"
+  },
+  {
+   "video_id": "UMh58eku1ns",
+   "title": "MACRON, LE PYROMANE DE LA DETTE !",
+   "channel": "Jordan Bardella",
+   "published": "2026-12-01T18:00:11Z",
+   "candidates": [
+    "Jordan Bardella"
+   ],
+   "views": 6257,
+   "url": "https://www.youtube.com/watch?v=UMh58eku1ns"
+  },
+  {
+   "video_id": "NXTctwMetoc",
+   "title": "📣 Réunion publique à Saint-Brieuc !",
+   "channel": "Manuel Bompard",
+   "published": "2026-12-01T17:27:05Z",
+   "candidates": [
+    "Manuel Bompard"
+   ],
+   "views": 5199,
+   "url": "https://www.youtube.com/watch?v=NXTctwMetoc"
+  },
+  {
+   "video_id": "sNVQo-hkk-s",
+   "title": "Si l'Ukraine tombe, c'est l'Union européenne derrière.",
+   "channel": "Gabriel Attal",
+   "published": "2026-12-01T17:18:59Z",
+   "candidates": [
+    "Gabriel Attal"
+   ],
+   "views": 434,
+   "url": "https://www.youtube.com/watch?v=sNVQo-hkk-s"
+  },
+  {
+   "video_id": "fD0-5QcjRC8",
+   "title": "Le bulletin de vote les effraie",
+   "channel": "Antoine Léaument",
+   "published": "2026-12-01T17:05:20Z",
+   "candidates": [
+    "Antoine Léaument"
+   ],
+   "views": 5912,
+   "url": "https://www.youtube.com/watch?v=fD0-5QcjRC8"
+  },
+  {
+   "video_id": "fka-Q1tRmRg",
+   "title": "« 'C'est en allant vers la mer que le fleuve reste fidèle à sa source' disait Jean Jaurès. »",
+   "channel": "David Lisnard",
+   "published": "2026-12-01T17:01:19Z",
+   "candidates": [
+    "David Lisnard"
+   ],
+   "views": 4219,
+   "url": "https://www.youtube.com/watch?v=fka-Q1tRmRg"
+  },
+  {
+   "video_id": "Q3pfFSHip_U",
+   "title": "Les citoyens ne sont pas des enfants, ce sont des adultes. Faites un don pour nous soutenir : https…",
+   "channel": "Natacha Polony",
+   "published": "2026-12-01T17:01:18Z",
+   "candidates": [
+    "Natacha Polony"
+   ],
+   "views": 1348,
+   "url": "https://www.youtube.com/watch?v=Q3pfFSHip_U"
+  },
+  {
+   "video_id": "Cl4QJut0ws8",
+   "title": "Ce qui vient de se passer en Espagne est une catastrophe européenne.",
+   "channel": "Jean-Luc Mélenchon",
+   "published": "2026-12-01T16:56:37Z",
+   "candidates": [
+    "Jean-Luc Mélenchon"
+   ],
+   "views": 185416,
+   "url": "https://www.youtube.com/watch?v=Cl4QJut0ws8"
+  },
+  {
+   "video_id": "8qHRhTjArEk",
+   "title": "Vie chère, monopoles, héritage colonial : qui profite de la crise à La Réunion ?",
+   "channel": "Clémence Guetté",
+   "published": "2026-12-01T16:18:37Z",
+   "candidates": [
+    "Clémence Guetté"
+   ],
+   "views": 8010,
+   "url": "https://www.youtube.com/watch?v=8qHRhTjArEk"
+  },
+  {
+   "video_id": "gsHNpqOKy8A",
+   "title": "Travailler plus tôt pour partir plus tôt à la retraite",
+   "channel": "Marine Le Pen",
+   "published": "2026-12-01T16:00:33Z",
+   "candidates": [
+    "Marine Le Pen"
+   ],
+   "views": 9317,
+   "url": "https://www.youtube.com/watch?v=gsHNpqOKy8A"
+  },
+  {
+   "video_id": "KbYdCzNcaKw",
+   "title": "LISNARD, CONTREBANDIER DU MACRONISME !",
+   "channel": "Jordan Bardella",
+   "published": "2026-12-01T16:00:06Z",
+   "candidates": [
+    "Jordan Bardella"
+   ],
+   "views": 13852,
+   "url": "https://www.youtube.com/watch?v=KbYdCzNcaKw"
+  },
+  {
+   "video_id": "vFnECJEUMvc",
+   "title": "Avec l'Oeuvre d'Orient au sud du Liban frappé par la guerre",
+   "channel": "Valérie Pécresse",
+   "published": "2026-12-01T15:39:24Z",
+   "candidates": [
+    "Valérie Pécresse"
+   ],
+   "views": 39,
+   "url": "https://www.youtube.com/watch?v=vFnECJEUMvc"
+  },
+  {
+   "video_id": "tGd4f0a2aHg",
+   "title": "Présent à la manifestation à l’appel de l’intersyndicale !",
+   "channel": "Manuel Bompard",
+   "published": "2026-12-01T15:04:34Z",
+   "candidates": [
+    "Manuel Bompard"
+   ],
+   "views": 10097,
+   "url": "https://www.youtube.com/watch?v=tGd4f0a2aHg"
+  },
+  {
+   "video_id": "8ngeE4x5IA8",
+   "title": "\"Plus de la moitié de la dette publique est détenue par des étrangers.\" @david_lisnard",
+   "channel": "David Lisnard",
+   "published": "2026-12-01T14:43:27Z",
+   "candidates": [
+    "David Lisnard"
+   ],
+   "views": 13247,
+   "url": "https://www.youtube.com/watch?v=8ngeE4x5IA8"
+  },
+  {
+   "video_id": "f_f-juzxNVA",
+   "title": "Jordan Bardella sur Martinique 1ère : « Nous souhaitons mettre en place le patriotisme économique. »",
+   "channel": "Jordan Bardella",
+   "published": "2026-12-01T14:02:01Z",
+   "candidates": [
+    "Jordan Bardella"
+   ],
+   "views": 27008,
+   "url": "https://www.youtube.com/watch?v=f_f-juzxNVA"
+  },
+  {
+   "video_id": "73tKhBP2BkQ",
+   "title": "Décès de Jean-Michel Trogneux : ce qui se passe vraiment à l’Élysée !",
+   "channel": "Florian Philippot",
+   "published": "2026-12-01T14:00:23Z",
+   "candidates": [
+    "Florian Philippot"
+   ],
+   "views": 147091,
+   "url": "https://www.youtube.com/watch?v=73tKhBP2BkQ"
+  },
+  {
+   "video_id": "O9nDopgiPlM",
+   "title": "Est-il possible d'augmenter les salaires ? #lecampdestravailleurs #nathaliearthaud #greve #cac40",
+   "channel": "Nathalie Arthaud",
+   "published": "2026-12-01T14:00:16Z",
+   "candidates": [
+    "Nathalie Arthaud"
+   ],
+   "views": 1371,
+   "url": "https://www.youtube.com/watch?v=O9nDopgiPlM"
+  },
+  {
+   "video_id": "--lzv_24u_Q",
+   "title": "Bac+5 pour gagner le SMIC : c'est un mensonge qu'on a vendu à la jeunesse !",
+   "channel": "Marine Le Pen",
+   "published": "2026-12-01T13:00:39Z",
+   "candidates": [
+    "Marine Le Pen"
+   ],
+   "views": 9565,
+   "url": "https://www.youtube.com/watch?v=--lzv_24u_Q"
+  },
+  {
+   "video_id": "Bv0ySncBYk8",
+   "title": "🔴 Projet d’accord historique entre LFI et les Écologistes !",
+   "channel": "Manuel Bompard",
+   "published": "2026-12-01T12:45:59Z",
+   "candidates": [
+    "Manuel Bompard"
+   ],
+   "views": 8394,
+   "url": "https://www.youtube.com/watch?v=Bv0ySncBYk8"
+  },
+  {
+   "video_id": "ekHFqRyKQC0",
+   "title": "\"On accueille chaque année l’équivalent d’une fois et demie la Corse.\"",
+   "channel": "David Lisnard",
+   "published": "2026-12-01T12:41:48Z",
+   "candidates": [
+    "David Lisnard"
+   ],
+   "views": 13557,
+   "url": "https://www.youtube.com/watch?v=ekHFqRyKQC0"
+  },
   {
    "video_id": "o8uly5PihCA",
    "title": "Biarritz : « Ce ne sont pas des militants, ce sont des miliciens » – François-Xavier Bellamy",
@@ -113614,7 +114186,7 @@
    "candidates": [
     "François-Xavier Bellamy"
    ],
-   "views": 798,
+   "views": 1589,
    "url": "https://www.youtube.com/watch?v=o8uly5PihCA"
   },
   {
@@ -113625,7 +114197,7 @@
    "candidates": [
     "Boris Vallaud"
    ],
-   "views": 101,
+   "views": 2519,
    "url": "https://www.youtube.com/watch?v=r7iQtLzAY_s"
   },
   {
@@ -113636,7 +114208,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 1743,
+   "views": 12292,
    "url": "https://www.youtube.com/watch?v=nV-Beik0wlw"
   },
   {
@@ -113658,7 +114230,7 @@
    "candidates": [
     "Sylvain Maillard"
    ],
-   "views": 1,
+   "views": 4,
    "url": "https://www.youtube.com/watch?v=06ez8XHaElg"
   },
   {
@@ -113669,7 +114241,7 @@
    "candidates": [
     "Sylvain Maillard"
    ],
-   "views": 1,
+   "views": 3,
    "url": "https://www.youtube.com/watch?v=lGElxRrTdKM"
   },
   {
@@ -113680,7 +114252,7 @@
    "candidates": [
     "Dominique de Villepin"
    ],
-   "views": 773,
+   "views": 5685,
    "url": "https://www.youtube.com/watch?v=q3DjnVS6Dvo"
   },
   {
@@ -113691,7 +114263,7 @@
    "candidates": [
     "Gabriel Attal"
    ],
-   "views": 448,
+   "views": 1047,
    "url": "https://www.youtube.com/watch?v=YxbkKzaGBHc"
   },
   {
@@ -113702,7 +114274,7 @@
    "candidates": [
     "Nicolas Dupont-Aignan"
    ],
-   "views": 3517,
+   "views": 22994,
    "url": "https://www.youtube.com/watch?v=xf02ohvTTPc"
   },
   {
@@ -113713,7 +114285,7 @@
    "candidates": [
     "Manuel Bompard"
    ],
-   "views": 47157,
+   "views": 139286,
    "url": "https://www.youtube.com/watch?v=UbCq0qdBXOg"
   },
   {
@@ -113724,7 +114296,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 2020,
+   "views": 4997,
    "url": "https://www.youtube.com/watch?v=eUnnxDJzQYY"
   },
   {
@@ -113735,7 +114307,7 @@
    "candidates": [
     "Sarah Knafo"
    ],
-   "views": 7470,
+   "views": 43600,
    "url": "https://www.youtube.com/watch?v=It_sKo5GMQ0"
   },
   {
@@ -113746,7 +114318,7 @@
    "candidates": [
     "Natacha Polony"
    ],
-   "views": 1319,
+   "views": 3062,
    "url": "https://www.youtube.com/watch?v=U0ejuWD8B2s"
   },
   {
@@ -113757,7 +114329,7 @@
    "candidates": [
     "Nicolas Dupont-Aignan"
    ],
-   "views": 3886,
+   "views": 8989,
    "url": "https://www.youtube.com/watch?v=av9MxNagvy8"
   },
   {
@@ -113768,7 +114340,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 5660,
+   "views": 30775,
    "url": "https://www.youtube.com/watch?v=VopOGSIinnk"
   },
   {
@@ -113779,7 +114351,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 11787,
+   "views": 39425,
    "url": "https://www.youtube.com/watch?v=GjAUQmXmbKE"
   },
   {
@@ -113790,7 +114362,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 2551,
+   "views": 6562,
    "url": "https://www.youtube.com/watch?v=f-f3EbbpN1k"
   },
   {
@@ -113801,7 +114373,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 7440,
+   "views": 18770,
    "url": "https://www.youtube.com/watch?v=zE9iNezZ83k"
   },
   {
@@ -113812,7 +114384,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 1846,
+   "views": 3124,
    "url": "https://www.youtube.com/watch?v=rKlTxmDmYmE"
   },
   {
@@ -113823,7 +114395,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 12823,
+   "views": 41189,
    "url": "https://www.youtube.com/watch?v=vuirIXb-6TM"
   },
   {
@@ -113834,7 +114406,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 2105,
+   "views": 3321,
    "url": "https://www.youtube.com/watch?v=1YOAQwRGP8E"
   },
   {
@@ -113845,7 +114417,7 @@
    "candidates": [
     "Édouard Philippe"
    ],
-   "views": 3153,
+   "views": 3985,
    "url": "https://www.youtube.com/watch?v=Huf4l3bMq7c"
   },
   {
@@ -113856,7 +114428,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 8893,
+   "views": 16114,
    "url": "https://www.youtube.com/watch?v=EP7rR1NBSG0"
   },
   {
@@ -113867,7 +114439,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 63676,
+   "views": 118373,
    "url": "https://www.youtube.com/watch?v=HMeE0XQcviU"
   },
   {
@@ -113878,18 +114450,18 @@
    "candidates": [
     "Nicolas Dupont-Aignan"
    ],
-   "views": 17496,
+   "views": 19683,
    "url": "https://www.youtube.com/watch?v=Mh0CZJYn9AM"
   },
   {
    "video_id": "rqcE79Isa3M",
-   "title": "￼ Libérer la France avec @david_lisnard",
+   "title": "Libérer la France avec @david_lisnard",
    "channel": "David Lisnard",
    "published": "2026-11-30T18:51:46Z",
    "candidates": [
     "David Lisnard"
    ],
-   "views": 3378,
+   "views": 4711,
    "url": "https://www.youtube.com/watch?v=rqcE79Isa3M"
   },
   {
@@ -113900,7 +114472,7 @@
    "candidates": [
     "Clémence Guetté"
    ],
-   "views": 11195,
+   "views": 14740,
    "url": "https://www.youtube.com/watch?v=lmg_VQ3pz2Q"
   },
   {
@@ -113911,7 +114483,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 8723,
+   "views": 14503,
    "url": "https://www.youtube.com/watch?v=rRK7rb-jsZs"
   },
   {
@@ -113922,7 +114494,7 @@
    "candidates": [
     "Natacha Polony"
    ],
-   "views": 3051,
+   "views": 3861,
    "url": "https://www.youtube.com/watch?v=NCSCvJzWE_c"
   },
   {
@@ -113933,7 +114505,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 8268,
+   "views": 9558,
    "url": "https://www.youtube.com/watch?v=EEAOXbY3kUI"
   },
   {
@@ -113944,7 +114516,7 @@
    "candidates": [
     "Mathilde Panot"
    ],
-   "views": 17720,
+   "views": 21722,
    "url": "https://www.youtube.com/watch?v=JveNSGGeVKY"
   },
   {
@@ -113955,7 +114527,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 12037,
+   "views": 17679,
    "url": "https://www.youtube.com/watch?v=d3weHQ8wgQc"
   },
   {
@@ -113966,7 +114538,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 20009,
+   "views": 23076,
    "url": "https://www.youtube.com/watch?v=-et2OclWcaU"
   },
   {
@@ -113977,7 +114549,7 @@
    "candidates": [
     "Sylvain Maillard"
    ],
-   "views": 1,
+   "views": 4,
    "url": "https://www.youtube.com/watch?v=4ZjxSuBe38Y"
   },
   {
@@ -113988,7 +114560,7 @@
    "candidates": [
     "Sylvain Maillard"
    ],
-   "views": 1,
+   "views": 2,
    "url": "https://www.youtube.com/watch?v=A6WFlv8mrEo"
   },
   {
@@ -113999,7 +114571,7 @@
    "candidates": [
     "Sylvain Maillard"
    ],
-   "views": 2,
+   "views": 6,
    "url": "https://www.youtube.com/watch?v=kEfzaqE4gH8"
   },
   {
@@ -114010,7 +114582,7 @@
    "candidates": [
     "François-Xavier Bellamy"
    ],
-   "views": 1512,
+   "views": 1588,
    "url": "https://www.youtube.com/watch?v=2fO4m3rtBR8"
   },
   {
@@ -114021,7 +114593,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 98795,
+   "views": 124707,
    "url": "https://www.youtube.com/watch?v=wPgJj3zk8oU"
   },
   {
@@ -114032,7 +114604,7 @@
    "candidates": [
     "Florian Philippot"
    ],
-   "views": 158297,
+   "views": 175089,
    "url": "https://www.youtube.com/watch?v=aRur1Q5Ikzw"
   },
   {
@@ -114043,7 +114615,7 @@
    "candidates": [
     "Nathalie Arthaud"
    ],
-   "views": 966,
+   "views": 1073,
    "url": "https://www.youtube.com/watch?v=Pd-L6uxkRNM"
   },
   {
@@ -114054,7 +114626,7 @@
    "candidates": [
     "Dominique de Villepin"
    ],
-   "views": 8703,
+   "views": 11266,
    "url": "https://www.youtube.com/watch?v=rjMiXIgo1WQ"
   },
   {
@@ -114065,7 +114637,7 @@
    "candidates": [
     "Gabriel Attal"
    ],
-   "views": 1623,
+   "views": 1828,
    "url": "https://www.youtube.com/watch?v=wAoyb17gtxM"
   },
   {
@@ -114076,7 +114648,7 @@
    "candidates": [
     "François-Xavier Bellamy"
    ],
-   "views": 796,
+   "views": 842,
    "url": "https://www.youtube.com/watch?v=akc0HRJ3dms"
   },
   {
@@ -114087,7 +114659,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 143843,
+   "views": 186028,
    "url": "https://www.youtube.com/watch?v=qWz6l5lDX-M"
   },
   {
@@ -114098,7 +114670,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 5195,
+   "views": 5870,
    "url": "https://www.youtube.com/watch?v=gcZrylQVVas"
   },
   {
@@ -114109,7 +114681,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 7589,
+   "views": 9589,
    "url": "https://www.youtube.com/watch?v=Y2-UDOM-mdc"
   },
   {
@@ -114120,7 +114692,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 3168,
+   "views": 3577,
    "url": "https://www.youtube.com/watch?v=XPASB8eiKtE"
   },
   {
@@ -114131,7 +114703,7 @@
    "candidates": [
     "François-Xavier Bellamy"
    ],
-   "views": 13853,
+   "views": 15098,
    "url": "https://www.youtube.com/watch?v=J3txH8tGSTk"
   },
   {
@@ -114142,7 +114714,7 @@
    "candidates": [
     "Florian Philippot"
    ],
-   "views": 137886,
+   "views": 163478,
    "url": "https://www.youtube.com/watch?v=57QRhhronUc"
   },
   {
@@ -114153,7 +114725,7 @@
    "candidates": [
     "Manon Aubry"
    ],
-   "views": 28570,
+   "views": 29568,
    "url": "https://www.youtube.com/watch?v=MVFO5ag6skw"
   },
   {
@@ -114164,7 +114736,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 62903,
+   "views": 68057,
    "url": "https://www.youtube.com/watch?v=-oylKn3UpPQ"
   },
   {
@@ -114175,7 +114747,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 11264,
+   "views": 13990,
    "url": "https://www.youtube.com/watch?v=k123WTsKs5o"
   },
   {
@@ -114186,7 +114758,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 4647,
+   "views": 4835,
    "url": "https://www.youtube.com/watch?v=HyOjQOsOkSI"
   },
   {
@@ -114197,7 +114769,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 8739,
+   "views": 9663,
    "url": "https://www.youtube.com/watch?v=nU3YkNqWlpc"
   },
   {
@@ -114208,7 +114780,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 8613,
+   "views": 9116,
    "url": "https://www.youtube.com/watch?v=3ZbvPpryXCA"
   },
   {
@@ -114219,7 +114791,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 9674,
+   "views": 10036,
    "url": "https://www.youtube.com/watch?v=DsgZxa_XOPA"
   },
   {
@@ -114230,7 +114802,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 22623,
+   "views": 24084,
    "url": "https://www.youtube.com/watch?v=rF-V9PJW4WI"
   },
   {
@@ -114241,7 +114813,7 @@
    "candidates": [
     "Mathilde Panot"
    ],
-   "views": 235543,
+   "views": 253233,
    "url": "https://www.youtube.com/watch?v=Sbkpp2gn_wE"
   },
   {
@@ -114252,7 +114824,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 3083,
+   "views": 3351,
    "url": "https://www.youtube.com/watch?v=dIbEuhdRYV8"
   },
   {
@@ -114263,7 +114835,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 90755,
+   "views": 100108,
    "url": "https://www.youtube.com/watch?v=88dXH9rZoXg"
   },
   {
@@ -114274,7 +114846,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 33623,
+   "views": 35991,
    "url": "https://www.youtube.com/watch?v=ydEu2Esn1LU"
   },
   {
@@ -114285,7 +114857,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 19000,
+   "views": 21133,
    "url": "https://www.youtube.com/watch?v=-zrtnjNR-Co"
   },
   {
@@ -114296,7 +114868,7 @@
    "candidates": [
     "Édouard Philippe"
    ],
-   "views": 2099,
+   "views": 2183,
    "url": "https://www.youtube.com/watch?v=y-IWf-EiYrM"
   },
   {
@@ -114307,7 +114879,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 6731,
+   "views": 7451,
    "url": "https://www.youtube.com/watch?v=Y2Jg-Hq2y4E"
   },
   {
@@ -114318,7 +114890,7 @@
    "candidates": [
     "Natacha Polony"
    ],
-   "views": 2892,
+   "views": 3009,
    "url": "https://www.youtube.com/watch?v=7-UNb3Y78pA"
   },
   {
@@ -114329,7 +114901,7 @@
    "candidates": [
     "Nicolas Dupont-Aignan"
    ],
-   "views": 26505,
+   "views": 28002,
    "url": "https://www.youtube.com/watch?v=JdywussTe7A"
   },
   {
@@ -114340,7 +114912,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 16969,
+   "views": 17606,
    "url": "https://www.youtube.com/watch?v=zAA_94wda9M"
   },
   {
@@ -114351,7 +114923,7 @@
    "candidates": [
     "Clémence Guetté"
    ],
-   "views": 113124,
+   "views": 120998,
    "url": "https://www.youtube.com/watch?v=HS8gHd9PeL4"
   },
   {
@@ -114362,7 +114934,7 @@
    "candidates": [
     "Sarah Knafo"
    ],
-   "views": 127563,
+   "views": 137018,
    "url": "https://www.youtube.com/watch?v=5iKjJu5NROE"
   },
   {
@@ -114373,7 +114945,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 29811,
+   "views": 31155,
    "url": "https://www.youtube.com/watch?v=8vu3F9XG0Ok"
   },
   {
@@ -114384,7 +114956,7 @@
    "candidates": [
     "Nicolas Dupont-Aignan"
    ],
-   "views": 10517,
+   "views": 10855,
    "url": "https://www.youtube.com/watch?v=znoTnqclc_c"
   },
   {
@@ -114395,7 +114967,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 58918,
+   "views": 62654,
    "url": "https://www.youtube.com/watch?v=CNzJMNxZDsA"
   },
   {
@@ -114406,7 +114978,7 @@
    "candidates": [
     "Dominique de Villepin"
    ],
-   "views": 10280,
+   "views": 11175,
    "url": "https://www.youtube.com/watch?v=6ntQrPgSFXk"
   },
   {
@@ -114417,7 +114989,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 52833,
+   "views": 54487,
    "url": "https://www.youtube.com/watch?v=5MjUVSbjaqQ"
   },
   {
@@ -114428,7 +115000,7 @@
    "candidates": [
     "Florian Philippot"
    ],
-   "views": 149282,
+   "views": 151279,
    "url": "https://www.youtube.com/watch?v=m2mmLFOmU1s"
   },
   {
@@ -114439,7 +115011,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 7563,
+   "views": 7923,
    "url": "https://www.youtube.com/watch?v=QHBFUmbUEVg"
   },
   {
@@ -114450,7 +115022,7 @@
    "candidates": [
     "Jean-Luc Mélenchon"
    ],
-   "views": 129637,
+   "views": 138117,
    "url": "https://www.youtube.com/watch?v=VwLIPCRzAJ8"
   },
   {
@@ -114461,7 +115033,7 @@
    "candidates": [
     "Édouard Philippe"
    ],
-   "views": 2122,
+   "views": 2216,
    "url": "https://www.youtube.com/watch?v=Zz2mCh1L0wI"
   },
   {
@@ -114472,7 +115044,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 18186,
+   "views": 18968,
    "url": "https://www.youtube.com/watch?v=oZTBzZLO9fM"
   },
   {
@@ -114483,7 +115055,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 67149,
+   "views": 72596,
    "url": "https://www.youtube.com/watch?v=z6ENAfCVjEk"
   },
   {
@@ -114494,7 +115066,7 @@
    "candidates": [
     "Natacha Polony"
    ],
-   "views": 1056,
+   "views": 1088,
    "url": "https://www.youtube.com/watch?v=FOlHH5xQINs"
   },
   {
@@ -114505,7 +115077,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 41183,
+   "views": 42519,
    "url": "https://www.youtube.com/watch?v=UihoVl8Sq7U"
   },
   {
@@ -114516,7 +115088,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 32906,
+   "views": 33919,
    "url": "https://www.youtube.com/watch?v=71zQq2JtAfc"
   },
   {
@@ -114527,7 +115099,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 5442,
+   "views": 5666,
    "url": "https://www.youtube.com/watch?v=OzJKDH-npo8"
   },
   {
@@ -114538,7 +115110,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 2941,
+   "views": 3198,
    "url": "https://www.youtube.com/watch?v=46NzcuWX280"
   },
   {
@@ -114549,7 +115121,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 20215,
+   "views": 22111,
    "url": "https://www.youtube.com/watch?v=oI7yFKYvZSQ"
   },
   {
@@ -114560,7 +115132,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 26431,
+   "views": 27601,
    "url": "https://www.youtube.com/watch?v=apy1mKe8jQY"
   },
   {
@@ -114571,7 +115143,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 22535,
+   "views": 24196,
    "url": "https://www.youtube.com/watch?v=4dtyWhcxBUk"
   },
   {
@@ -114582,7 +115154,7 @@
    "candidates": [
     "Gabriel Attal"
    ],
-   "views": 12803,
+   "views": 13030,
    "url": "https://www.youtube.com/watch?v=N6HAlCVA1Fc"
   },
   {
@@ -114593,7 +115165,7 @@
    "candidates": [
     "Nathalie Arthaud"
    ],
-   "views": 2600,
+   "views": 2762,
    "url": "https://www.youtube.com/watch?v=2yeO-PJAu5c"
   },
   {
@@ -114604,7 +115176,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 63803,
+   "views": 64681,
    "url": "https://www.youtube.com/watch?v=MZuzYaIXeFA"
   },
   {
@@ -114615,7 +115187,7 @@
    "candidates": [
     "Nathalie Arthaud"
    ],
-   "views": 5429,
+   "views": 5607,
    "url": "https://www.youtube.com/watch?v=mEKAE0isgEA"
   },
   {
@@ -114626,7 +115198,7 @@
    "candidates": [
     "Édouard Philippe"
    ],
-   "views": 1631,
+   "views": 1670,
    "url": "https://www.youtube.com/watch?v=j-E4kSgSpWM"
   },
   {
@@ -114637,7 +115209,7 @@
    "candidates": [
     "Natacha Polony"
    ],
-   "views": 2647,
+   "views": 2711,
    "url": "https://www.youtube.com/watch?v=ZFLcKMQjmwg"
   },
   {
@@ -114648,7 +115220,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 9842,
+   "views": 10067,
    "url": "https://www.youtube.com/watch?v=L5uxDNGmOlM"
   },
   {
@@ -114659,7 +115231,7 @@
    "candidates": [
     "Antoine Léaument"
    ],
-   "views": 16249,
+   "views": 16430,
    "url": "https://www.youtube.com/watch?v=ZWqPOtjzLDI"
   },
   {
@@ -114670,7 +115242,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 6480,
+   "views": 6711,
    "url": "https://www.youtube.com/watch?v=yJBnnSjgnCM"
   },
   {
@@ -114681,7 +115253,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 49099,
+   "views": 50207,
    "url": "https://www.youtube.com/watch?v=VkYXKW84ktM"
   },
   {
@@ -114692,7 +115264,7 @@
    "candidates": [
     "Florian Philippot"
    ],
-   "views": 185255,
+   "views": 186484,
    "url": "https://www.youtube.com/watch?v=u6T8Bp_hzyQ"
   },
   {
@@ -114703,7 +115275,7 @@
    "candidates": [
     "Nathalie Arthaud"
    ],
-   "views": 1464,
+   "views": 1503,
    "url": "https://www.youtube.com/watch?v=0kXt4QYRJig"
   },
   {
@@ -114714,7 +115286,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 37382,
+   "views": 37891,
    "url": "https://www.youtube.com/watch?v=gPpt1lVa44o"
   },
   {
@@ -114725,7 +115297,7 @@
    "candidates": [
     "François-Xavier Bellamy"
    ],
-   "views": 2037,
+   "views": 2066,
    "url": "https://www.youtube.com/watch?v=4Fnze7gfWyE"
   },
   {
@@ -114736,7 +115308,7 @@
    "candidates": [
     "Clémence Guetté"
    ],
-   "views": 17479,
+   "views": 17698,
    "url": "https://www.youtube.com/watch?v=_RtYUenB-1A"
   },
   {
@@ -114747,7 +115319,7 @@
    "candidates": [
     "Gabriel Attal"
    ],
-   "views": 2521,
+   "views": 2618,
    "url": "https://www.youtube.com/watch?v=IQ50exVP5rY"
   },
   {
@@ -114758,7 +115330,7 @@
    "candidates": [
     "Édouard Philippe"
    ],
-   "views": 2466,
+   "views": 2516,
    "url": "https://www.youtube.com/watch?v=rRlic5Dd9a4"
   },
   {
@@ -114769,7 +115341,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 30368,
+   "views": 30727,
    "url": "https://www.youtube.com/watch?v=j9bSBcS8do4"
   },
   {
@@ -114780,7 +115352,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 15092,
+   "views": 15530,
    "url": "https://www.youtube.com/watch?v=5Xq4r0hm6-4"
   },
   {
@@ -114791,7 +115363,7 @@
    "candidates": [
     "Édouard Philippe"
    ],
-   "views": 2193,
+   "views": 2236,
    "url": "https://www.youtube.com/watch?v=hAocDR3g-hA"
   },
   {
@@ -114802,7 +115374,7 @@
    "candidates": [
     "Sarah Knafo"
    ],
-   "views": 29823,
+   "views": 30540,
    "url": "https://www.youtube.com/watch?v=6ragRKvy1Ak"
   },
   {
@@ -114813,7 +115385,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 100929,
+   "views": 104312,
    "url": "https://www.youtube.com/watch?v=AN46W1YvNmA"
   },
   {
@@ -114824,7 +115396,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 17016,
+   "views": 17103,
    "url": "https://www.youtube.com/watch?v=FQDcNjvFUS0"
   },
   {
@@ -114835,7 +115407,7 @@
    "candidates": [
     "Natacha Polony"
    ],
-   "views": 6496,
+   "views": 6732,
    "url": "https://www.youtube.com/watch?v=FhAH0zfrrTY"
   },
   {
@@ -114846,7 +115418,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 128463,
+   "views": 135337,
    "url": "https://www.youtube.com/watch?v=ZbR4p4Pyjjg"
   },
   {
@@ -114857,7 +115429,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 15545,
+   "views": 16049,
    "url": "https://www.youtube.com/watch?v=k_7uYhTUq8w"
   },
   {
@@ -114868,7 +115440,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 44759,
+   "views": 45001,
    "url": "https://www.youtube.com/watch?v=vDqPheyZ7BI"
   },
   {
@@ -114879,7 +115451,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 15231,
+   "views": 15590,
    "url": "https://www.youtube.com/watch?v=evQKsxfy0vo"
   },
   {
@@ -114890,7 +115462,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 27190,
+   "views": 27499,
    "url": "https://www.youtube.com/watch?v=5d91n6TSMpY"
   },
   {
@@ -114901,7 +115473,7 @@
    "candidates": [
     "Jean-Luc Mélenchon"
    ],
-   "views": 183449,
+   "views": 188195,
    "url": "https://www.youtube.com/watch?v=EzPlwo39AJ8"
   },
   {
@@ -114912,7 +115484,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 194735,
+   "views": 201544,
    "url": "https://www.youtube.com/watch?v=3_Da71Q8pq0"
   },
   {
@@ -114923,7 +115495,7 @@
    "candidates": [
     "Jean-Luc Mélenchon"
    ],
-   "views": 399499,
+   "views": 402694,
    "url": "https://www.youtube.com/watch?v=Mdgt3VEbfEY"
   },
   {
@@ -114934,7 +115506,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 243722,
+   "views": 285688,
    "url": "https://www.youtube.com/watch?v=oKcQiiMWZPk"
   },
   {
@@ -114945,7 +115517,7 @@
    "candidates": [
     "Nicolas Dupont-Aignan"
    ],
-   "views": 10520,
+   "views": 10703,
    "url": "https://www.youtube.com/watch?v=wegS-0KyW60"
   },
   {
@@ -114956,7 +115528,7 @@
    "candidates": [
     "Gabriel Attal"
    ],
-   "views": 1609,
+   "views": 1667,
    "url": "https://www.youtube.com/watch?v=0ZFyrptWnJg"
   },
   {
@@ -114967,7 +115539,7 @@
    "candidates": [
     "Gabriel Attal"
    ],
-   "views": 3878,
+   "views": 4028,
    "url": "https://www.youtube.com/watch?v=jW8zp8BnN54"
   },
   {
@@ -114978,7 +115550,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 9919,
+   "views": 10198,
    "url": "https://www.youtube.com/watch?v=iXV8DxEkJqM"
   },
   {
@@ -114989,7 +115561,7 @@
    "candidates": [
     "Florian Philippot"
    ],
-   "views": 98942,
+   "views": 99223,
    "url": "https://www.youtube.com/watch?v=anmQ5g_FiFA"
   },
   {
@@ -115000,7 +115572,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 74081,
+   "views": 76068,
    "url": "https://www.youtube.com/watch?v=eYiTQm31Wug"
   },
   {
@@ -115011,7 +115583,7 @@
    "candidates": [
     "Gabriel Attal"
    ],
-   "views": 1619,
+   "views": 1665,
    "url": "https://www.youtube.com/watch?v=r3FoImjU9z4"
   },
   {
@@ -115022,7 +115594,7 @@
    "candidates": [
     "Gabriel Attal"
    ],
-   "views": 625,
+   "views": 658,
    "url": "https://www.youtube.com/watch?v=s_IX_LI-Nyw"
   },
   {
@@ -115033,7 +115605,7 @@
    "candidates": [
     "Gabriel Attal"
    ],
-   "views": 3189,
+   "views": 3248,
    "url": "https://www.youtube.com/watch?v=xJxVKUMwIrs"
   },
   {
@@ -115044,7 +115616,7 @@
    "candidates": [
     "Jean-Luc Mélenchon"
    ],
-   "views": 115453,
+   "views": 125968,
    "url": "https://www.youtube.com/watch?v=00K4eJlwDfE"
   },
   {
@@ -115055,7 +115627,7 @@
    "candidates": [
     "Florian Philippot"
    ],
-   "views": 9799,
+   "views": 9957,
    "url": "https://www.youtube.com/watch?v=BPe5CoLARTQ"
   },
   {
@@ -115066,7 +115638,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 14599,
+   "views": 15131,
    "url": "https://www.youtube.com/watch?v=xXazdq-xcmQ"
   },
   {
@@ -115077,7 +115649,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 18264,
+   "views": 19050,
    "url": "https://www.youtube.com/watch?v=CGWLEAh-am4"
   },
   {
@@ -115088,7 +115660,7 @@
    "candidates": [
     "Natacha Polony"
    ],
-   "views": 5508,
+   "views": 5671,
    "url": "https://www.youtube.com/watch?v=2c8urHs6HXw"
   },
   {
@@ -115099,7 +115671,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 12233,
+   "views": 12517,
    "url": "https://www.youtube.com/watch?v=6jibEhep-hQ"
   },
   {
@@ -115110,7 +115682,7 @@
    "candidates": [
     "Antoine Léaument"
    ],
-   "views": 13505,
+   "views": 13616,
    "url": "https://www.youtube.com/watch?v=J-9Pl3SYv3E"
   },
   {
@@ -115121,7 +115693,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 38591,
+   "views": 38948,
    "url": "https://www.youtube.com/watch?v=9ULzk1goBA4"
   },
   {
@@ -115132,7 +115704,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 14296,
+   "views": 14506,
    "url": "https://www.youtube.com/watch?v=27QXN_oPyAo"
   },
   {
@@ -115143,7 +115715,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 4969,
+   "views": 5123,
    "url": "https://www.youtube.com/watch?v=XYNglw_tpPc"
   },
   {
@@ -115154,7 +115726,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 22434,
+   "views": 23320,
    "url": "https://www.youtube.com/watch?v=20UCUA1re3M"
   },
   {
@@ -115165,7 +115737,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 10076,
+   "views": 10766,
    "url": "https://www.youtube.com/watch?v=GEvLcYzntAY"
   },
   {
@@ -115176,7 +115748,7 @@
    "candidates": [
     "François-Xavier Bellamy"
    ],
-   "views": 1707,
+   "views": 1738,
    "url": "https://www.youtube.com/watch?v=Mk-LoY54mOU"
   },
   {
@@ -115187,7 +115759,7 @@
    "candidates": [
     "Jean-Luc Mélenchon"
    ],
-   "views": 617122,
+   "views": 649035,
    "url": "https://www.youtube.com/watch?v=B-YxSV8t9JI"
   },
   {
@@ -115198,7 +115770,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 99716,
+   "views": 103789,
    "url": "https://www.youtube.com/watch?v=QyRCC9dCZ9s"
   },
   {
@@ -115209,7 +115781,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 8380,
+   "views": 8629,
    "url": "https://www.youtube.com/watch?v=RPQddaiwO8c"
   },
   {
@@ -115220,7 +115792,7 @@
    "candidates": [
     "Gabriel Attal"
    ],
-   "views": 2182,
+   "views": 2218,
    "url": "https://www.youtube.com/watch?v=72Rri8Xm_JU"
   },
   {
@@ -115231,7 +115803,7 @@
    "candidates": [
     "Dominique de Villepin"
    ],
-   "views": 64035,
+   "views": 64753,
    "url": "https://www.youtube.com/watch?v=TDZvMUsB_7c"
   },
   {
@@ -115242,7 +115814,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 6008,
+   "views": 6051,
    "url": "https://www.youtube.com/watch?v=0ZDTAZOvmqI"
   },
   {
@@ -115253,7 +115825,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 11739,
+   "views": 11991,
    "url": "https://www.youtube.com/watch?v=eChPv5BPwUw"
   },
   {
@@ -115264,7 +115836,7 @@
    "candidates": [
     "Nathalie Arthaud"
    ],
-   "views": 2725,
+   "views": 2745,
    "url": "https://www.youtube.com/watch?v=4Qd2aAUOfso"
   },
   {
@@ -115275,7 +115847,7 @@
    "candidates": [
     "Jean-Luc Mélenchon"
    ],
-   "views": 263672,
+   "views": 268012,
    "url": "https://www.youtube.com/watch?v=_S3Ew8eZHJU"
   },
   {
@@ -115286,7 +115858,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 24970,
+   "views": 25905,
    "url": "https://www.youtube.com/watch?v=Ce0opKL5GG4"
   },
   {
@@ -115297,7 +115869,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 146463,
+   "views": 153063,
    "url": "https://www.youtube.com/watch?v=S_W3du0Oo_c"
   },
   {
@@ -115308,7 +115880,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 50505,
+   "views": 51299,
    "url": "https://www.youtube.com/watch?v=7ioMrHabxuY"
   },
   {
@@ -115319,7 +115891,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 8120,
+   "views": 8293,
    "url": "https://www.youtube.com/watch?v=OT9-08fKzBM"
   },
   {
@@ -115330,7 +115902,7 @@
    "candidates": [
     "Manuel Bompard"
    ],
-   "views": 20246,
+   "views": 20501,
    "url": "https://www.youtube.com/watch?v=UCJ59d84few"
   },
   {
@@ -115341,7 +115913,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 70091,
+   "views": 72715,
    "url": "https://www.youtube.com/watch?v=PEm8fSyNl5U"
   },
   {
@@ -115352,7 +115924,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 14627,
+   "views": 15213,
    "url": "https://www.youtube.com/watch?v=0huY7QuoU9U"
   },
   {
@@ -115363,7 +115935,7 @@
    "candidates": [
     "François-Xavier Bellamy"
    ],
-   "views": 2590,
+   "views": 2622,
    "url": "https://www.youtube.com/watch?v=yhTroUlHMQw"
   },
   {
@@ -115374,7 +115946,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 10427,
+   "views": 10714,
    "url": "https://www.youtube.com/watch?v=zrtApxhb1BY"
   },
   {
@@ -115385,7 +115957,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 14888,
+   "views": 14992,
    "url": "https://www.youtube.com/watch?v=b1z9bkpBy4o"
   },
   {
@@ -115396,7 +115968,7 @@
    "candidates": [
     "Manon Aubry"
    ],
-   "views": 36818,
+   "views": 36935,
    "url": "https://www.youtube.com/watch?v=RTCS9bLc4Hw"
   },
   {
@@ -115407,7 +115979,7 @@
    "candidates": [
     "Nicolas Dupont-Aignan"
    ],
-   "views": 6861,
+   "views": 6917,
    "url": "https://www.youtube.com/watch?v=TWv6y-3jw6A"
   },
   {
@@ -115418,7 +115990,7 @@
    "candidates": [
     "Florian Philippot"
    ],
-   "views": 167755,
+   "views": 169024,
    "url": "https://www.youtube.com/watch?v=-8LroFGaLNI"
   },
   {
@@ -115429,7 +116001,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 5903,
+   "views": 5943,
    "url": "https://www.youtube.com/watch?v=TGhknCHxZh0"
   },
   {
@@ -115440,7 +116012,7 @@
    "candidates": [
     "Antoine Léaument"
    ],
-   "views": 33733,
+   "views": 34341,
    "url": "https://www.youtube.com/watch?v=DcqYkvaF9z0"
   },
   {
@@ -115451,7 +116023,7 @@
    "candidates": [
     "Natacha Polony"
    ],
-   "views": 3684,
+   "views": 3724,
    "url": "https://www.youtube.com/watch?v=edZkIf8q4BY"
   },
   {
@@ -115462,7 +116034,7 @@
    "candidates": [
     "Natacha Polony"
    ],
-   "views": 2449,
+   "views": 2465,
    "url": "https://www.youtube.com/watch?v=JWoS0GNNT3o"
   },
   {
@@ -115473,7 +116045,7 @@
    "candidates": [
     "Natacha Polony"
    ],
-   "views": 1996,
+   "views": 2047,
    "url": "https://www.youtube.com/watch?v=GClZdL0XJ4A"
   },
   {
@@ -115484,7 +116056,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 32262,
+   "views": 32682,
    "url": "https://www.youtube.com/watch?v=B7XNJOY5DQQ"
   },
   {
@@ -115495,7 +116067,7 @@
    "candidates": [
     "Nicolas Dupont-Aignan"
    ],
-   "views": 21986,
+   "views": 22268,
    "url": "https://www.youtube.com/watch?v=x6TYlgGhHus"
   },
   {
@@ -115506,7 +116078,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 21764,
+   "views": 21978,
    "url": "https://www.youtube.com/watch?v=xtEnym8QfZI"
   },
   {
@@ -115517,7 +116089,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 3686,
+   "views": 3697,
    "url": "https://www.youtube.com/watch?v=AuwCeRCsqwc"
   },
   {
@@ -115528,7 +116100,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 3936,
+   "views": 4000,
    "url": "https://www.youtube.com/watch?v=nHA3sGaUowg"
   },
   {
@@ -115539,7 +116111,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 8723,
+   "views": 8802,
    "url": "https://www.youtube.com/watch?v=xIweNydemAo"
   },
   {
@@ -115550,7 +116122,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 5378,
+   "views": 5444,
    "url": "https://www.youtube.com/watch?v=IhXColNq9tE"
   },
   {
@@ -115561,7 +116133,7 @@
    "candidates": [
     "Manon Aubry"
    ],
-   "views": 4239,
+   "views": 4310,
    "url": "https://www.youtube.com/watch?v=a2dtGoRCNN0"
   },
   {
@@ -115572,7 +116144,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 63206,
+   "views": 64976,
    "url": "https://www.youtube.com/watch?v=-p7snvITED8"
   },
   {
@@ -115583,7 +116155,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 95456,
+   "views": 96616,
    "url": "https://www.youtube.com/watch?v=zplSsiIX7mc"
   },
   {
@@ -115594,7 +116166,7 @@
    "candidates": [
     "Florian Philippot"
    ],
-   "views": 114383,
+   "views": 115705,
    "url": "https://www.youtube.com/watch?v=0h8pM_3tEO8"
   },
   {
@@ -115605,7 +116177,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 40062,
+   "views": 40198,
    "url": "https://www.youtube.com/watch?v=ayuTCTcfTqU"
   },
   {
@@ -115616,7 +116188,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 56673,
+   "views": 60774,
    "url": "https://www.youtube.com/watch?v=WRoZTcqd-J4"
   },
   {
@@ -115627,7 +116199,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 259678,
+   "views": 266077,
    "url": "https://www.youtube.com/watch?v=7F8JO93E5I4"
   },
   {
@@ -115638,7 +116210,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 46446,
+   "views": 46954,
    "url": "https://www.youtube.com/watch?v=rknzOSQkMEU"
   },
   {
@@ -115649,7 +116221,7 @@
    "candidates": [
     "Manuel Bompard"
    ],
-   "views": 11743,
+   "views": 11938,
    "url": "https://www.youtube.com/watch?v=jQwfNHgezV0"
   },
   {
@@ -115660,7 +116232,7 @@
    "candidates": [
     "Clémence Guetté"
    ],
-   "views": 51123,
+   "views": 52324,
    "url": "https://www.youtube.com/watch?v=_sjS1X_FgP4"
   },
   {
@@ -115671,7 +116243,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 7086,
+   "views": 7140,
    "url": "https://www.youtube.com/watch?v=RFHqfuhKBXg"
   },
   {
@@ -115682,7 +116254,7 @@
    "candidates": [
     "François-Xavier Bellamy"
    ],
-   "views": 1479,
+   "views": 1507,
    "url": "https://www.youtube.com/watch?v=Zc59-JGdEbU"
   },
   {
@@ -115693,7 +116265,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 14972,
+   "views": 15168,
    "url": "https://www.youtube.com/watch?v=g2YHgvKSZn4"
   },
   {
@@ -115704,7 +116276,7 @@
    "candidates": [
     "Florian Philippot"
    ],
-   "views": 183315,
+   "views": 185103,
    "url": "https://www.youtube.com/watch?v=vjKBo3Yx6RU"
   },
   {
@@ -115715,7 +116287,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 27629,
+   "views": 27936,
    "url": "https://www.youtube.com/watch?v=ZGYIBIaAg-Y"
   },
   {
@@ -115726,7 +116298,7 @@
    "candidates": [
     "Dominique de Villepin"
    ],
-   "views": 4664,
+   "views": 4758,
    "url": "https://www.youtube.com/watch?v=B31BcUWhtz8"
   },
   {
@@ -115737,7 +116309,7 @@
    "candidates": [
     "Nicolas Dupont-Aignan"
    ],
-   "views": 8073,
+   "views": 8186,
    "url": "https://www.youtube.com/watch?v=46eQN6IyJuw"
   },
   {
@@ -115748,7 +116320,7 @@
    "candidates": [
     "Sarah Knafo"
    ],
-   "views": 116449,
+   "views": 117660,
    "url": "https://www.youtube.com/watch?v=UMN_2Wxajts"
   },
   {
@@ -115759,7 +116331,7 @@
    "candidates": [
     "Antoine Léaument"
    ],
-   "views": 20745,
+   "views": 20826,
    "url": "https://www.youtube.com/watch?v=QtfNvJ1GAlA"
   },
   {
@@ -115770,7 +116342,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 64323,
+   "views": 64985,
    "url": "https://www.youtube.com/watch?v=a1lFEcaD-4E"
   },
   {
@@ -115781,7 +116353,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 277143,
+   "views": 290852,
    "url": "https://www.youtube.com/watch?v=shs20ss0JCI"
   },
   {
@@ -115792,7 +116364,7 @@
    "candidates": [
     "François-Xavier Bellamy"
    ],
-   "views": 1329,
+   "views": 1331,
    "url": "https://www.youtube.com/watch?v=XIZxLEfojoI"
   },
   {
@@ -115803,7 +116375,7 @@
    "candidates": [
     "Nicolas Dupont-Aignan"
    ],
-   "views": 6626,
+   "views": 6690,
    "url": "https://www.youtube.com/watch?v=FHZBnU4Jg3I"
   },
   {
@@ -115814,7 +116386,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 9173,
+   "views": 9279,
    "url": "https://www.youtube.com/watch?v=Id5Z6-c2cVA"
   },
   {
@@ -115825,7 +116397,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 4274,
+   "views": 4286,
    "url": "https://www.youtube.com/watch?v=y-OE_H0_P9M"
   },
   {
@@ -115836,7 +116408,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 23910,
+   "views": 24322,
    "url": "https://www.youtube.com/watch?v=kThNMSIlAbk"
   },
   {
@@ -115847,7 +116419,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 8752,
+   "views": 8910,
    "url": "https://www.youtube.com/watch?v=JiqOuePHGuc"
   },
   {
@@ -115858,7 +116430,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 56026,
+   "views": 56329,
    "url": "https://www.youtube.com/watch?v=jtffNiZqiwo"
   },
   {
@@ -115869,7 +116441,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 98719,
+   "views": 111131,
    "url": "https://www.youtube.com/watch?v=CYccfdQ608Q"
   },
   {
@@ -115880,7 +116452,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 12414,
+   "views": 12486,
    "url": "https://www.youtube.com/watch?v=CtkrmSEO0zU"
   },
   {
@@ -115891,7 +116463,7 @@
    "candidates": [
     "Jean-Luc Mélenchon"
    ],
-   "views": 159583,
+   "views": 160316,
    "url": "https://www.youtube.com/watch?v=2jkmpMb_a1Q"
   },
   {
@@ -115902,7 +116474,7 @@
    "candidates": [
     "Édouard Philippe"
    ],
-   "views": 2253,
+   "views": 2264,
    "url": "https://www.youtube.com/watch?v=ZaL63itdeyo"
   },
   {
@@ -115913,7 +116485,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 13478,
+   "views": 13548,
    "url": "https://www.youtube.com/watch?v=HnYxMeBJkjk"
   },
   {
@@ -115924,7 +116496,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 4540,
+   "views": 4552,
    "url": "https://www.youtube.com/watch?v=CSuO4uyg9l0"
   },
   {
@@ -115935,7 +116507,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 14779,
+   "views": 14875,
    "url": "https://www.youtube.com/watch?v=xEZh8WplKZA"
   },
   {
@@ -115946,7 +116518,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 157493,
+   "views": 160360,
    "url": "https://www.youtube.com/watch?v=OCSuSmwXUuI"
   },
   {
@@ -115957,7 +116529,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 144683,
+   "views": 145165,
    "url": "https://www.youtube.com/watch?v=a7xoUP_Kkfo"
   },
   {
@@ -115968,7 +116540,7 @@
    "candidates": [
     "Clémence Guetté"
    ],
-   "views": 37819,
+   "views": 38020,
    "url": "https://www.youtube.com/watch?v=btKx4c8j2P4"
   },
   {
@@ -115979,7 +116551,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 14906,
+   "views": 15193,
    "url": "https://www.youtube.com/watch?v=WFOxYHqMlYQ"
   },
   {
@@ -115990,7 +116562,7 @@
    "candidates": [
     "Antoine Léaument"
    ],
-   "views": 42793,
+   "views": 43209,
    "url": "https://www.youtube.com/watch?v=_gukYeJogZg"
   },
   {
@@ -116001,7 +116573,7 @@
    "candidates": [
     "Édouard Philippe"
    ],
-   "views": 4127,
+   "views": 4167,
    "url": "https://www.youtube.com/watch?v=Bv3BVSTb8pI"
   },
   {
@@ -116012,7 +116584,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 45161,
+   "views": 46330,
    "url": "https://www.youtube.com/watch?v=fSYlXDPR9dU"
   },
   {
@@ -116023,7 +116595,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 22482,
+   "views": 22692,
    "url": "https://www.youtube.com/watch?v=uSSF0DKttoE"
   },
   {
@@ -116034,7 +116606,7 @@
    "candidates": [
     "Rima Hassan"
    ],
-   "views": 4842,
+   "views": 5025,
    "url": "https://www.youtube.com/watch?v=yWfhuMHn3V8"
   },
   {
@@ -116045,7 +116617,7 @@
    "candidates": [
     "Marion Maréchal"
    ],
-   "views": 17718,
+   "views": 18065,
    "url": "https://www.youtube.com/watch?v=wj8kl3Meu5Q"
   },
   {
@@ -116056,7 +116628,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 56389,
+   "views": 57071,
    "url": "https://www.youtube.com/watch?v=MMmTUxUc4JA"
   },
   {
@@ -116067,7 +116639,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 53094,
+   "views": 53778,
    "url": "https://www.youtube.com/watch?v=eHMgrkjNAiE"
   },
   {
@@ -116078,7 +116650,7 @@
    "candidates": [
     "Dominique de Villepin"
    ],
-   "views": 5503,
+   "views": 5753,
    "url": "https://www.youtube.com/watch?v=QmBpOlpxTpU"
   },
   {
@@ -116089,7 +116661,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 20061,
+   "views": 20293,
    "url": "https://www.youtube.com/watch?v=yOyI5QN4MLY"
   },
   {
@@ -116100,7 +116672,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 8234,
+   "views": 8304,
    "url": "https://www.youtube.com/watch?v=HynuRYcxNX4"
   },
   {
@@ -116111,7 +116683,7 @@
    "candidates": [
     "Édouard Philippe"
    ],
-   "views": 2553,
+   "views": 2587,
    "url": "https://www.youtube.com/watch?v=y7uXDPvHROE"
   },
   {
@@ -116122,7 +116694,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 14770,
+   "views": 14884,
    "url": "https://www.youtube.com/watch?v=rt5aeqOMiXM"
   },
   {
@@ -116133,7 +116705,7 @@
    "candidates": [
     "Gabriel Attal"
    ],
-   "views": 2546,
+   "views": 2560,
    "url": "https://www.youtube.com/watch?v=E7qqt9xI_eU"
   },
   {
@@ -116144,7 +116716,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 7623,
+   "views": 7658,
    "url": "https://www.youtube.com/watch?v=eJxOocPcksc"
   },
   {
@@ -116155,7 +116727,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 32957,
+   "views": 33366,
    "url": "https://www.youtube.com/watch?v=JgY94iZUGq8"
   },
   {
@@ -116166,7 +116738,7 @@
    "candidates": [
     "Manuel Bompard"
    ],
-   "views": 8604,
+   "views": 8712,
    "url": "https://www.youtube.com/watch?v=MsKgx6Bplgs"
   },
   {
@@ -116177,7 +116749,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 16527,
+   "views": 16574,
    "url": "https://www.youtube.com/watch?v=nPrqHmMYTbE"
   },
   {
@@ -116188,7 +116760,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 12070,
+   "views": 12138,
    "url": "https://www.youtube.com/watch?v=LxrmvbmWrGQ"
   },
   {
@@ -116199,7 +116771,7 @@
    "candidates": [
     "Jean-Luc Mélenchon"
    ],
-   "views": 106949,
+   "views": 107556,
    "url": "https://www.youtube.com/watch?v=I3PaiE_Ys74"
   },
   {
@@ -116210,7 +116782,7 @@
    "candidates": [
     "Florian Philippot"
    ],
-   "views": 212135,
+   "views": 212652,
    "url": "https://www.youtube.com/watch?v=26UnP_Cut4I"
   },
   {
@@ -116221,7 +116793,7 @@
    "candidates": [
     "Boris Vallaud"
    ],
-   "views": 177,
+   "views": 183,
    "url": "https://www.youtube.com/watch?v=Kaaw94-lSxA"
   },
   {
@@ -116232,7 +116804,7 @@
    "candidates": [
     "Nicolas Dupont-Aignan"
    ],
-   "views": 5948,
+   "views": 5965,
    "url": "https://www.youtube.com/watch?v=NcHuQNnm2Ik"
   },
   {
@@ -116243,7 +116815,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 6369,
+   "views": 6380,
    "url": "https://www.youtube.com/watch?v=2-Tb6aok_5k"
   },
   {
@@ -116254,7 +116826,7 @@
    "candidates": [
     "Dominique de Villepin"
    ],
-   "views": 14209,
+   "views": 14334,
    "url": "https://www.youtube.com/watch?v=-MakCOWYihM"
   },
   {
@@ -116265,7 +116837,7 @@
    "candidates": [
     "Antoine Léaument"
    ],
-   "views": 33984,
+   "views": 34048,
    "url": "https://www.youtube.com/watch?v=9eWDAAoWyWI"
   },
   {
@@ -116276,7 +116848,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 6721,
+   "views": 6736,
    "url": "https://www.youtube.com/watch?v=jJfeMSkWiCY"
   },
   {
@@ -116287,7 +116859,7 @@
    "candidates": [
     "Dominique de Villepin"
    ],
-   "views": 99146,
+   "views": 99781,
    "url": "https://www.youtube.com/watch?v=QW1FF79lyqU"
   },
   {
@@ -116298,7 +116870,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 3380,
+   "views": 3420,
    "url": "https://www.youtube.com/watch?v=YLrjteJwrzw"
   },
   {
@@ -116309,7 +116881,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 98797,
+   "views": 100595,
    "url": "https://www.youtube.com/watch?v=5w0dY2GWa-o"
   },
   {
@@ -116320,7 +116892,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 11884,
+   "views": 11902,
    "url": "https://www.youtube.com/watch?v=JLFhUxBMmVE"
   },
   {
@@ -116331,7 +116903,7 @@
    "candidates": [
     "Sarah Knafo"
    ],
-   "views": 381317,
+   "views": 390831,
    "url": "https://www.youtube.com/watch?v=GLVdszHmwAE"
   },
   {
@@ -116342,7 +116914,7 @@
    "candidates": [
     "Gabriel Attal"
    ],
-   "views": 2042,
+   "views": 2073,
    "url": "https://www.youtube.com/watch?v=StUB5RMggDU"
   },
   {
@@ -116353,7 +116925,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 41147,
+   "views": 41261,
    "url": "https://www.youtube.com/watch?v=yHdoXplX5Dg"
   },
   {
@@ -116364,7 +116936,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 19072,
+   "views": 19151,
    "url": "https://www.youtube.com/watch?v=HFr7mj9qBiI"
   },
   {
@@ -116375,7 +116947,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 4379,
+   "views": 4405,
    "url": "https://www.youtube.com/watch?v=bb_ePEBKBXw"
   },
   {
@@ -116386,7 +116958,7 @@
    "candidates": [
     "Manuel Bompard"
    ],
-   "views": 540585,
+   "views": 549453,
    "url": "https://www.youtube.com/watch?v=HXFvv2F_ApA"
   },
   {
@@ -116397,7 +116969,7 @@
    "candidates": [
     "Mathilde Panot"
    ],
-   "views": 38752,
+   "views": 39439,
    "url": "https://www.youtube.com/watch?v=hsubtLbO5XQ"
   },
   {
@@ -116408,7 +116980,7 @@
    "candidates": [
     "Manuel Bompard"
    ],
-   "views": 10795,
+   "views": 10872,
    "url": "https://www.youtube.com/watch?v=bCWgSX0cvSQ"
   },
   {
@@ -116419,7 +116991,7 @@
    "candidates": [
     "Manuel Bompard"
    ],
-   "views": 31657,
+   "views": 31805,
    "url": "https://www.youtube.com/watch?v=e-WVv0V7c9E"
   },
   {
@@ -116430,7 +117002,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 42479,
+   "views": 42884,
    "url": "https://www.youtube.com/watch?v=jrKzeZRj6Hc"
   },
   {
@@ -116441,7 +117013,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 41633,
+   "views": 42042,
    "url": "https://www.youtube.com/watch?v=LLvxJnceUDI"
   },
   {
@@ -116452,7 +117024,7 @@
    "candidates": [
     "Édouard Philippe"
    ],
-   "views": 35598,
+   "views": 35708,
    "url": "https://www.youtube.com/watch?v=5j4UQiXCvnk"
   },
   {
@@ -116463,7 +117035,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 86387,
+   "views": 87384,
    "url": "https://www.youtube.com/watch?v=3VENnrrPets"
   },
   {
@@ -116474,7 +117046,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 10252,
+   "views": 10343,
    "url": "https://www.youtube.com/watch?v=Ghd8qtIzwKg"
   },
   {
@@ -116485,7 +117057,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 50898,
+   "views": 51276,
    "url": "https://www.youtube.com/watch?v=WI5sREW-NjY"
   },
   {
@@ -116496,7 +117068,7 @@
    "candidates": [
     "Édouard Philippe"
    ],
-   "views": 4674,
+   "views": 4746,
    "url": "https://www.youtube.com/watch?v=ugxcyJFoQRw"
   },
   {
@@ -116507,7 +117079,7 @@
    "candidates": [
     "Éric Zemmour"
    ],
-   "views": 39784,
+   "views": 40394,
    "url": "https://www.youtube.com/watch?v=WfuNLqEv0_Q"
   },
   {
@@ -116518,7 +117090,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 7312,
+   "views": 7355,
    "url": "https://www.youtube.com/watch?v=ZtMnLgDLx8Y"
   },
   {
@@ -116529,7 +117101,7 @@
    "candidates": [
     "François-Xavier Bellamy"
    ],
-   "views": 2415,
+   "views": 2427,
    "url": "https://www.youtube.com/watch?v=Xicrv9f_RyY"
   },
   {
@@ -116540,7 +117112,7 @@
    "candidates": [
     "David Lisnard"
    ],
-   "views": 59871,
+   "views": 60405,
    "url": "https://www.youtube.com/watch?v=uv5Db6UYMyg"
   },
   {
@@ -116551,7 +117123,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 43717,
+   "views": 44288,
    "url": "https://www.youtube.com/watch?v=FAo9SkJlpjE"
   },
   {
@@ -116562,7 +117134,7 @@
    "candidates": [
     "Marine Le Pen"
    ],
-   "views": 10556,
+   "views": 10607,
    "url": "https://www.youtube.com/watch?v=xDFj-uPvHzs"
   },
   {
@@ -116573,7 +117145,7 @@
    "candidates": [
     "Clémence Guetté"
    ],
-   "views": 46734,
+   "views": 47689,
    "url": "https://www.youtube.com/watch?v=DPo1W_IUBCM"
   },
   {
@@ -116584,7 +117156,7 @@
    "candidates": [
     "Jordan Bardella"
    ],
-   "views": 10821,
+   "views": 10905,
    "url": "https://www.youtube.com/watch?v=hEY5eL0oNjQ"
   },
   {
@@ -116595,320 +117167,12 @@
    "candidates": [
     "Boris Vallaud"
    ],
-   "views": 2605,
+   "views": 2613,
    "url": "https://www.youtube.com/watch?v=LppeD_kbr3c"
-  },
-  {
-   "video_id": "Wosz7lNirIE",
-   "title": "Protéger les communes, c'est défendre les murs porteurs de la Nation ! | Marine Le Pen aux maires",
-   "channel": "Marine Le Pen",
-   "published": "2026-11-24T15:38:58Z",
-   "candidates": [
-    "Marine Le Pen"
-   ],
-   "views": 25824,
-   "url": "https://www.youtube.com/watch?v=Wosz7lNirIE"
-  },
-  {
-   "video_id": "2WqA_RU93ZI",
-   "title": "À l'école, la mère des batailles est la fin du collège unique.",
-   "channel": "Éric Zemmour",
-   "published": "2026-11-24T15:02:28Z",
-   "candidates": [
-    "Éric Zemmour"
-   ],
-   "views": 8256,
-   "url": "https://www.youtube.com/watch?v=2WqA_RU93ZI"
-  },
-  {
-   "video_id": "AfswrOLmdIw",
-   "title": "Tant que les criminels sont en prison, les innocents sont protégés.",
-   "channel": "Éric Zemmour",
-   "published": "2026-11-24T14:58:34Z",
-   "candidates": [
-    "Éric Zemmour"
-   ],
-   "views": 5297,
-   "url": "https://www.youtube.com/watch?v=AfswrOLmdIw"
-  },
-  {
-   "video_id": "SquNDNZQ2TM",
-   "title": "Commencer avant 20 ans et partir à 60 ans : c'est une question de justice !",
-   "channel": "Marine Le Pen",
-   "published": "2026-11-24T14:30:12Z",
-   "candidates": [
-    "Marine Le Pen"
-   ],
-   "views": 16465,
-   "url": "https://www.youtube.com/watch?v=SquNDNZQ2TM"
-  },
-  {
-   "video_id": "_kpo-ny_wCI",
-   "title": "La France insoumise poursuit sa dynamique",
-   "channel": "Antoine Léaument",
-   "published": "2026-11-24T14:19:10Z",
-   "candidates": [
-    "Antoine Léaument"
-   ],
-   "views": 38886,
-   "url": "https://www.youtube.com/watch?v=_kpo-ny_wCI"
-  },
-  {
-   "video_id": "X7w4T6Jd2FI",
-   "title": "« 1 sur 2 va mourir ! » : Ursula injecte un poison fou dans nos assiettes !",
-   "channel": "Florian Philippot",
-   "published": "2026-11-24T14:17:42Z",
-   "candidates": [
-    "Florian Philippot"
-   ],
-   "views": 179433,
-   "url": "https://www.youtube.com/watch?v=X7w4T6Jd2FI"
-  },
-  {
-   "video_id": "8i6xVF8U9Ko",
-   "title": "Chaque pays a droit à son indépendance et à sa souveraineté !",
-   "channel": "Marine Le Pen",
-   "published": "2026-11-24T13:00:24Z",
-   "candidates": [
-    "Marine Le Pen"
-   ],
-   "views": 4681,
-   "url": "https://www.youtube.com/watch?v=8i6xVF8U9Ko"
-  },
-  {
-   "video_id": "TTvjPHKIUrE",
-   "title": "\"Le mandat municipal est très incarné et merveilleux.\"",
-   "channel": "David Lisnard",
-   "published": "2026-11-24T11:12:53Z",
-   "candidates": [
-    "David Lisnard"
-   ],
-   "views": 18685,
-   "url": "https://www.youtube.com/watch?v=TTvjPHKIUrE"
-  },
-  {
-   "video_id": "w4T-XF1RuCk",
-   "title": "🚨NON au coup d'État de l'Arcom sur internet. La démocratie s'est installée sur YouTube.",
-   "channel": "Sarah Knafo",
-   "published": "2026-11-24T11:03:02Z",
-   "candidates": [
-    "Sarah Knafo"
-   ],
-   "views": 69218,
-   "url": "https://www.youtube.com/watch?v=w4T-XF1RuCk"
-  },
-  {
-   "video_id": "sq3vgIgDC4Q",
-   "title": "Fin du contrôle continu : retour au bac anonyme !",
-   "channel": "Marine Le Pen",
-   "published": "2026-11-24T10:00:09Z",
-   "candidates": [
-    "Marine Le Pen"
-   ],
-   "views": 10607,
-   "url": "https://www.youtube.com/watch?v=sq3vgIgDC4Q"
-  },
-  {
-   "video_id": "L4ceShzU4ao",
-   "title": "Jordan Bardella sur BFM : «  Rétablir l'ordre et l'autorité de l’État par tous les moyens légaux. »",
-   "channel": "Jordan Bardella",
-   "published": "2026-11-24T09:07:28Z",
-   "candidates": [
-    "Jordan Bardella"
-   ],
-   "views": 38001,
-   "url": "https://www.youtube.com/watch?v=L4ceShzU4ao"
-  },
-  {
-   "video_id": "-6QKzDUNMx8",
-   "title": "Lisnard ? On ne peut pas passer le code du travail à la broyeuse !",
-   "channel": "Marine Le Pen",
-   "published": "2026-11-24T09:00:02Z",
-   "candidates": [
-    "Marine Le Pen"
-   ],
-   "views": 91975,
-   "url": "https://www.youtube.com/watch?v=-6QKzDUNMx8"
-  },
-  {
-   "video_id": "GEPt0HNtTho",
-   "title": "\"Ma proposition politique est un changement total de ceux qui nous gouvernent depuis dix ans\"",
-   "channel": "David Lisnard",
-   "published": "2026-11-24T08:49:04Z",
-   "candidates": [
-    "David Lisnard"
-   ],
-   "views": 30727,
-   "url": "https://www.youtube.com/watch?v=GEPt0HNtTho"
-  },
-  {
-   "video_id": "6umCTmKq6pQ",
-   "title": "On supprime la loi SRU, la loi ZAN et les contraintes du DPE !",
-   "channel": "Marine Le Pen",
-   "published": "2026-11-24T08:30:23Z",
-   "candidates": [
-    "Marine Le Pen"
-   ],
-   "views": 19367,
-   "url": "https://www.youtube.com/watch?v=6umCTmKq6pQ"
-  },
-  {
-   "video_id": "48pN4D3WAh0",
-   "title": "Merci ! ☺️",
-   "channel": "Sarah Knafo",
-   "published": "2026-11-24T07:37:38Z",
-   "candidates": [
-    "Sarah Knafo"
-   ],
-   "views": 50094,
-   "url": "https://www.youtube.com/watch?v=48pN4D3WAh0"
-  },
-  {
-   "video_id": "0hJ0Rmxv1bE",
-   "title": "Le secret le mieux gardé de la République !",
-   "channel": "Sarah Knafo",
-   "published": "2026-11-24T07:33:53Z",
-   "candidates": [
-    "Sarah Knafo"
-   ],
-   "views": 537415,
-   "url": "https://www.youtube.com/watch?v=0hJ0Rmxv1bE"
-  },
-  {
-   "video_id": "cAAcqkJC26E",
-   "title": "Je propose de passer le SMIC à 1600 euros nets.",
-   "channel": "Nicolas Dupont-Aignan",
-   "published": "2026-11-24T07:00:29Z",
-   "candidates": [
-    "Nicolas Dupont-Aignan"
-   ],
-   "views": 6187,
-   "url": "https://www.youtube.com/watch?v=cAAcqkJC26E"
-  },
-  {
-   "video_id": "BflzrZGV4Lw",
-   "title": "La plus grande avancée sociale depuis la fin des Trente Glorieuses !",
-   "channel": "Marine Le Pen",
-   "published": "2026-11-24T06:30:09Z",
-   "candidates": [
-    "Marine Le Pen"
-   ],
-   "views": 8319,
-   "url": "https://www.youtube.com/watch?v=BflzrZGV4Lw"
-  },
-  {
-   "video_id": "q9_3aczUuXQ",
-   "title": "C'est le bac qui doit décider de l'entrée à l'université",
-   "channel": "Marine Le Pen",
-   "published": "2026-11-24T00:30:15Z",
-   "candidates": [
-    "Marine Le Pen"
-   ],
-   "views": 15578,
-   "url": "https://www.youtube.com/watch?v=q9_3aczUuXQ"
-  },
-  {
-   "video_id": "Mr5pmVO-Osw",
-   "title": "Échappons quelques minutes à la caricature, M. Attal, dont vous êtes coutumier !",
-   "channel": "Marine Le Pen",
-   "published": "2026-11-23T21:30:30Z",
-   "candidates": [
-    "Marine Le Pen"
-   ],
-   "views": 88467,
-   "url": "https://www.youtube.com/watch?v=Mr5pmVO-Osw"
-  },
-  {
-   "video_id": "7kZcER-W-7c",
-   "title": "LA PERPÉTUITÉ RÉELLE POUR LES PÉDOCRIMINELS !",
-   "channel": "Jordan Bardella",
-   "published": "2026-11-23T20:00:20Z",
-   "candidates": [
-    "Jordan Bardella"
-   ],
-   "views": 32931,
-   "url": "https://www.youtube.com/watch?v=7kZcER-W-7c"
-  },
-  {
-   "video_id": "6Z-3v9GRrjU",
-   "title": "EN DIRECT | Jordan Bardella est l'invité de Sonia Mabrouk  sur BFMTV !",
-   "channel": "Jordan Bardella",
-   "published": "2026-11-23T19:48:19Z",
-   "candidates": [
-    "Jordan Bardella"
-   ],
-   "views": 91874,
-   "url": "https://www.youtube.com/watch?v=6Z-3v9GRrjU"
-  },
-  {
-   "video_id": "WXhaCmtc3Kc",
-   "title": "C’est parti pour l’émission de Sonia Mabrouk sur BFMTV !",
-   "channel": "Jordan Bardella",
-   "published": "2026-11-23T19:12:06Z",
-   "candidates": [
-    "Jordan Bardella"
-   ],
-   "views": 23659,
-   "url": "https://www.youtube.com/watch?v=WXhaCmtc3Kc"
-  },
-  {
-   "video_id": "WHK_NPcvGtA",
-   "title": "L'ordre capitaliste mondial, c'est la guerre ! | Éditorial de Nathalie Arthaud",
-   "channel": "Nathalie Arthaud",
-   "published": "2026-11-23T18:43:35Z",
-   "candidates": [
-    "Nathalie Arthaud"
-   ],
-   "views": 586,
-   "url": "https://www.youtube.com/watch?v=WHK_NPcvGtA"
-  },
-  {
-   "video_id": "_GpbtBNVWa8",
-   "title": "2027 : CONTINUER LA FRANCE OU L'EFFACER !",
-   "channel": "Jordan Bardella",
-   "published": "2026-11-23T18:00:35Z",
-   "candidates": [
-    "Jordan Bardella"
-   ],
-   "views": 11095,
-   "url": "https://www.youtube.com/watch?v=_GpbtBNVWa8"
-  },
-  {
-   "video_id": "xQhrdq9TNig",
-   "title": "LE VOTE DE LA HONTE !",
-   "channel": "Nicolas Dupont-Aignan",
-   "published": "2026-11-23T17:54:45Z",
-   "candidates": [
-    "Nicolas Dupont-Aignan"
-   ],
-   "views": 52749,
-   "url": "https://www.youtube.com/watch?v=xQhrdq9TNig"
-  },
-  {
-   "video_id": "l5YyPCv-7Iw",
-   "title": "Toujours plus d’impôts, toujours plus de pauvreté",
-   "channel": "François-Xavier Bellamy",
-   "published": "2026-11-23T17:12:04Z",
-   "candidates": [
-    "François-Xavier Bellamy"
-   ],
-   "views": 1451,
-   "url": "https://www.youtube.com/watch?v=l5YyPCv-7Iw"
-  },
-  {
-   "video_id": "qYsBy-AF8CQ",
-   "title": "Comment faire la retraite à 60 ans ?",
-   "channel": "Antoine Léaument",
-   "published": "2026-11-23T17:00:17Z",
-   "candidates": [
-    "Antoine Léaument"
-   ],
-   "views": 13426,
-   "url": "https://www.youtube.com/watch?v=qYsBy-AF8CQ"
   }
  ],
  "tv_weekly": {
-  "fetched": "2026-12-01",
+  "fetched": "2026-12-02",
   "period": "du 23 au 29 novembre",
   "total_tv": 60082000,
   "shares": {
@@ -116932,7 +117196,7 @@
    "statut": "non_candidat",
    "note": "",
    "followers": 2446755,
-   "youtube_views": 41087288,
+   "youtube_views": 41098225,
    "youtube_subscribers": 129000,
    "youtube_subs_gain_7d": 0
   },
@@ -116943,7 +117207,7 @@
    "statut": "non_candidat",
    "note": "Président du RN. Marine Le Pen a officialisé sa candidature le 7 juillet 2026 ; Bardella est désigné comme futur Premier ministre dans son équipe.",
    "followers": 5908680,
-   "youtube_views": 146741515,
+   "youtube_views": 146822801,
    "youtube_subscribers": 233000,
    "youtube_subs_gain_7d": 0
   },
@@ -116954,7 +117218,7 @@
    "statut": "non_candidat",
    "note": "",
    "followers": 118237,
-   "youtube_views": 62202,
+   "youtube_views": 62224,
    "youtube_subscribers": 456,
    "youtube_subs_gain_7d": 4
   },
@@ -116965,7 +117229,7 @@
    "statut": "non_candidat",
    "note": "",
    "followers": 1634282,
-   "youtube_views": 10122753,
+   "youtube_views": 10123865,
    "youtube_subscribers": 61000,
    "youtube_subs_gain_7d": 0
   },
@@ -116976,7 +117240,7 @@
    "statut": "non_candidat",
    "note": "",
    "followers": 358400,
-   "youtube_views": 47603172,
+   "youtube_views": 47607442,
    "youtube_subscribers": 138000,
    "youtube_subs_gain_7d": 0
   },
@@ -116987,9 +117251,9 @@
    "statut": "non_candidat",
    "note": "",
    "followers": 1053819,
-   "youtube_views": 35845741,
-   "youtube_subscribers": 104000,
-   "youtube_subs_gain_7d": 0
+   "youtube_views": 35881327,
+   "youtube_subscribers": 105000,
+   "youtube_subs_gain_7d": 1000
   },
   {
    "id": "bompard",
@@ -116998,9 +117262,9 @@
    "statut": "non_candidat",
    "note": "",
    "followers": 1505213,
-   "youtube_views": 108015223,
+   "youtube_views": 108078631,
    "youtube_subscribers": 229000,
-   "youtube_subs_gain_7d": 2000
+   "youtube_subs_gain_7d": 1000
   },
   {
    "id": "legendre",
@@ -117064,7 +117328,7 @@
    "statut": "non_candidat",
    "note": "",
    "followers": 249172,
-   "youtube_views": 101931,
+   "youtube_views": 101939,
    "youtube_subscribers": 141,
    "youtube_subs_gain_7d": 0
   },
@@ -117097,9 +117361,9 @@
    "statut": "non_candidat",
    "note": "",
    "followers": 733892,
-   "youtube_views": 1106201,
-   "youtube_subscribers": 5420,
-   "youtube_subs_gain_7d": 0
+   "youtube_views": 1106264,
+   "youtube_subscribers": 5410,
+   "youtube_subs_gain_7d": -10
   },
   {
    "id": "knafo",
@@ -117108,9 +117372,9 @@
    "statut": "non_candidat",
    "note": "Pas de candidature présidentielle relevée dans les sources consultées.",
    "followers": 2424626,
-   "youtube_views": 124671138,
+   "youtube_views": 124829358,
    "youtube_subscribers": 184000,
-   "youtube_subs_gain_7d": 3000
+   "youtube_subs_gain_7d": 2000
   },
   {
    "id": "meunier",
@@ -117141,9 +117405,9 @@
    "statut": "a_verifier",
    "note": "Statut à confirmer.",
    "followers": 703992,
-   "youtube_views": 2614,
-   "youtube_subscribers": 951,
-   "youtube_subs_gain_7d": 54
+   "youtube_views": 2617,
+   "youtube_subscribers": 962,
+   "youtube_subs_gain_7d": 65
   },
   {
    "id": "panot",
@@ -117152,7 +117416,7 @@
    "statut": "non_candidat",
    "note": "",
    "followers": 3253924,
-   "youtube_views": 99676131,
+   "youtube_views": 99708708,
    "youtube_subscribers": 360000,
    "youtube_subs_gain_7d": 0
   },
@@ -117163,7 +117427,7 @@
    "statut": "a_verifier",
    "note": "Candidature non confirmée par les sources consultées (listes de candidats marginaux).",
    "followers": 1143932,
-   "youtube_views": 332117851,
+   "youtube_views": 332213878,
    "youtube_subscribers": 687000,
    "youtube_subs_gain_7d": null
   },
@@ -117174,9 +117438,9 @@
    "statut": "non_candidat",
    "note": "",
    "followers": 69668,
-   "youtube_views": 39204,
-   "youtube_subscribers": 351,
-   "youtube_subs_gain_7d": 5
+   "youtube_views": 39210,
+   "youtube_subscribers": 357,
+   "youtube_subs_gain_7d": 6
   },
   {
    "id": "jouvet",
@@ -117196,7 +117460,7 @@
    "statut": "non_candidat",
    "note": "",
    "followers": 87058,
-   "youtube_views": 254439,
+   "youtube_views": 254464,
    "youtube_subscribers": 623,
    "youtube_subs_gain_7d": 0
   },
@@ -117218,8 +117482,8 @@
    "statut": "non_candidat",
    "note": "",
    "followers": 1204311,
-   "youtube_views": 12681204,
-   "youtube_subscribers": 59900,
+   "youtube_views": 12684446,
+   "youtube_subscribers": 60000,
    "youtube_subs_gain_7d": 100
   },
   {
@@ -117240,7 +117504,7 @@
    "statut": "non_candidat",
    "note": "",
    "followers": 360707,
-   "youtube_views": 4381582,
+   "youtube_views": 4384648,
    "youtube_subscribers": 19400,
    "youtube_subs_gain_7d": 0
   },
@@ -117252,8 +117516,8 @@
    "note": "",
    "followers": 236097,
    "youtube_views": 20278,
-   "youtube_subscribers": 59,
-   "youtube_subs_gain_7d": 0
+   "youtube_subscribers": 60,
+   "youtube_subs_gain_7d": 1
   },
   {
    "id": "maillard",
@@ -117306,7 +117570,7 @@
    "statut": "non_candidat",
    "note": "",
    "followers": 141806,
-   "youtube_views": 814791,
+   "youtube_views": 814807,
    "youtube_subscribers": 3360,
    "youtube_subs_gain_7d": 0
   },
@@ -117328,7 +117592,7 @@
    "statut": "non_candidat",
    "note": "",
    "followers": 72857,
-   "youtube_views": 112982,
+   "youtube_views": 112987,
    "youtube_subscribers": 869,
    "youtube_subs_gain_7d": null
   },
@@ -117361,7 +117625,7 @@
    "statut": "non_candidat",
    "note": "",
    "followers": 36669,
-   "youtube_views": 27523,
+   "youtube_views": 27526,
    "youtube_subscribers": 207,
    "youtube_subs_gain_7d": 0
   },
@@ -117383,7 +117647,7 @@
    "statut": "non_candidat",
    "note": "",
    "followers": 1338701,
-   "youtube_views": 109210733,
+   "youtube_views": 109214619,
    "youtube_subscribers": 374000,
    "youtube_subs_gain_7d": 1000
   }
@@ -117981,7 +118245,7 @@
  },
  "sources": {
   "polls": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
-  "polls_fetched": "2026-12-01T13:27+01:00",
+  "polls_fetched": "2026-12-02T00:19+01:00",
   "feeds": [
    {
     "outlet": "L'Humanité",
@@ -118006,7 +118270,7 @@
    {
     "outlet": "franceinfo",
     "ok": true,
-    "items": 19
+    "items": 20
    },
    {
     "outlet": "France 24",
@@ -118111,11 +118375,11 @@
    {
     "outlet": "Google Actualités (recherche par candidat)",
     "ok": true,
-    "items": 7577,
-    "error": "5 requête(s) en échec sur 180"
+    "items": 8387,
+    "error": "3 requête(s) en échec sur 180"
    }
   ],
-  "articles_total": 37515,
+  "articles_total": 38319,
   "articles_analysed": 4417,
   "analysis_models": {
    "ollama:qwen3.5:4b": 4308,
