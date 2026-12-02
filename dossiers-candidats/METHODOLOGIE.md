@@ -1,6 +1,6 @@
 # Méthodologie de recherche : émissions et articles sur les candidats à la présidentielle 2027
 
-Relevé le 1er novembre 2026. Période visée : du 1er juillet 2026 à aujourd'hui.
+Relevé le 1er novembre 2026. Période visée : du 1er juillet 2026 à aujourd'hui. Relevé de novembre 2026 : section 38.
 
 **Publication (26 novembre 2026) :** seuls les décomptes sont publiés (`data/medias_candidats.json` : candidat, date, média, classement et empreinte illisible du titre). Les dossiers détaillés avec les titres, cités dans ce document, sont gardés en local. L'historique Git antérieur n'a pas été réécrit.
 
@@ -625,3 +625,25 @@ Pour garder une méthode commune avec les journaux, ARTE n'est pas intégré aux
 
 - Dossiers par candidat : `dossiers-candidats/<nom>/README.md`
 - Tableaux Radio France : section « Radio France » de chaque dossier (les anciens fichiers `radio-france-<nom>-emissions.md` à la racine ont été supprimés une fois repris dans les dossiers)
+
+## 38. Relevé de novembre 2026
+
+**Période :** du 1er au 30 novembre 2026, relevé du 2 décembre 2026. Les articles sont ajoutés aux dossiers dans des sections « ## Média (novembre 2026) », à la suite des sections du premier relevé ; `pipeline/radio_france.py` les rattache au média (le libellé entre parenthèses est ignoré). Les articles du 1er novembre déjà présents dans le premier relevé ne sont pas comptés deux fois (même candidat, média, date et titre).
+
+**Règle de décompte :** celle de chaque média (sections 1 à 35), appliquée par `outils/compter_articles.py --libelle "novembre 2026"` : nom du candidat dans le titre, ou dans le titre ou le chapô pour les médias dont le premier relevé lisait le chapô (franceinfo, Le Monde, Le Figaro, Libération, RTL, La Croix, L'Humanité, journaux Ebra, Le Télégramme, La Provence, La Nouvelle République). Homonymes exclus comme au premier relevé. Une vidéo qui double un article du même média, du même jour et sur le même candidat est retirée (333 vidéos au Figaro, 21 à TF1, quelques-unes ailleurs).
+
+**Sources et écarts par rapport au premier relevé :**
+- **Lus par script** : Radio France (pages personnelles), franceinfo (10 pages de recherche), RMC (archives quotidiennes, adresses `_VN-`), BFMTV (archives quotidiennes `bfmtv.com/archives/AAAA/MM/JJ/`, adresses `_AD-`, titre seul : la rubrique présidentielle n'est plus paginée), La Dépêche et Midi Libre, les sept journaux Ebra, L'Humanité (filtre de dates du site).
+- **Lus dans le navigateur** (le site refuse les scripts) : Le Monde et Le Figaro (filtre de dates du site), Le Parisien (moteur du site trié par date, par lots de 100), Libération (formulaire de recherche, période découpée jusqu'à moins de 20 résultats par fenêtre), Ouest-France, Sud Ouest (pages d'archives), TF1 (16 extensions), Europe 1 (date lue sur chaque article ; recherche arrêtée après trois pages entièrement antérieures, repérées par le numéro d'article), L'Équipe, Les Échos (filtre « 1 mois » en plus des requêtes du premier relevé), RTL (articles et replays, date lue sur chaque contenu), La Voix du Nord et L'Union, Le Télégramme, La Provence (filtre « 1 mois »), La Montagne, La Nouvelle République, La Croix.
+- **Radio France** : classement automatique « Oui » (nom dans le titre), « Partiellement » (nom dans le chapô), « Non » (sinon), au lieu du classement à la main du premier relevé.
+
+**Limites propres à novembre :**
+- **CNEWS n'est pas relevé** : le moteur de recherche du site ne renvoie plus que des articles antérieurs à juin 2025, la rubrique Politique n'est plus paginée et le plan du site ne liste presque aucun article récent.
+- **Canal+ n'est pas relevé** (trois contenus seulement sur juillet-octobre pour l'ensemble des candidats).
+- **L'Équipe** : un mur « bloqueur de publicités » empêche de charger plus de 20 résultats ; pour Teddy Riner, seuls les articles du 13 au 30 novembre sont lus (minimum).
+- **Le Télégramme** : le moteur renvoie surtout des articles sans rapport avec la requête ; le décompte est un minimum (Marine Le Pen : 18, contre 47 sur juillet-octobre).
+- **Les Échos, La Provence** : 20 résultats par requête ; le filtre « 1 mois » part du 2 novembre : minimum.
+- **Ouest-France** : tri par pertinence, arrêt à la première page entièrement antérieure au 1er novembre : minimum.
+- **La Croix** : recherche par défaut (4 derniers mois), 10 pages au plus ; le site bloque les requêtes répétées (erreur 404), plusieurs candidats ont été relus après une pause : minimum.
+- Les cookies ont été acceptés pour L'Équipe et Les Échos (seul choix gratuit proposé), refusés ailleurs.
+- **Teddy Riner** : beaucoup d'articles sportifs (judo) comptent, comme au premier relevé, dès que son nom est dans le titre.

@@ -13,7 +13,7 @@ Sortie : le tableau des décomptes, et pour chaque candidat la section Markdown 
 une section pour ce média. Ensuite : python3 -m pipeline.radio_france pour recalculer les décomptes publiés.
 
 Usage : python3 outils/compter_articles.py articles_extraits.json [--debut 2026-07-01] [--fin 2026-11-01]
-        [--source "https://…"] [--csv dossier] [--ecrire]
+        [--source "https://…"] [--csv dossier] [--libelle "novembre 2026"] [--ecrire]
 """
 import argparse
 import csv
@@ -122,11 +122,11 @@ def tableau(retenus):
     return "\n".join(lignes)
 
 
-def section(media, lignes, source, debut, fin):
+def section(media, lignes, source, debut, fin, libelle=""):
     """Section Markdown au format des dossiers (tableau à 2 colonnes, lu par pipeline/radio_france.py)."""
     def jj_mm(iso):
         return f"{iso[8:10]}/{iso[5:7]}"
-    texte = [f"## {media}", "",
+    texte = [f"## {media} ({libelle})" if libelle else f"## {media}", "",
              f"Source : {source or '(à compléter)'}, relevé le {date.today().isoformat()}. Un article est compté "
              f"s'il est daté du {debut} au {fin} et que le nom du candidat figure dans son titre ou son chapô ; "
              "« (chapô) » quand le nom n'apparaît que dans le chapô.", "",
@@ -137,8 +137,10 @@ def section(media, lignes, source, debut, fin):
     return "\n".join(texte) + "\n"
 
 
-def a_deja_section(dossier_md, media):
-    return any(re.match(rf"^#+\s*(\d+\.\s*)?{re.escape(media)}\b", l) for l in dossier_md.splitlines())
+def a_deja_section(dossier_md, media, libelle=""):
+    if libelle:
+        return any(re.match(rf"^#+\s*{re.escape(media)} \({re.escape(libelle)}\)", l) for l in dossier_md.splitlines())
+    return any(re.match(rf"^#+\s*(\d+\.\s*)?{re.escape(media)}\b(?! \()", l) for l in dossier_md.splitlines())
 
 
 def main():
@@ -148,6 +150,7 @@ def main():
     p.add_argument("--fin", default=FIN)
     p.add_argument("--source", default="", help="adresse de la recherche ou du plan de site, citée dans la section")
     p.add_argument("--csv", help="dossier où écrire synthese.csv et details.csv (avec titres : à garder en local)")
+    p.add_argument("--libelle", default="", help="relevé d'un mois : « novembre 2026 » donne la section « ## Média (novembre 2026) »")
     p.add_argument("--ecrire", action="store_true", help="ajouter les sections aux dossiers des candidats")
     a = p.parse_args()
 
@@ -182,13 +185,13 @@ def main():
             lignes = [r for r in retenus if r["candidat"] == cand and r["media"] == media]
             if not lignes:
                 continue
-            texte = section(media, lignes, a.source, a.debut, a.fin)
+            texte = section(media, lignes, a.source, a.debut, a.fin, a.libelle)
             chemin = Path("dossiers-candidats") / DOSSIERS[cand] / "README.md"
             if not a.ecrire:
                 print(f"\n--- {chemin} ---\n{texte}")
                 continue
             actuel = chemin.read_text(encoding="utf-8") if chemin.exists() else ""
-            if a_deja_section(actuel, media):
+            if a_deja_section(actuel, media, a.libelle):
                 print(f"{chemin} : section « {media} » déjà présente, non modifiée")
                 continue
             chemin.write_text(actuel.rstrip("\n") + "\n\n" + texte, encoding="utf-8")
