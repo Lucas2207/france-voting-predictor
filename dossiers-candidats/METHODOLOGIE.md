@@ -638,7 +638,7 @@ Pour garder une méthode commune avec les journaux, ARTE n'est pas intégré aux
 - **Radio France** : classement automatique « Oui » (nom dans le titre), « Partiellement » (nom dans le chapô), « Non » (sinon), au lieu du classement à la main du premier relevé.
 
 **Limites propres à novembre :**
-- **CNEWS n'est pas relevé** : le moteur de recherche du site ne renvoie plus que des articles antérieurs à juin 2025, la rubrique Politique n'est plus paginée et le plan du site ne liste presque aucun article récent.
+- **CNEWS : relevé par Google Actualités.** Le moteur de recherche du site ne renvoie plus que des articles antérieurs à juin 2025, la rubrique Politique n'est plus paginée, et le site a ensuite bloqué l'accès (Cloudflare). Les articles de novembre ont donc été pris dans Google Actualités (flux RSS de recherche, requête « <nom> site:cnews.fr » avec des bornes de dates, période découpée tant qu'une requête atteint la limite de 100 résultats). Date de publication donnée par Google ; nom du candidat dans le titre ; doublons fusionnés par titre et date. Ce n'est pas la recherche du site : le décompte dépend de l'indexation de Google et doit être lu comme un minimum.
 - **Canal+ n'est pas relevé** (trois contenus seulement sur juillet-octobre pour l'ensemble des candidats).
 - **L'Équipe** : un mur « bloqueur de publicités » empêche de charger plus de 20 résultats ; pour Teddy Riner, seuls les articles du 13 au 30 novembre sont lus (minimum).
 - **Le Télégramme** : le moteur renvoie surtout des articles sans rapport avec la requête ; le décompte est un minimum (Marine Le Pen : 18, contre 47 sur juillet-octobre).
