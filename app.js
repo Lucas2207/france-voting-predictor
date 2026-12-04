@@ -20,7 +20,7 @@
  * @typedef {Record<string, { count: number, avg_viewers: number | null, avg_share: number | null }>} InterviewSummary
  * @typedef {{ id: string, name: string, color: string | null, group?: string | null, views: (number | null)[], change: (number | null)[], subscribers: (number | null)[], latest: { date: string, views: number, subscribers: number | null, videos: number, title: string } | null }} YouTubeSeries
  * @typedef {{ dates: string[], candidates: YouTubeSeries[], media: YouTubeSeries[], influencers: YouTubeSeries[] }} YouTube
- * @typedef {{ id: string, name: string, party: string, statut: 'non_candidat' | 'a_verifier', note: string, followers: number | null, youtube_views: number | null, youtube_subscribers: number | null, youtube_subs_gain_7d: number | null }} Influencer
+ * @typedef {{ id: string, name: string, party: string, statut: 'non_candidat' | 'a_verifier', note: string, followers: number | null, youtube_views: number | null, youtube_subscribers: number | null, youtube_subs_gain_7d: number | null, platforms?: Record<string, number> }} Influencer
  * @typedef {{ period: string, fetched: string, total_tv: number | null, shares: Record<string, number> }} TvWeek
  * @typedef {{ id: string, name: string, platforms: Record<string, number>, total: number }} PartyPage
  * @typedef {{ video_id: string, title: string, channel: string, published: string, candidates: string[], views: number, url: string }} OwnVideo
@@ -56,7 +56,6 @@ const YT_CHARTS = ['ytCandChart', 'ytMediaTvChart', 'ytMediaPresseChart'];
 /** @type {'total' | 'week' | 'month'} */
 let followersMode = 'total';
 /** @type {'viewers' | 'share'} */
-let interviewMetric = 'viewers';
 /** @type {'total' | 'change'} */
 let youtubeMode = 'total';
 
@@ -193,11 +192,8 @@ function renderEverything() {
   renderHeader();
   renderMethodology();
   renderProjection();
-  renderOutlets();
-  renderEvents();
   renderInfluencers();
   renderPartyPages();
-  renderTvWeekly();
   renderAll();
 }
 
@@ -218,7 +214,7 @@ function renderMethodology() {
   const p = data.parameters || {};
   const link = `<a class="text-indigo-600 underline" href="${esc(safeUrl(src.polls))}" target="_blank" rel="noopener noreferrer">${t('method.source')}</a>`;
   const paragraphs = ['method.polls', 'method.media', 'method.projection', 'method.followers', 'method.candidates',
-    'method.youtube', 'method.interviews', 'method.limits', 'method.emblem'];
+    'method.youtube', 'method.limits', 'method.emblem'];
   const params = {
     sourceLink: link,
   };
@@ -283,22 +279,6 @@ function renderPartyPages() {
   ], rows, { empty: t('pages.none'), defaultKey: 'total', redraw: renderPartyPages });
 }
 
-/** Parts d'audience TV de la semaine (Médiamétrie) : chaînes suivies et total. */
-function renderTvWeekly() {
-  const w = data.tv_weekly;
-  if (!w) {
-    $('tvWeeklyTable').innerHTML = `<tbody><tr><td class="py-2 text-slate-400">${t('tv.none')}</td></tr></tbody>`;
-    return;
-  }
-  const rows = [['tf1', 'TF1'], ['france2', 'France 2'], ['france3', 'France 3'], ['m6', 'M6'], ['w9', 'W9']]
-    .filter(([k]) => w.shares[k] != null)
-    .map(([k, label]) => `<tr class="border-b border-slate-100"><td class="px-2 py-1 font-semibold">${label}</td><td class="px-2 py-1 text-right">${fmt(w.shares[k])} %</td></tr>`).join('');
-  $('tvWeeklyTable').innerHTML = `<thead><tr class="text-[10px] uppercase tracking-wider text-slate-500 border-b border-slate-200">
-      <th class="px-2 py-1 text-left">${esc(t('tv.week', { period: w.period }))}</th><th class="px-2 py-1 text-right">${t('tv.share')}</th></tr></thead>
-    <tbody>${rows}<tr class="font-bold"><td class="px-2 py-1">${t('tv.total')}</td><td class="px-2 py-1 text-right">${w.total_tv == null ? '—' : compact(w.total_tv)}</td></tr></tbody>`;
-}
-
-/** Vidéos YouTube d'entretiens citant un candidat (depuis le 1er juillet 2026). */
 /** Tri et sélection des personnalités influentes (logique dans sort.js). */
 /** @type {{ key: string, dir: 'asc' | 'desc' }} */
 let influencerSort = { key: 'name', dir: 'asc' };
@@ -308,8 +288,12 @@ const influencerIncluded = new Set();
 /** @type {Record<string, 'asc' | 'desc'>} */
 const SORTABLE = {
   name: 'asc', party: 'asc', status: 'asc',
-  followers: 'desc', views: 'desc', subs: 'desc', gain: 'desc',
+  followers: 'desc', facebook: 'desc', instagram: 'desc', tiktok: 'desc', x: 'desc',
+  views: 'desc', subs: 'desc', gain: 'desc',
 };
+
+/** Réseaux affichés en colonnes dans le tableau des personnalités. */
+const INF_NETS = [['facebook', 'Facebook'], ['instagram', 'Instagram'], ['tiktok', 'TikTok'], ['x', 'X']];
 
 /** @param {Influencer} i */
 const partyLabel = (i) => partyById[i.party] ? partyById[i.party].name : i.party;
@@ -338,7 +322,7 @@ function renderInfluencers() {
   $('influencersTable').innerHTML = `<thead><tr class="text-[10px] uppercase tracking-wider text-slate-500 border-b border-slate-200">
       <th class="px-2 py-1 text-left">${t('inf.th.include')}</th>
       ${sortTh('name', t('influencers.th.person'))}${sortTh('party', t('influencers.th.party'))}${sortTh('status', t('influencers.th.status'))}
-      ${sortTh('followers', t('influencers.th.followers'), 'text-right')}${sortTh('views', t('influencers.th.views'), 'text-right')}
+      ${sortTh('followers', t('influencers.th.followers'), 'text-right')}${INF_NETS.map(([k, label]) => sortTh(k, label, 'text-right')).join('')}${sortTh('views', t('influencers.th.views'), 'text-right')}
       ${sortTh('subs', t('influencers.th.subs'), 'text-right')}${sortTh('gain', t('inf.th.gain'), 'text-right')}</tr></thead>
     <tbody>${rows.map(i => `<tr class="border-b border-slate-100 ${influencerIncluded.has(i.id) ? '' : 'opacity-40'}">
       <td class="px-2 py-1"><input type="checkbox" data-inf="${esc(i.id)}" class="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" ${influencerIncluded.has(i.id) ? 'checked' : ''}></td>
@@ -346,6 +330,7 @@ function renderInfluencers() {
       <td class="px-2 py-1 whitespace-nowrap">${esc(partyLabel(i))}</td>
       <td class="px-2 py-1" title="${esc(i.note)}">${esc(statusText(i.statut))}</td>
       <td class="px-2 py-1 text-right">${compact(i.followers)}</td>
+      ${INF_NETS.map(([k]) => `<td class="px-2 py-1 text-right">${i.platforms && i.platforms[k] != null ? compact(i.platforms[k]) : '—'}</td>`).join('')}
       <td class="px-2 py-1 text-right">${compact(i.youtube_views)}</td>
       <td class="px-2 py-1 text-right">${compact(i.youtube_subscribers)}</td>
       <td class="px-2 py-1 text-right ${i.youtube_subs_gain_7d != null && i.youtube_subs_gain_7d < 0 ? 'text-[#c62f2e]' : 'text-[#1d5fb0]'}">${i.youtube_subs_gain_7d == null ? '—' : signed(i.youtube_subs_gain_7d, 0)}</td></tr>`).join('')}</tbody>`;
@@ -480,7 +465,6 @@ function buildPickers() {
   mount('radioMonthChart', candidates, mainCandidate);
   mount('ytMediaTvChart', mediaOptions(['tv', 'radio']), everything);
   mount('ytMediaPresseChart', mediaOptions(['presse']), everything);
-  mount('interviewChart', candidates, mainCandidate);
 
   // Abonnés par réseau : un sélecteur sous le titre de chaque réseau
   const f = data.followers;
@@ -549,7 +533,6 @@ function wireChartControls() {
       const el = /** @type {HTMLButtonElement} */ (ev.currentTarget);
       const [group, value] = (el.dataset.toggle || '').split(':');
       if (group === 'followers') followersMode = /** @type {'total' | 'week' | 'month'} */ (value);
-      if (group === 'interview') interviewMetric = /** @type {'viewers' | 'share'} */ (value);
       if (group === 'youtube') youtubeMode = /** @type {'total' | 'change'} */ (value);
       document.querySelectorAll(`[data-toggle^="${group}:"]`).forEach(b => {
         const on = /** @type {HTMLButtonElement} */ (b).dataset.toggle === el.dataset.toggle;
@@ -569,7 +552,7 @@ function renderAll() {
   renderRadioMonthChart();
   renderFollowers();
   renderYouTube();
-  renderInterviews();
+  renderRadioFrance();
 }
 
 /** Un graphique d'abonnés par réseau, avec ses propres candidats et personnalités cochés. */
@@ -945,63 +928,6 @@ function renderRadioFrance() {
     t('radiofr.none'), renderRadioFrance);
 }
 
-function renderInterviews() {
-  const ids = new Set(data.candidates.filter(c => picked('interviewChart').has(`cand:${c.id}`)).map(c => c.id));
-  const share = interviewMetric === 'share';
-  const items = (data.interviews || []).filter(i => ids.has(i.candidate) && (share ? i.audience_share != null : i.audience_viewers != null));
-
-  /** @type {any[]} */
-  const datasets = [];
-  data.candidates.filter(c => ids.has(c.id)).forEach(c => {
-    const pts = items.filter(i => i.candidate === c.id).map(i => ({
-      x: Date.parse(i.date), y: share ? i.audience_share : i.audience_viewers,
-      channel: i.channel, show: i.show, outlet: i.source.outlet, url: i.source.url, title: i.source.title,
-    }));
-    if (pts.length === 0) return;
-    datasets.push({ label: c.name, data: pts, borderColor: c.color, backgroundColor: hexA(c.color, 0.75),
-                    pointRadius: 6, pointHoverRadius: 8, pointBorderColor: '#FFFFFF', pointBorderWidth: 1 });
-  });
-
-  const n = items.length;
-  $('interviewNote').textContent = n ? t('interview.count', { n }) : t('interview.none');
-
-  const opts = /** @type {any} */ (lineOptions(share ? '%' : '', {
-    legend: true,
-    tickFormat: share ? (/** @type {number} */ v) => `${v}%` : compact,
-    tooltipLabel: (/** @type {any} */ item) => ` ${item.dataset.label} : ${share ? fmt(item.parsed.y) + ' %' : fmt(item.parsed.y, 0) + ' ' + t('interview.tooltip')}`,
-    tooltipAfter: (/** @type {any} */ item) => `   ${item.raw.channel}${item.raw.show ? ' — ' + item.raw.show : ''}`,
-  }));
-  opts.scales.x = { type: 'linear', grid: { display: false }, ticks: { color: MUTED, font: { size: 10 },
-    callback: (/** @type {number} */ v) => v < 1e11 ? '' : shortDate(new Date(v).toISOString()) } };
-  opts.plugins.tooltip.callbacks.afterTitle = undefined;
-  if (charts.interview) charts.interview.destroy();
-  charts.interview = new Chart(canvas('interviewChart'), { type: 'scatter', data: { datasets }, options: opts });
-
-  renderInterviewSummary(ids);
-  renderRadioFrance();
-}
-
-/** @param {Set<string>} ids */
-function renderInterviewSummary(ids) {
-  const summary = data.interview_summary || {};
-  const rows = data.candidates.filter(c => ids.has(c.id)).map(c => {
-    const s = summary[c.id] || { count: 0, avg_viewers: null, avg_share: null };
-    return {
-      sort: { name: c.name, count: s.count, viewers: s.avg_viewers, share: s.avg_share },
-      cells: [`<td class="px-2 py-1 font-semibold whitespace-nowrap"><span class="inline-block w-2 h-2 rounded-full mr-1" style="background:${c.color}"></span>${esc(c.name)}</td>`,
-              `<td class="px-2 py-1 text-right">${s.count}</td>`,
-              `<td class="px-2 py-1 text-right">${s.avg_viewers == null ? '—' : compact(s.avg_viewers)}</td>`,
-              `<td class="px-2 py-1 text-right">${s.avg_share == null ? '—' : fmt(s.avg_share) + ' %'}</td>`],
-    };
-  });
-  renderTable('interviewSummary', [
-    { key: 'name', label: t('interview.th.candidate') },
-    { key: 'count', label: t('interview.th.count'), right: true },
-    { key: 'viewers', label: t('interview.th.avg'), right: true },
-    { key: 'share', label: t('interview.th.share'), right: true },
-  ], rows, { empty: t('followers.noneChecked'), defaultKey: 'count', redraw: () => renderInterviews() });
-}
-
 /**
  * Options communes des graphiques en lignes.
  * @param {string} unit
@@ -1162,43 +1088,6 @@ function renderMatrix(id, rows, cols, value, empty, redraw) {
       <td class="px-2 py-1 text-left whitespace-nowrap">${t('exposure.th.total')}${sortArrows(id, 'coltotal', '')}</td>
       ${sortedCols.map(c => `<td class="px-2 py-1 text-right">${rows.reduce((x, r) => x + value(r.key, c.key), 0)}</td>`).join('')}
       <td class="px-2 py-1 text-right">${rows.reduce((x, r) => x + total(r.key), 0)}</td></tr></tfoot>`;
-}
-
-/** Couverture par média : articles dont le titre porte sur le candidat, par média retenu. */
-function renderOutlets() {
-  const matrix = data.media_by_outlet || {};
-  const outlets = Object.keys(matrix);
-  renderMatrix('outletTable',
-    outlets.map(o => ({ key: o, label: o })),
-    data.candidates.map(c => ({ key: c.id, head: candidateHead(c) })),
-    (o, c) => matrix[o][c] || 0,
-    t('exposure.none'), renderOutlets);
-}
-
-
-function renderEvents() {
-  const container = $('eventsContainer');
-  const events = data.events || [];
-  if (!events.length) {
-    container.innerHTML = `<p class="text-xs text-slate-400">${t('events.none')}</p>`;
-    return;
-  }
-  container.innerHTML = events.slice(0, 16).map(ev => `
-    <details class="group p-4 rounded-2xl bg-slate-50 border border-slate-200 transition hover:border-indigo-300">
-      <summary class="cursor-pointer outline-none">
-        <div class="flex items-center justify-between mb-2 gap-2">
-          <span class="text-xs font-extrabold text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded-lg">${esc(shortDate(ev.date))}</span>
-          <span class="text-[10px] font-bold uppercase tracking-wider ${ev.origin === 'presse' ? 'text-amber-800 bg-amber-50' : 'text-slate-600 bg-slate-200'} px-2 py-0.5 rounded">${ev.origin === 'presse' ? t('events.presse') : t('events.wiki')}</span>
-        </div>
-        <h3 class="font-bold text-slate-900 text-sm leading-snug">${esc(ev.title)}</h3>
-      </summary>
-      <div class="mt-3 pt-3 border-t border-slate-200 space-y-2">
-        ${ev.description ? `<p class="text-[11px] text-slate-600 whitespace-pre-line leading-relaxed">${esc(ev.description)}</p>` : ''}
-        ${ev.candidates?.length ? `<p class="text-[11px] text-slate-500">${t('events.concerns', { list: ev.candidates.map(id => esc(candById[id]?.name || id)).join(', ') })}</p>` : ''}
-        <ul class="text-[11px] space-y-1">${(ev.sources || []).map(s =>
-          `<li><a class="text-indigo-700 underline" href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.outlet)}</a>${s.title && ev.origin === 'presse' ? ' — ' + esc(s.title) : ''}</li>`).join('') || `<li class="text-slate-400">${t('events.nosource')}</li>`}</ul>
-      </div>
-    </details>`).join('') + `<p class="col-span-full text-[11px] text-slate-400">${t('events.language')}</p>`;
 }
 
 init();

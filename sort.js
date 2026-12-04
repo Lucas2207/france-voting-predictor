@@ -20,7 +20,7 @@ function surnameOf(name) {
 
 /**
  * Valeur de tri d'une personnalité pour une colonne.
- * @param {{ name: string, party: string, statut: string, followers: number | null, youtube_views: number | null, youtube_subscribers: number | null, youtube_subs_gain_7d: number | null }} i
+ * @param {{ name: string, party: string, statut: string, followers: number | null, youtube_views: number | null, youtube_subscribers: number | null, youtube_subs_gain_7d: number | null, platforms?: Record<string, number> }} i
  * @param {string} key
  * @param {(i: any) => string} partyName
  * @param {(statut: string) => string} statusLabel
@@ -35,6 +35,7 @@ function influencerSortValue(i, key, partyName, statusLabel) {
     case 'views': return i.youtube_views;
     case 'subs': return i.youtube_subscribers;
     case 'gain': return i.youtube_subs_gain_7d;
+    case 'facebook': case 'instagram': case 'tiktok': case 'x': return (i.platforms && i.platforms[key]) ?? null;
     default: return null;
   }
 }

@@ -117,8 +117,6 @@
       <a href="#projection" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-slate-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-600" data-i18n="nav.projection">Projection</a>
       <a href="#charts" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-slate-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-600" data-i18n="nav.charts">Graphiques</a>
       <a href="#networks" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-slate-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-600" data-i18n="nav.networks">Réseaux</a>
-      <a href="#interviews" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-slate-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-600" data-i18n="nav.interviews">Interviews</a>
-      <a href="#events" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-slate-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-600" data-i18n="nav.events">Événements</a>
       <a href="#method" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-slate-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-600" data-i18n="nav.method">Méthodologie</a>
     </nav>
 
@@ -165,24 +163,6 @@
         <div class="relative h-[420px] w-full"><canvas id="pollChart" role="img" data-i18n-attr="aria-label:chart.poll"></canvas></div>
       </details>
     </div>
-
-    <!-- Exposition médiatique : section en pause (grisée), données non mises à jour -->
-    <details class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-3 group opacity-50 grayscale">
-      <summary class="cursor-pointer list-none flex items-center justify-between gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-600 rounded-lg">
-        <span class="text-base font-bold text-slate-900" data-i18n="exposure.title">Articles par média et par candidat (depuis le 1er juillet 2026)</span>
-        <span class="text-xs font-bold text-indigo-600 transition group-open:rotate-180" aria-hidden="true">▼</span>
-      </summary>
-      <div class="mt-4 space-y-4">
-        <p class="text-[11px] font-semibold text-slate-700" data-i18n="exposure.paused">Section en pause : données non mises à jour.</p>
-        <p class="text-[11px] text-slate-500" data-i18n="exposure.help">Nombre d'articles de chaque média retenu qui citent le candidat. Il s'agit d'une mesure de présence, sans notation de la tonalité.</p>
-        <div class="overflow-x-auto"><table class="text-xs num" id="outletTable"></table></div>
-        <div class="flex items-center gap-2 text-[11px] text-slate-500" aria-hidden="true">
-          <span data-i18n="exposure.low">Peu d'articles</span>
-          <span class="heat-legend h-3 w-40 rounded"></span>
-          <span data-i18n="exposure.high">Beaucoup</span>
-        </div>
-      </div>
-    </details>
 
     <!-- Émissions de Radio France : relevé manuel, section distincte -->
     <details class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-3 group">
@@ -315,48 +295,6 @@
       <h3 class="text-sm font-bold text-slate-800" data-i18n="inf.totals">Total par parti (personnalités cochées)</h3>
       <div class="overflow-x-auto"><table class="w-full text-xs num" id="partyTotalsTable"></table></div>
     </div>
-    </details>
-
-    <div id="interviews" class="scroll-mt-28"></div>
-    <!-- Audience des interviews -->
-    <details class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-4 group">
-      <summary class="cursor-pointer list-none flex items-center justify-between gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-600 rounded-lg">
-        <span class="text-base font-bold text-slate-900" data-i18n="interview.title">Audience des interviews des candidats</span>
-        <span class="text-xs font-bold text-indigo-600 transition group-open:rotate-180" aria-hidden="true">▼</span>
-      </summary>
-      <div class="mt-4 space-y-4">
-      <div class="flex flex-wrap justify-between items-start gap-3">
-        <div>
-          
-          <p class="text-[11px] text-slate-500" id="interviewNote"></p>
-        </div>
-        <div class="flex gap-2 text-xs">
-          <button data-toggle="interview:viewers" class="px-3 py-1.5 rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-600 bg-indigo-600 text-white font-bold" data-i18n="interview.viewers">Téléspectateurs</button>
-          <button data-toggle="interview:share" class="px-3 py-1.5 rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-600 bg-slate-100 text-slate-700 font-bold" data-i18n="interview.share">Part d'audience</button>
-        </div>
-      </div>
-      <div id="pick-interviewChart"></div>
-      <div class="relative h-[340px] w-full"><canvas id="interviewChart" role="img" data-i18n-attr="aria-label:chart.interview"></canvas></div>
-      <div class="overflow-x-auto"><table class="w-full text-xs num" id="interviewSummary"></table></div>
-      <div class="space-y-2">
-        <h3 class="text-sm font-bold text-slate-800" data-i18n="tv.title">Audience TV de la semaine (Médiamétrie)</h3>
-        <p class="text-[11px] text-slate-500" data-i18n="tv.help">Part d'audience de chaque chaîne sur la semaine, pour situer les entretiens. L'audience d'une émission précise vient des articles de presse.</p>
-        <div class="overflow-x-auto"><table class="w-full text-xs num" id="tvWeeklyTable"></table></div>
-      </div>
-    </div>
-    </details>
-
-    <div id="events" class="scroll-mt-28"></div>
-    <!-- Événements -->
-    <details class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-4 group">
-      <summary class="cursor-pointer list-none flex flex-wrap justify-between items-start gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-600 rounded-lg">
-        <div>
-          <h2 class="text-base font-bold text-slate-900" data-i18n="events.title">Événements marquants</h2>
-          <p class="text-[11px] text-slate-500" data-i18n="events.help">« Presse » : détecté par Claude dans les titres du jour, avec au moins deux médias. « Wikipédia » : annotation du tableau des sondages. Chaque carte renvoie à ses sources.</p>
-        </div>
-        <span class="text-xs font-bold text-indigo-600 transition group-open:rotate-180" aria-hidden="true">▼</span>
-      </summary>
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4" id="eventsContainer"></div>
     </details>
 
     <div id="method" class="scroll-mt-28"></div>

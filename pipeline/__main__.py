@@ -265,6 +265,7 @@ def main():
         influencer_rows.append({
             "id": inf["id"], "name": inf["name"], "party": inf["party"], "statut": inf["statut"], "note": inf.get("note", ""),
             "followers": social.total(followers_doc["entries"], inf["id"], today),
+            "platforms": social.latest_by_platform(followers_doc["entries"], inf["id"], today),
             "youtube_views": yt_latest["views"] if yt_latest else None,
             "youtube_subscribers": yt_latest["subscribers"] if yt_latest else None,
             "youtube_subs_gain_7d": subs_gain_7d(youtube_doc["snapshots"], inf["id"]),
