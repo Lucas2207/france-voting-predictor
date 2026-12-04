@@ -1,5 +1,5 @@
 {
-  "_doc": "Comptes des candidats et personnalités suivis : X (clé x) et Instagram (clé instagram), sans @. Clé x_parties : comptes X des partis. Les URL sont construites à partir des handles. Les abonnés se relèvent à la main (pipeline.social template).",
+  "_doc": "Comptes des candidats et personnalités suivis : X (clé x) et Instagram (clé instagram), sans @. Clé x_parties : comptes X des partis. Les URL sont construites à partir des handles. Les abonnés se relèvent à la main (pipeline.social template). Clé sans_compte : par réseau, les personnes vérifiées sans compte (ou au compte suspendu), à ne pas relever.",
   "x": {
     "lepen": "MLP_officiel",
     "zemmour": "ZemmourEric",
@@ -32,7 +32,6 @@
     "marechal": "MarionMarechal",
     "chenu": "sebchenu",
     "knafo": "knafo_sarah",
-    "meunier": "Meunier_Ph",
     "philippot": "f_philippot",
     "vallaud": "BorisVallaud",
     "jouvet": "PJouvet",
@@ -57,7 +56,8 @@
     "riner": "teddyriner",
     "polony": "NPolony",
     "leaument": "ALeaument",
-    "legendre": "GillesLeGendre"
+    "macron": "EmmanuelMacron",
+    "sarkozy": "NicolasSarkozy"
   },
   "x_parties": {
     "lfi": "FranceInsoumise",
@@ -132,7 +132,9 @@
     "legendre": "gilles_legendre",
     "naegelen": "christophe_naegelen",
     "guiraud": "guirauddavid",
-    "delga": "carole_delga"
+    "delga": "carole_delga",
+    "macron": "emmanuelmacron",
+    "sarkozy": "nicolassarkozy"
   },
   "tiktok": {
     "lepen": "mlp.officiel",
@@ -168,7 +170,22 @@
     "hollande": "fhollandeofficiel",
     "philippot": "florianphilippot",
     "vallaud": "borisvallaud",
-    "jouvet": "pjouvet"
+    "jouvet": "pjouvet",
+    "macron": "emmanuelmacron",
+    "guedj": "jerome_guedj",
+    "aubry": "manonaubryfr",
+    "bellamy": "fxbellamy",
+    "bertrand": "xavierbertrand02",
+    "maillard": "sylvainmaillard75",
+    "diaz": "edwige_diaz",
+    "lavalette": "laurelavalette",
+    "chatelain": "cyrielle.chatelain",
+    "jadot": "yjadot",
+    "rousseau": "sandrousseau",
+    "toussaint": "marie.touss1",
+    "marcangeli": "laurent.marcangeli",
+    "bournazel": "bournazel.paris",
+    "leaument": "aleaument"
   },
   "facebook": {
     "lepen": "MarineLePen",
@@ -217,6 +234,41 @@
     "chenu": "sebchenu",
     "hassan": "p/Rima-Hassan-61576744242624",
     "sejourne": "StSejourne",
-    "vallaud": "BVallaud"
+    "vallaud": "BVallaud",
+    "macron": "EmmanuelMacron",
+    "sarkozy": "nicolassarkozy",
+    "genevard": "AnnieGenevard",
+    "bertrand": "xavierbertrand02",
+    "lavalette": "LavaletteLaure",
+    "jadot": "yjadot",
+    "rousseau": "SandrineRousseauOfficiel",
+    "marcangeli": "LMarcangeli",
+    "couillard": "BerangereCouillard33",
+    "bournazel": "PierreYvesBournazel",
+    "firmin": "agnesfirminlebodo"
+  },
+  "sans_compte": {
+    "tiktok": [
+      "borne",
+      "couillard",
+      "firmin",
+      "genevard",
+      "geoffroy",
+      "glucksmann",
+      "legendre",
+      "sarkozy",
+      "sejourne"
+    ],
+    "x": [
+      "legendre"
+    ],
+    "youtube": [
+      "borne",
+      "firmin",
+      "genevard",
+      "hollande",
+      "lavalette",
+      "sejourne"
+    ]
   }
 }

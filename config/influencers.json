@@ -121,13 +121,6 @@
       "note": "Pas de candidature présidentielle relevée dans les sources consultées."
     },
     {
-      "id": "meunier",
-      "name": "Philippe Meunier",
-      "party": "rec",
-      "statut": "non_candidat",
-      "note": ""
-    },
-    {
       "id": "hollande",
       "name": "François Hollande",
       "party": "Parti socialiste",
@@ -294,6 +287,20 @@
       "party": "lfi",
       "statut": "non_candidat",
       "note": ""
+    },
+    {
+      "id": "macron",
+      "name": "Emmanuel Macron",
+      "party": "re",
+      "statut": "non_candidat",
+      "note": "Président de la République, ne peut pas se représenter en 2027."
+    },
+    {
+      "id": "sarkozy",
+      "name": "Nicolas Sarkozy",
+      "party": "lr",
+      "statut": "non_candidat",
+      "note": "Ancien président de la République."
     }
   ]
 }
