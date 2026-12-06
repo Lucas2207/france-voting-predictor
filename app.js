@@ -20,7 +20,7 @@
  * @typedef {Record<string, { count: number, avg_viewers: number | null, avg_share: number | null }>} InterviewSummary
  * @typedef {{ id: string, name: string, color: string | null, group?: string | null, views: (number | null)[], change: (number | null)[], subscribers: (number | null)[], latest: { date: string, views: number, subscribers: number | null, videos: number, title: string } | null }} YouTubeSeries
  * @typedef {{ dates: string[], candidates: YouTubeSeries[], media: YouTubeSeries[], influencers: YouTubeSeries[] }} YouTube
- * @typedef {{ id: string, name: string, party: string, statut: 'non_candidat' | 'a_verifier', note: string, followers: number | null, youtube_views: number | null, youtube_subscribers: number | null, youtube_subs_gain_7d: number | null, platforms?: Record<string, number> }} Influencer
+ * @typedef {{ id: string, name: string, party: string, statut: 'non_candidat' | 'a_verifier' | 'president_en_exercice', note: string, followers: number | null, youtube_views: number | null, youtube_subscribers: number | null, youtube_subs_gain_7d: number | null, platforms?: Record<string, number> }} Influencer
  * @typedef {{ period: string, fetched: string, total_tv: number | null, shares: Record<string, number> }} TvWeek
  * @typedef {{ id: string, name: string, platforms: Record<string, number>, total: number }} PartyPage
  * @typedef {{ video_id: string, title: string, channel: string, published: string, candidates: string[], views: number, url: string }} OwnVideo
@@ -143,7 +143,8 @@ async function init() {
   darkColor = await loadDarkColors();
   (data.parties || []).forEach(p => { partyById[p.id] = p; });
 
-  (data.influencers || []).forEach(i => influencerIncluded.add(i.id));
+  // Le président en exercice n'est jamais compté dans les totaux de parti (pas de case à cocher)
+  (data.influencers || []).filter(i => !isSittingPresident(i)).forEach(i => influencerIncluded.add(i.id));
   wireInfluencerControls();
   buildPickers();
   applyTheme(initialTheme(), false);
@@ -314,13 +315,18 @@ const INF_NETS = [['facebook', 'Facebook'], ['instagram', 'Instagram'], ['tiktok
 
 /** @param {Influencer} i */
 const partyLabel = (i) => partyById[i.party] ? partyById[i.party].name : i.party;
+/** Chef de l'État en fonction : affiché en tête, à part, hors des totaux de parti. */
+/** @param {Influencer} i */
+const isSittingPresident = (i) => i.statut === 'president_en_exercice';
 /** @param {string} statut */
 const statusText = (statut) => t('status.' + statut);
 
 /** Personnalités triées selon la colonne et le sens choisis. */
 function sortedInfluencers() {
-  return [...(data.influencers || [])].sort((x, y) =>
+  const sorted = [...(data.influencers || [])].sort((x, y) =>
     compareInfluencers(x, y, influencerSort, LOCALES[lang], partyLabel, statusText));
+  // Le président en exercice reste en tête, hors du classement
+  return [...sorted.filter(isSittingPresident), ...sorted.filter(i => !isSittingPresident(i))];
 }
 
 /** Flèche indiquant la colonne triée et son sens. */
@@ -341,16 +347,17 @@ function renderInfluencers() {
       ${sortTh('name', t('influencers.th.person'))}${sortTh('party', t('influencers.th.party'))}${sortTh('status', t('influencers.th.status'))}
       ${sortTh('followers', t('influencers.th.followers'), 'text-right')}${INF_NETS.map(([k, label]) => sortTh(k, label, 'text-right')).join('')}${sortTh('views', t('influencers.th.views'), 'text-right')}
       ${sortTh('subs', t('influencers.th.subs'), 'text-right')}${sortTh('gain', t('inf.th.gain'), 'text-right')}</tr></thead>
-    <tbody>${rows.map(i => `<tr class="border-b border-slate-100 ${influencerIncluded.has(i.id) ? '' : 'opacity-40'}">
-      <td class="px-2 py-1"><input type="checkbox" data-inf="${esc(i.id)}" class="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" ${influencerIncluded.has(i.id) ? 'checked' : ''}></td>
+    <tbody>${rows.map(i => { const pres = isSittingPresident(i); return `<tr class="border-b ${pres ? 'border-slate-300 bg-amber-50/60' : 'border-slate-100'} ${pres || influencerIncluded.has(i.id) ? '' : 'opacity-40'}">
+      <td class="px-2 py-1">${pres ? `<span class="text-slate-400" title="${esc(t('inf.presidentNote'))}">—</span>` : `<input type="checkbox" data-inf="${esc(i.id)}" class="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" ${influencerIncluded.has(i.id) ? 'checked' : ''}>`}</td>
       <td class="px-2 py-1 font-semibold whitespace-nowrap">${esc(i.name)}</td>
       <td class="px-2 py-1 whitespace-nowrap">${esc(partyLabel(i))}</td>
-      <td class="px-2 py-1" title="${esc(i.note)}">${esc(statusText(i.statut))}</td>
+      <td class="px-2 py-1" title="${esc(i.note)}">${pres ? `<span class="inline-block px-1.5 py-0.5 rounded bg-amber-100 text-amber-900 font-bold text-[10px] whitespace-nowrap">${esc(statusText(i.statut))}</span>` : esc(statusText(i.statut))}</td>
       <td class="px-2 py-1 text-right">${compact(i.followers)}</td>
       ${INF_NETS.map(([k]) => `<td class="px-2 py-1 text-right">${i.platforms && i.platforms[k] != null ? compact(i.platforms[k]) : '—'}</td>`).join('')}
       <td class="px-2 py-1 text-right">${compact(i.youtube_views)}</td>
       <td class="px-2 py-1 text-right">${compact(i.youtube_subscribers)}</td>
-      <td class="px-2 py-1 text-right ${i.youtube_subs_gain_7d != null && i.youtube_subs_gain_7d < 0 ? 'text-[#c62f2e]' : 'text-[#1d5fb0]'}">${i.youtube_subs_gain_7d == null ? '—' : signed(i.youtube_subs_gain_7d, 0)}</td></tr>`).join('')}</tbody>`;
+      <td class="px-2 py-1 text-right ${i.youtube_subs_gain_7d != null && i.youtube_subs_gain_7d < 0 ? 'text-[#c62f2e]' : 'text-[#1d5fb0]'}">${i.youtube_subs_gain_7d == null ? '—' : signed(i.youtube_subs_gain_7d, 0)}</td></tr>`; }).join('')}</tbody>`;
+  $('infPresidentNote').textContent = rows.some(isSittingPresident) ? t('inf.presidentNote') : '';
 
   // Données manquantes, par critère
   const missing = (/** @type {(i: Influencer) => boolean} */ f) => (data.influencers || []).filter(f).length;

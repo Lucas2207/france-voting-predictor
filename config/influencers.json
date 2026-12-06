@@ -1,5 +1,5 @@
 {
-  "_doc": "Personnalités influentes qui ne sont pas candidates à la présidentielle mais pèsent sur les voix de leur parti. Elles apparaissent dans la section dédiée et alimentent les totaux d'abonnés des partis. 'statut' : non_candidat (pressenti ou non déclaré) | a_verifier (statut non confirmé).",
+  "_doc": "Personnalités influentes qui ne sont pas candidates à la présidentielle mais pèsent sur les voix de leur parti. Elles apparaissent dans la section dédiée et alimentent les totaux d'abonnés des partis. 'statut' : non_candidat (pressenti ou non déclaré) | a_verifier (statut non confirmé) | president_en_exercice (chef de l'État en fonction : affiché à part, jamais compté dans les totaux de son parti, car son audience tient en grande partie à sa fonction).",
   "influencers": [
     {
       "id": "marechal",
@@ -292,7 +292,7 @@
       "id": "macron",
       "name": "Emmanuel Macron",
       "party": "re",
-      "statut": "non_candidat",
+      "statut": "president_en_exercice",
       "note": "Président de la République, ne peut pas se représenter en 2027."
     },
     {

@@ -30,6 +30,10 @@ def load_json(path, default):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
 
 
+# Statut d'une personnalité exclue des totaux de parti (config/influencers.json).
+SITTING_PRESIDENT = "president_en_exercice"
+
+
 def save_json(path, obj):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)

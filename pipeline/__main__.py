@@ -255,7 +255,10 @@ def main():
     parties = _load(PARTIES_FILE, {"parties": []})["parties"]
     followers_doc = _load(FOLLOWERS_FILE, {"entries": []})
     influencers = _load(Path("config/influencers.json"), {"influencers": []})["influencers"]
-    followers = social.build_followers(followers_doc["entries"], candidates, parties, influencers, today)
+    # Le président en exercice est affiché à part : son audience tient à sa fonction, pas à son parti.
+    sitting = {i["id"] for i in influencers if i.get("statut") == social.SITTING_PRESIDENT}
+    party_members = [{**p, "members": [m for m in p["members"] if m["id"] not in sitting]} for p in parties]
+    followers = social.build_followers(followers_doc["entries"], candidates, party_members, influencers, today)
     yt_channels = _load(YOUTUBE_CHANNELS, {"channels": []})["channels"]
     yt_series = youtube.build_series(youtube_doc["snapshots"], yt_channels)
     influencer_rows = []
