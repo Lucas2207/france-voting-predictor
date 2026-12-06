@@ -36,6 +36,23 @@ let partyById = {};
 /** @type {Record<string, any>} */
 const charts = {};
 
+/** Au-delà de ce nombre de séries, la légende (dessinée dans le canevas) n'est plus affichée. */
+const LEGEND_MAX = 12;
+
+/**
+ * Crée un graphique ; masque sa légende quand elle prendrait plus de place que la courbe.
+ * @param {HTMLCanvasElement} el
+ * @param {any} cfg
+ */
+function newChart(el, cfg) {
+  const legend = cfg.options && cfg.options.plugins && cfg.options.plugins.legend;
+  if (legend && legend.display) {
+    const shown = (cfg.data.datasets || []).filter((/** @type {any} */ d) => !String(d.label).startsWith('_')).length;
+    legend.display = shown <= LEGEND_MAX;
+  }
+  return new Chart(el, cfg);
+}
+
 /**
  * Gain de la période affichée (semaine ou mois en cours) pour une série d'abonnés.
  * @param {{ change_week: (number | null)[], change_month: (number | null)[] }} s
@@ -412,14 +429,28 @@ function checkbox(chart, key, label, color, badge) {
 function chartPicker(chart, options, isMain) {
   chartOpts[chart] = { options, isMain };
   if (!chartSel[chart]) chartSel[chart] = new Set(options.filter(o => isMain(o.key)).map(o => o.key));
+  // Liste repliée par défaut : le graphique garde toute la place ; les raccourcis restent visibles.
   return `<div class="space-y-2">
-    <div class="flex flex-wrap gap-x-4 gap-y-2">${options.map(o => checkbox(chart, o.key, o.label, o.color, o.badge)).join('')}</div>
-    <div class="flex gap-2 text-[11px]">
+    <div class="flex flex-wrap items-center gap-2 text-[11px]">
+      <details data-picker="${esc(chart)}" class="group/pick w-full order-last">
+        <summary class="cursor-pointer select-none inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 font-bold text-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-600">
+          <span class="transition group-open/pick:rotate-90" aria-hidden="true">▸</span>
+          <span data-i18n="picker.choose">Choisir les personnes affichées</span>
+          <span class="text-slate-500 font-semibold" data-picker-count="${esc(chart)}">${chartSel[chart].size}/${options.length}</span>
+        </summary>
+        <div class="flex flex-wrap gap-x-4 gap-y-2 pt-2">${options.map(o => checkbox(chart, o.key, o.label, o.color, o.badge)).join('')}</div>
+      </details>
       <button type="button" data-chart="${esc(chart)}" data-chart-preset="main" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 font-bold text-slate-700" data-i18n="picker.main">Principaux</button>
       <button type="button" data-chart="${esc(chart)}" data-chart-preset="all" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 font-bold text-slate-700" data-i18n="picker.all">Tout</button>
       <button type="button" data-chart="${esc(chart)}" data-chart-preset="none" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 font-bold text-slate-700" data-i18n="picker.none">Aucun</button>
     </div>
   </div>`;
+}
+
+/** Met à jour le compteur « cochées / proposées » affiché sur le bouton de la liste repliée. */
+function updatePickerCount(/** @type {string} */ chart) {
+  const el = document.querySelector(`[data-picker-count="${chart}"]`);
+  if (el && chartOpts[chart]) el.textContent = `${chartSel[chart].size}/${chartOpts[chart].options.length}`;
 }
 
 /** @returns {{ key: string, label: string, color: string, badge: string }[]} */
@@ -472,7 +503,7 @@ function buildPickers() {
   $('platformCharts').innerHTML = platforms.map(p => `<div class="space-y-2">
       <h4 id="plat_title_${esc(p)}" class="text-xs font-bold text-slate-700"></h4>
       <div id="pick-plat_${esc(p)}"></div>
-      <div class="relative h-[260px] w-full"><canvas id="plat_${esc(p)}" role="img" aria-label="${esc(p)}"></canvas></div>
+      <div class="relative h-[340px] w-full"><canvas id="plat_${esc(p)}" role="img" aria-label="${esc(p)}"></canvas></div>
     </div>`).join('');
   platforms.forEach(p => {
     // Seules les personnes ayant au moins un relevé sur ce réseau sont proposées
@@ -496,6 +527,7 @@ function wireChartControls() {
     if (!(el instanceof HTMLInputElement) || !el.dataset.chart || !el.dataset.key) return;
     const set = chartSel[el.dataset.chart];
     if (el.checked) set.add(el.dataset.key); else set.delete(el.dataset.key);
+    updatePickerCount(el.dataset.chart);
     renderAll();
   });
   document.addEventListener('click', (ev) => {
@@ -510,6 +542,7 @@ function wireChartControls() {
     document.querySelectorAll(`input[data-chart="${chart}"]`).forEach(i => {
       if (i instanceof HTMLInputElement) i.checked = chartSel[chart].has(i.dataset.key || '');
     });
+    updatePickerCount(chart);
     renderAll();
   });
   document.addEventListener('click', (ev) => {
@@ -584,7 +617,7 @@ function renderPlatformCharts() {
                   borderWidth: 2, pointRadius: f.dates.length < 10 ? 4 : 0, pointHoverRadius: 5, tension: 0.2, spanGaps: true });
     });
     const labelFmt = change ? (/** @type {number} */ v) => `${v > 0 ? '+' : ''}${compact(v)}` : compact;
-    charts[chart] = new Chart(canvas(chart), { type: 'line', data: { labels: f.dates, datasets: sets },
+    charts[chart] = newChart(canvas(chart), { type: 'line', data: { labels: f.dates, datasets: sets },
       options: lineOptions('', { legend: true, tickFormat: labelFmt,
         tooltipLabel: (/** @type {any} */ item) => ` ${item.dataset.label} : ${change ? signed(item.parsed.y, 0) : fmt(item.parsed.y, 0)}` }) });
   });
@@ -617,18 +650,18 @@ function renderYouTube() {
   }) : [];
 
   if (charts.ytCand) charts.ytCand.destroy();
-  charts.ytCand = new Chart(canvas('ytCandChart'), { type: 'line',
+  charts.ytCand = newChart(canvas('ytCandChart'), { type: 'line',
     data: { labels: hasData ? yt.dates : [], datasets: sets(yt.candidates, 'cand:', 'ytCandChart') },
     options: lineOptions('', { legend: true, tickFormat: labelFmt, tooltipLabel: tooltip }) });
   // Médias : deux graphiques, télévisions et radios (10 couleurs au plus), presse
   const mediaOf = (/** @type {string} */ group) => yt.media.filter(s => s.group === group);
   const tvRadio = [...mediaOf('tv'), ...mediaOf('radio')];
   if (charts.ytMediaTv) charts.ytMediaTv.destroy();
-  charts.ytMediaTv = new Chart(canvas('ytMediaTvChart'), { type: 'line',
+  charts.ytMediaTv = newChart(canvas('ytMediaTvChart'), { type: 'line',
     data: { labels: hasData ? yt.dates : [], datasets: sets(tvRadio, 'media:', 'ytMediaTvChart') },
     options: lineOptions('', { legend: true, tickFormat: labelFmt, tooltipLabel: tooltip }) });
   if (charts.ytMediaPresse) charts.ytMediaPresse.destroy();
-  charts.ytMediaPresse = new Chart(canvas('ytMediaPresseChart'), { type: 'line',
+  charts.ytMediaPresse = newChart(canvas('ytMediaPresseChart'), { type: 'line',
     data: { labels: hasData ? yt.dates : [], datasets: sets(mediaOf('presse'), 'media:', 'ytMediaPresseChart') },
     options: lineOptions('', { legend: true, tickFormat: labelFmt, tooltipLabel: tooltip }) });
 
@@ -762,7 +795,7 @@ function renderPollChart() {
   });
 
   if (charts.poll) charts.poll.destroy();
-  charts.poll = new Chart(canvas('pollChart'), {
+  charts.poll = newChart(canvas('pollChart'), {
     type: 'line', data: { labels, datasets },
     options: lineOptions('%', { legend: true, tooltipLabel: (/** @type {any} */ item) => ` ${item.dataset.label} : ${fmt(item.parsed.y)} %` }),
   });
@@ -800,7 +833,7 @@ function renderRadioMonthChart() {
     pushDeclaration(datasets, c, range, values);
   });
   if (charts.radioMonthChart) charts.radioMonthChart.destroy();
-  charts.radioMonthChart = new Chart(canvas('radioMonthChart'), {
+  charts.radioMonthChart = newChart(canvas('radioMonthChart'), {
     type: 'line', data: { labels, datasets },
     options: lineOptions('', { legend: true, tooltipLabel: (/** @type {any} */ item) => ` ${item.dataset.label} : ${item.parsed.y} ${t('unit.article', { n: item.parsed.y })}` }),
   });
@@ -845,10 +878,10 @@ function renderFollowers() {
   const labelFmt = change ? (/** @type {number} */ v) => `${v > 0 ? '+' : ''}${compact(v)}` : compact;
   const tooltip = (/** @type {any} */ item) => ` ${item.dataset.label} : ${change ? signed(item.parsed.y, 0) : fmt(item.parsed.y, 0)}`;
   if (charts.followersCand) charts.followersCand.destroy();
-  charts.followersCand = new Chart(canvas('followersCandChart'), { type: 'line', data: { labels: hasData ? f.dates : [], datasets: candSets },
+  charts.followersCand = newChart(canvas('followersCandChart'), { type: 'line', data: { labels: hasData ? f.dates : [], datasets: candSets },
     options: lineOptions('', { legend: true, tickFormat: labelFmt, tooltipLabel: tooltip }) });
   if (charts.followersParty) charts.followersParty.destroy();
-  charts.followersParty = new Chart(canvas('followersPartyChart'), { type: 'line', data: { labels: hasData ? f.dates : [], datasets: partySets },
+  charts.followersParty = newChart(canvas('followersPartyChart'), { type: 'line', data: { labels: hasData ? f.dates : [], datasets: partySets },
     options: lineOptions('', { legend: true, tickFormat: labelFmt, tooltipLabel: tooltip }) });
 
   renderFollowersTable();
@@ -943,6 +976,8 @@ function lineOptions(unit, { legend, tickFormat, tooltipLabel, tooltipAfter }) {
     plugins: {
       legend: {
         display: legend,
+        // La légende est dessinée dans le canevas : au-delà de LEGEND_MAX séries elle écrase la courbe.
+        // Elle est alors masquée (voir newChart) ; le survol donne les noms.
         position: 'bottom',
         labels: { boxWidth: 12, boxHeight: 2, font: { size: 11, weight: '600' }, color: INK,
                   filter: (/** @type {any} */ item) => !String(item.text).startsWith('_') },
