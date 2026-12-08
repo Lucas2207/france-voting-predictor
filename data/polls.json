@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07T17:31+01:00",
+ "fetched": "2026-12-08T17:06+01:00",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
  "polls": [
   {
@@ -1674,6 +1674,27 @@
    },
    "scenarios": 7,
    "scenarios_used": 1
+  },
+  {
+   "pollster": "Odoxa",
+   "end_date": "2026-12-03",
+   "sample": 1032,
+   "url": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
+   "scores": {
+    "Nathalie Arthaud": 0.83,
+    "Jean-Luc Mélenchon": 20.5,
+    "Fabien Roussel": 1.0,
+    "Marine Tondelier": 1.67,
+    "Raphaël Glucksmann": 12.83,
+    "Édouard Philippe": 12.25,
+    "David Lisnard": 18.75,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 33.0,
+    "Éric Zemmour": 4.33,
+    "Teddy Riner": 3.17
+   },
+   "scenarios": 3,
+   "scenarios_used": 3
   },
   {
    "pollster": "Harris Interactive",
