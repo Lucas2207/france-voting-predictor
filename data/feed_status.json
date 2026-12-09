@@ -26,8 +26,8 @@
  },
  {
   "outlet": "France 24",
-  "ok": false,
-  "error": "403 Client Error: Forbidden for url: https://www.france24.com/fr/france/rss"
+  "ok": true,
+  "items": 30
  },
  {
   "outlet": "RFI",
@@ -102,7 +102,7 @@
  {
   "outlet": "France Culture",
   "ok": true,
-  "items": 19
+  "items": 20
  },
  {
   "outlet": "Europe 1",
@@ -127,7 +127,7 @@
  {
   "outlet": "Google Actualités (recherche par candidat)",
   "ok": true,
-  "items": 11416,
-  "error": "4 requête(s) en échec sur 180"
+  "items": 11259,
+  "error": "7 requête(s) en échec sur 180"
  }
 ]

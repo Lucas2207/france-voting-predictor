@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-08T17:06+01:00",
+ "fetched": "2026-12-09T19:35+01:00",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
  "polls": [
   {
@@ -1383,28 +1383,6 @@
    "scenarios_used": 2
   },
   {
-   "pollster": "Ifop",
-   "end_date": "2026-11-04",
-   "sample": 1834,
-   "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
-   "scores": {
-    "Nathalie Arthaud": 0.75,
-    "Jean-Luc Mélenchon": 17.75,
-    "Fabien Roussel": 3.12,
-    "Marine Tondelier": 3.25,
-    "Raphaël Glucksmann": 16.0,
-    "Édouard Philippe": 19.0,
-    "Nicolas Dupont-Aignan": 2.12,
-    "Marine Le Pen": 37.5,
-    "Éric Zemmour": 4.5,
-    "Bruno Retailleau": 14.0,
-    "David Lisnard": 14.0,
-    "Gabriel Attal": 13.0
-   },
-   "scenarios": 4,
-   "scenarios_used": 4
-  },
-  {
    "pollster": "Harris Interactive",
    "end_date": "2026-11-05",
    "sample": 2101,
@@ -1426,6 +1404,28 @@
    },
    "scenarios": 5,
    "scenarios_used": 3
+  },
+  {
+   "pollster": "Ifop",
+   "end_date": "2026-11-05",
+   "sample": 1834,
+   "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
+   "scores": {
+    "Nathalie Arthaud": 0.75,
+    "Jean-Luc Mélenchon": 17.75,
+    "Fabien Roussel": 3.12,
+    "Marine Tondelier": 3.25,
+    "Raphaël Glucksmann": 16.0,
+    "Édouard Philippe": 19.0,
+    "Nicolas Dupont-Aignan": 2.12,
+    "Marine Le Pen": 37.5,
+    "Éric Zemmour": 4.5,
+    "Bruno Retailleau": 14.0,
+    "David Lisnard": 14.0,
+    "Gabriel Attal": 13.0
+   },
+   "scenarios": 4,
+   "scenarios_used": 4
   },
   {
    "pollster": "OpinionWay",
@@ -1827,7 +1827,7 @@
   },
   {
    "date": "2026-03-31",
-   "text": "David Lisnard, quitte Les Républicains (LR) et se déclare candidat pour Nouvelle Énergie (NE) (31/03/2026).",
+   "text": "David Lisnard quitte Les Républicains (LR) et se déclare candidat pour Nouvelle Énergie (NE) (31/03/2026).",
    "sources": [
     "https://www.franceinfo.fr/elections/presidentielle/le-maire-de-cannes-david-lisnard-annonce-sa-candidature-a-l-election-presidentielle-et-officialise-son-depart-des-republicains_7907063.html"
    ]
