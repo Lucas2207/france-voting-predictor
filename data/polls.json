@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-09T19:35+01:00",
+ "fetched": "2026-12-10T21:26+01:00",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
  "polls": [
   {
@@ -1738,6 +1738,55 @@
     "David Lisnard": 13.5,
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 29.5,
+    "Éric Zemmour": 3.0,
+    "Natacha Polony": 1.0,
+    "Teddy Riner": 1.5
+   },
+   "scenarios": 5,
+   "scenarios_used": 1
+  },
+  {
+   "pollster": "OpinionWay",
+   "end_date": "2026-12-09",
+   "sample": 945,
+   "url": "https://www.lesechos.fr/elections/presidentielle/sondage-presidentielle-2027-tous-les-resultats-du-barometre-presitrack-2250959",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 17.5,
+    "Fabien Roussel": 1.0,
+    "Marine Tondelier": 1.0,
+    "Raphaël Glucksmann": 12.0,
+    "Gabriel Attal": 2.0,
+    "Édouard Philippe": 8.0,
+    "Dominique de Villepin": 1.5,
+    "Bruno Retailleau": 3.0,
+    "David Lisnard": 16.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 34.0,
+    "Éric Zemmour": 3.0,
+    "Teddy Riner": 1.0
+   },
+   "scenarios": 3,
+   "scenarios_used": 2
+  },
+  {
+   "pollster": "Ifop",
+   "end_date": "2026-12-09",
+   "sample": 1884,
+   "url": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "scores": {
+    "Nathalie Arthaud": 0.0,
+    "Jean-Luc Mélenchon": 18.0,
+    "Fabien Roussel": 2.0,
+    "Marine Tondelier": 1.5,
+    "Raphaël Glucksmann": 10.0,
+    "Gabriel Attal": 3.0,
+    "Édouard Philippe": 7.0,
+    "Dominique de Villepin": 1.5,
+    "Bruno Retailleau": 2.0,
+    "David Lisnard": 17.0,
+    "Nicolas Dupont-Aignan": 1.5,
+    "Marine Le Pen": 31.0,
     "Éric Zemmour": 3.0,
     "Natacha Polony": 1.0,
     "Teddy Riner": 1.5
