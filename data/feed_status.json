@@ -22,7 +22,7 @@
  {
   "outlet": "franceinfo",
   "ok": true,
-  "items": 19
+  "items": 20
  },
  {
   "outlet": "France 24",
@@ -87,7 +87,7 @@
  {
   "outlet": "CNews",
   "ok": true,
-  "items": 100
+  "items": 95
  },
  {
   "outlet": "TF1 info",
@@ -126,8 +126,8 @@
  },
  {
   "outlet": "Google Actualités (recherche par candidat)",
-  "ok": false,
-  "items": 0,
-  "error": "180 requête(s) en échec sur 180"
+  "ok": true,
+  "items": 11986,
+  "error": null
  }
 ]
