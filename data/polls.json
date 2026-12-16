@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T22:51+01:00",
+ "fetched": "2026-12-16T01:50+01:00",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
  "polls": [
   {
@@ -171,12 +171,11 @@
     "Jean-Luc Mélenchon": 14.25,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 3.0,
-    "Parti socialiste": 11.0,
+    "Raphaël Glucksmann": 10.5,
     "Gabriel Attal": 15.0,
     "Bruno Retailleau": 14.5,
     "Marine Le Pen": 31.0,
     "Éric Zemmour": 5.0,
-    "Raphaël Glucksmann": 10.33,
     "Jordan Bardella": 30.5,
     "Édouard Philippe": 21.0
    },
@@ -1816,6 +1815,29 @@
     "Teddy Riner": 1.5
    },
    "scenarios": 5,
+   "scenarios_used": 1
+  },
+  {
+   "pollster": "OpinionWay",
+   "end_date": "2026-12-15",
+   "sample": 1032,
+   "url": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 19.0,
+    "Fabien Roussel": 1.0,
+    "Raphaël Glucksmann": 12.0,
+    "Gabriel Attal": 2.0,
+    "Édouard Philippe": 7.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 3.0,
+    "David Lisnard": 18.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 32.0,
+    "Éric Zemmour": 2.0,
+    "Teddy Riner": 1.0
+   },
+   "scenarios": 1,
    "scenarios_used": 1
   }
  ],
