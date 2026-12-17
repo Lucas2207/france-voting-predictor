@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T16:43+01:00",
+ "fetched": "2026-12-17T12:20+01:00",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
  "polls": [
   {
@@ -1822,7 +1822,7 @@
    "pollster": "OpinionWay",
    "end_date": "2026-12-15",
    "sample": 1032,
-   "url": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la",
+   "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 19.0,
@@ -1839,6 +1839,30 @@
     "Teddy Riner": 1.0
    },
    "scenarios": 1,
+   "scenarios_used": 1
+  },
+  {
+   "pollster": "Ifop",
+   "end_date": "2026-12-16",
+   "sample": 1605,
+   "url": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 19.0,
+    "Fabien Roussel": 2.0,
+    "Raphaël Glucksmann": 11.5,
+    "Gabriel Attal": 3.0,
+    "Édouard Philippe": 6.0,
+    "Dominique de Villepin": 1.5,
+    "Bruno Retailleau": 2.5,
+    "David Lisnard": 17.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 31.5,
+    "Éric Zemmour": 2.5,
+    "Teddy Riner": 1.0,
+    "Natacha Polony": 1.0
+   },
+   "scenarios": 4,
    "scenarios_used": 1
   }
  ],

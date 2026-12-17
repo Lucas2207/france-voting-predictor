@@ -66,8 +66,8 @@
  },
  {
   "outlet": "L'Express",
-  "ok": false,
-  "error": "('Connection aborted.', HTTPException('got more than 100 headers'))"
+  "ok": true,
+  "items": 100
  },
  {
   "outlet": "Les Échos",
@@ -127,7 +127,7 @@
  {
   "outlet": "Google Actualités (recherche par candidat)",
   "ok": true,
-  "items": 12204,
-  "error": "2 requête(s) en échec sur 180"
+  "items": 11764,
+  "error": "11 requête(s) en échec sur 180"
  }
 ]
