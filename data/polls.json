@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17T12:20+01:00",
+ "fetched": "2026-12-18T11:53+01:00",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
  "polls": [
   {
@@ -1467,10 +1467,10 @@
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 27.0,
     "Éric Zemmour": 2.0,
-    "Teddy Riner": 2.0,
     "François Asselineau": 1.0,
     "Christine Lagarde": 8.0,
     "Natacha Polony": 2.5,
+    "Teddy Riner": 2.0,
     "François Ruffin": 1.5
    },
    "scenarios": 4,
@@ -1518,8 +1518,8 @@
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 31.0,
     "Éric Zemmour": 3.0,
-    "Teddy Riner": 4.5,
-    "Natacha Polony": 1.5
+    "Natacha Polony": 1.5,
+    "Teddy Riner": 4.5
    },
    "scenarios": 6,
    "scenarios_used": 1
@@ -1543,8 +1543,8 @@
     "Nicolas Dupont-Aignan": 1.5,
     "Marine Le Pen": 32.0,
     "Éric Zemmour": 3.0,
-    "Teddy Riner": 4.0,
     "Natacha Polony": 1.0,
+    "Teddy Riner": 4.0,
     "François Ruffin": 2.0
    },
    "scenarios": 6,
@@ -1641,9 +1641,9 @@
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 28.5,
     "Éric Zemmour": 2.0,
-    "Teddy Riner": 2.0,
     "François Asselineau": 1.5,
-    "Natacha Polony": 2.0
+    "Natacha Polony": 2.0,
+    "Teddy Riner": 2.0
    },
    "scenarios": 5,
    "scenarios_used": 1
@@ -1667,9 +1667,9 @@
     "Nicolas Dupont-Aignan": 1.5,
     "Marine Le Pen": 34.0,
     "Éric Zemmour": 2.0,
-    "Teddy Riner": 1.5,
     "Karim Bouamrane": 0.0,
-    "Natacha Polony": 1.0
+    "Natacha Polony": 1.0,
+    "Teddy Riner": 1.5
    },
    "scenarios": 7,
    "scenarios_used": 1
@@ -1839,6 +1839,31 @@
     "Teddy Riner": 1.0
    },
    "scenarios": 1,
+   "scenarios_used": 1
+  },
+  {
+   "pollster": "YouGov",
+   "end_date": "2026-12-15",
+   "sample": 1045,
+   "url": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 13.0,
+    "Fabien Roussel": 2.0,
+    "Marine Tondelier": 2.0,
+    "Raphaël Glucksmann": 12.0,
+    "Gabriel Attal": 3.0,
+    "Édouard Philippe": 6.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 4.0,
+    "David Lisnard": 14.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 32.0,
+    "Éric Zemmour": 4.0,
+    "Teddy Riner": 1.0,
+    "Natacha Polony": 1.0
+   },
+   "scenarios": 6,
    "scenarios_used": 1
   },
   {
