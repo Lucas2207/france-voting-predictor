@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19T11:24+01:00",
+ "fetched": "2026-12-20T11:30+01:00",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
  "polls": [
   {
@@ -1889,6 +1889,29 @@
    },
    "scenarios": 4,
    "scenarios_used": 1
+  },
+  {
+   "pollster": "Harris Interactive",
+   "end_date": "2026-12-17",
+   "sample": 2059,
+   "url": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 18.67,
+    "Fabien Roussel": 1.67,
+    "Raphaël Glucksmann": 10.33,
+    "Gabriel Attal": 5.5,
+    "Édouard Philippe": 7.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 3.33,
+    "David Lisnard": 17.67,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 31.33,
+    "Éric Zemmour": 3.67,
+    "Teddy Riner": 1.0
+   },
+   "scenarios": 3,
+   "scenarios_used": 3
   }
  ],
  "notes": [
