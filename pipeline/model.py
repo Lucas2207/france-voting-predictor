@@ -177,12 +177,20 @@ def daily_media(days, candidates):
     return series
 
 
-def build(polls, days, candidates, today, history_start, dossier_rows=()):
+def build(polls, days, candidates, today, history_start, dossier_rows=(), withdrawals=None, former=()):
+    """Historique des moyennes et projection du jour.
+
+    `withdrawals` : {id: date ISO du retrait} ; la courbe s'arrête ce jour-là (inclus) et la personne
+    sort de la projection. `former` : anciens candidats (absents de `candidates`) tracés jusqu'à leur retrait.
+    """
+    withdrawals = withdrawals or {}
     history = []
     d = history_start
     while d <= today:
         row = {}
-        for c in candidates:
+        for c in [*candidates, *former]:
+            if c["id"] in withdrawals and d.isoformat() > withdrawals[c["id"]]:
+                continue
             avg = poll_average(polls, c["wiki"], d)
             if avg:
                 row[c["id"]] = avg
@@ -194,6 +202,8 @@ def build(polls, days, candidates, today, history_start, dossier_rows=()):
     projection = []
     keys = window_keys(days, dossier_rows, today - timedelta(days=MEDIA_RECENT - 1), today)
     for c in candidates:
+        if c["id"] in withdrawals and withdrawals[c["id"]] <= today.isoformat():
+            continue
         now = poll_average(polls, c["wiki"], today)
         if not now:
             continue

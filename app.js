@@ -2,6 +2,9 @@
  * Schéma de live_data.json (produit par `python -m pipeline`).
  * @typedef {{ id: string, name: string, wiki: string, party: string, badge: string, color: string, main: boolean, aliases: string[], declaration?: string | null }} Candidate
  * @typedef {{ id: string, name: string, badge: string, color: string }} Party
+ * @typedef {{ id: string, date: string, ralliement: string | null, source: string }} Withdrawal
+ * @typedef {{ date: string, soutien: string, soutien_nom: string, candidat: string, accord: string | null, source: string }} Alliance
+ * @typedef {{ withdrawals: Withdrawal[], former_candidates: Candidate[], alliances: Alliance[] }} Campaign
  * @typedef {{ articles_7d: number, share_7d: number, adjustment: number, status: 'ok' | 'trop_peu_articles' }} MediaSignal
  * @typedef {{ id: string, poll_avg: number, poll_lo: number, poll_hi: number, n_polls: number, change_7d: number | null, media: MediaSignal, projected: number, projected_lo: number, projected_hi: number }} Projection
  * @typedef {{ mean: number, lo: number, hi: number, n_polls: number }} PollAverage
@@ -125,6 +128,17 @@ const canvas = (id) => /** @type {HTMLCanvasElement} */ ($(id));
 /** Date et heure au format de la langue (fr : 27/10/2026 22:59). @param {string} stamp « AAAA-MM-JJ HH:MM » */
 const dateTime = (stamp) => new Date(stamp.replace(' ', 'T')).toLocaleString(LOCALES[lang], { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
 /** Date courte ; une date seule est lue à midi pour ne pas glisser d'un jour selon le fuseau. @param {string} iso */
+/** Retraits, anciens candidats et ralliements (config/campagne.json). @returns {Campaign} */
+const campaign = () => Object.assign({ withdrawals: [], former_candidates: [], alliances: [] }, /** @type {any} */ (data).campaign || {});
+const WITHDRAWN_LIGHT = '#7C8798';
+const WITHDRAWN_DARK = '#94A3B8';
+/** Retrait déjà effectif d'un candidat, s'il y en a un. @param {string} id */
+const withdrawalOf = (id) => campaign().withdrawals.find(w => w.id === id && w.date <= data.today);
+/** Nom sans le prénom ni la précision entre parenthèses, pour les étiquettes du graphique. @param {string} name */
+const lastName = (name) => name.replace(/\s*\(.*\)$/, '').split(' ').slice(1).join(' ') || name;
+/** @param {string} id */
+const nameOf = (id) => (candById[id] && candById[id].name) || id;
+
 const shortDate = (iso) => new Date(iso.length === 10 ? iso + 'T12:00:00' : iso).toLocaleDateString(LOCALES[lang], { day: '2-digit', month: 'short' });
 
 async function init() {
@@ -140,7 +154,15 @@ async function init() {
     return;
   }
   data.candidates.forEach(c => { candById[c.id] = c; lightColor[c.id] = c.color; });
+  // Anciens candidats (retirés) : tracés seulement dans le graphique des sondages
+  campaign().former_candidates.forEach(c => { candById[c.id] = c; lightColor[c.id] = c.color; });
   darkColor = await loadDarkColors();
+  // Candidats retirés : en gris dans tous les graphiques
+  Object.values(candById).filter(c => withdrawalOf(c.id)).forEach(c => {
+    lightColor[c.id] = WITHDRAWN_LIGHT;
+    darkColor[c.id] = WITHDRAWN_DARK;
+    c.color = WITHDRAWN_LIGHT;
+  });
   (data.parties || []).forEach(p => { partyById[p.id] = p; });
 
   // Le président en exercice n'est jamais compté dans les totaux de parti (pas de case à cocher)
@@ -187,7 +209,7 @@ function applyTheme(isDark, redraw) {
   GRID = isDark ? '#334155' : '#EEF0F3';
   INK = isDark ? '#E2E8F0' : '#334155';
   MUTED = isDark ? '#94A3B8' : '#64748B';
-  (data.candidates || []).forEach(c => { c.color = isDark && darkColor[c.id] ? darkColor[c.id] : lightColor[c.id]; });
+  [...(data.candidates || []), ...campaign().former_candidates].forEach(c => { c.color = isDark && darkColor[c.id] ? darkColor[c.id] : lightColor[c.id]; });
   document.querySelectorAll('[data-theme-icon]').forEach(el => {
     const icon = /** @type {HTMLElement} */ (el);
     icon.classList.toggle('hidden', icon.dataset.themeIcon === (isDark ? 'sun' : 'moon'));
@@ -462,7 +484,7 @@ function updatePickerCount(/** @type {string} */ chart) {
 
 /** @returns {{ key: string, label: string, color: string, badge: string }[]} */
 function candidateOptions() {
-  return data.candidates.map(c => ({ key: `cand:${c.id}`, label: c.name, color: c.color, badge: c.badge }));
+  return data.candidates.map(c => ({ key: `cand:${c.id}`, label: c.name, color: c.color, badge: withdrawalOf(c.id) ? `${c.badge} ✕` : c.badge }));
 }
 
 /** @returns {{ key: string, label: string, color: string, badge: string }[]} */
@@ -496,7 +518,9 @@ function buildPickers() {
   const mount = (/** @type {string} */ chart, /** @type {{ key: string, label: string, color: string, badge: string }[]} */ options, /** @type {(key: string) => boolean} */ isMain) => {
     $(`pick-${chart}`).innerHTML = chartPicker(chart, options, isMain);
   };
-  mount('pollChart', candidates, mainCandidate);
+  const former = campaign().former_candidates.map(c => ({ key: `cand:${c.id}`, label: c.name, color: c.color, badge: `${c.badge} ✕` }));
+  // Les candidats retirés sont cochés d'office ici : leur courbe s'arrête au retrait
+  mount('pollChart', [...candidates, ...former], key => mainCandidate(key) || !!withdrawalOf(key.slice(5)));
   mount('followersCandChart', candidates, mainCandidate);
   mount('followersPartyChart', parties, everything);
   mount('ytCandChart', candidates, mainCandidate);
@@ -758,8 +782,90 @@ function pushDeclaration(sets, c, keys, values) {
   if (marker) sets.push(marker);
 }
 
+/**
+ * Repères de campagne sur le graphique des sondages : ✕ au dernier point d'un candidat retiré (et trait
+ * pointillé vers le candidat qu'il rallie), ★ sur la courbe d'un candidat le jour d'un ralliement.
+ * @param {any[]} datasets
+ * @param {Candidate[]} cands  candidats affichés
+ * @param {string[]} labels
+ * @param {(id: string) => (number | null)[]} valuesOf
+ */
+function pushCampaignMarkers(datasets, cands, labels, valuesOf) {
+  const shown = new Set(cands.map(c => c.id));
+  const at = (/** @type {string} */ id, /** @type {string} */ day) => {
+    const values = valuesOf(id);
+    let i = -1;
+    labels.forEach((d, j) => { if (d <= day && values[j] != null) i = j; });
+    return i < 0 ? null : { i, v: /** @type {number} */ (values[i]) };
+  };
+  campaign().withdrawals.filter(w => shown.has(w.id)).forEach(w => {
+    const c = candById[w.id];
+    const p = at(w.id, w.date);
+    if (!c || !p || w.date < labels[0] || !withdrawalOf(w.id)) return;  // retrait hors de la période affichée
+    datasets.push({ label: '_retrait', _retrait: w, _at: p.i,
+                    _text: `✕ ${lastName(c.name)} · ${shortDate(w.date)}${w.ralliement ? ` → ${lastName(nameOf(w.ralliement))}` : ''}`,
+                    data: labels.map((_, j) => (j === p.i ? p.v : null)), showLine: false,
+                    pointStyle: 'crossRot', pointRadius: 8, pointHoverRadius: 10, borderWidth: 3, borderColor: c.color, backgroundColor: c.color });
+    const ally = w.ralliement && shown.has(w.ralliement) ? at(w.ralliement, w.date) : null;
+    if (ally && ally.i === p.i) {
+      datasets.push({ label: '_lien', data: [{ x: labels[p.i], y: p.v }, { x: labels[p.i], y: ally.v }], borderColor: c.color,
+                      borderDash: [4, 4], borderWidth: 1.5, pointRadius: 0, pointHoverRadius: 0, fill: false });
+    }
+  });
+  campaign().alliances.filter(a => shown.has(a.candidat)).forEach(a => {
+    const c = candById[a.candidat];
+    const p = at(a.candidat, a.date);
+    if (!c || !p || labels[p.i] !== a.date) return;
+    datasets.push({ label: '_alliance', _alliance: a, _at: p.i,
+                    // Ralliement d'un candidat retiré : déjà écrit sur l'étiquette de son retrait
+                    _text: withdrawalOf(a.soutien) && shown.has(a.soutien) ? '' : `★ ${lastName(a.soutien_nom)} · ${shortDate(a.date)} → ${lastName(c.name)}`,
+                    data: labels.map((_, j) => (j === p.i ? p.v : null)), showLine: false,
+                    pointStyle: 'star', pointRadius: 9, pointHoverRadius: 11, borderWidth: 2, borderColor: c.color, backgroundColor: '#FFFFFF' });
+  });
+}
+
+const LABEL_ROW = 16;
+/** Écrit au-dessus du graphique chaque retrait et ralliement (une ligne chacun), avec un trait vertical à sa date. */
+const campaignLabels = {
+  id: 'campaignLabels',
+  afterDatasetsDraw(/** @type {any} */ chart) {
+    const { ctx, chartArea: area, scales } = chart;
+    const marks = chart.data.datasets.filter((/** @type {any} */ ds) => ds._text);
+    ctx.save();
+    ctx.font = '600 11px sans-serif';
+    ctx.textBaseline = 'middle';
+    marks.forEach((/** @type {any} */ ds, /** @type {number} */ row) => {
+      const x = scales.x.getPixelForValue(ds._at);
+      const y = area.top - (marks.length - row) * LABEL_ROW + LABEL_ROW / 2 - 2;
+      const width = ctx.measureText(ds._text).width;
+      const left = Math.max(area.left, Math.min(x - width / 2, area.right - width));
+      ctx.strokeStyle = hexA(MUTED, 0.45);
+      ctx.setLineDash([2, 3]);
+      ctx.beginPath(); ctx.moveTo(x, y + LABEL_ROW / 2); ctx.lineTo(x, area.bottom); ctx.stroke();
+      ctx.fillStyle = INK;
+      ctx.fillText(ds._text, left, y);
+    });
+    ctx.restore();
+  },
+};
+
+/** Liste datée des retraits et ralliements, sous le graphique des sondages. */
+function renderCampaignList() {
+  const items = [
+    ...campaign().withdrawals.map(w => ({ date: w.date, html: `<span class="font-bold">✕</span> ${esc(t('campaign.withdrawal', { name: nameOf(w.id) }))}${w.ralliement ? ' — ' + esc(t('campaign.rallies', { to: nameOf(w.ralliement) })) : ''}` })),
+    ...campaign().alliances.map(a => ({ date: a.date, html: `<span class="font-bold">★</span> ${esc(allianceText(a))}${a.source.startsWith('http') ? ` <a class="text-indigo-600 hover:underline" href="${esc(a.source)}" target="_blank" rel="noopener">${esc(t('campaign.source'))}</a>` : ''}` })),
+  ].sort((x, y) => y.date.localeCompare(x.date));
+  const el = $('pollCampaign');
+  if (!el) return;
+  el.innerHTML = items.length ? `<h3 class="text-xs font-bold text-slate-700">${esc(t('campaign.title'))}</h3>
+    <ul class="mt-1 space-y-0.5 text-[11px] text-slate-600">${items.map(i => `<li><span class="text-slate-400">${esc(shortDate(i.date))}</span> · ${i.html}</li>`).join('')}</ul>` : '';
+}
+
+/** @param {Alliance} a */
+const allianceText = (a) => t(a.accord ? 'campaign.allianceAccord' : 'campaign.alliance', { who: a.soutien_nom, to: nameOf(a.candidat), accord: a.accord || '' });
+
 function renderPollChart() {
-  const cands = data.candidates.filter(c => picked('pollChart').has(`cand:${c.id}`));
+  const cands = [...data.candidates, ...campaign().former_candidates].filter(c => picked('pollChart').has(`cand:${c.id}`));
   const single = cands.length === 1;
   const hist = data.history;
   const labels = hist.map(h => h.date);
@@ -777,7 +883,7 @@ function renderPollChart() {
     datasets.push({
       label: c.name, data: hist.map(h => h.polls[c.id]?.mean ?? null),
       borderColor: c.color, backgroundColor: c.color, borderWidth: single ? 4 : 2.5, pointRadius: 0,
-      pointHoverRadius: 5, tension: 0.25, spanGaps: true,
+      pointHoverRadius: 5, tension: 0.25, spanGaps: true, borderDash: withdrawalOf(c.id) ? [6, 4] : [],
     });
     pushDeclaration(datasets, c, labels, hist.map(h => h.polls[c.id]?.mean ?? null));
     if (single) {
@@ -801,11 +907,13 @@ function renderPollChart() {
     }
   });
 
+  pushCampaignMarkers(datasets, cands, labels, id => hist.map(h => h.polls[id]?.mean ?? null));
+  renderCampaignList();
+
   if (charts.poll) charts.poll.destroy();
-  charts.poll = newChart(canvas('pollChart'), {
-    type: 'line', data: { labels, datasets },
-    options: lineOptions('%', { legend: true, tooltipLabel: (/** @type {any} */ item) => ` ${item.dataset.label} : ${fmt(item.parsed.y)} %` }),
-  });
+  const options = lineOptions('%', { legend: true, tooltipLabel: (/** @type {any} */ item) => ` ${item.dataset.label} : ${fmt(item.parsed.y)} %` });
+  options.layout = { padding: { top: datasets.filter(ds => ds._text).length * LABEL_ROW } };
+  charts.poll = newChart(canvas('pollChart'), { type: 'line', data: { labels, datasets }, options, plugins: [campaignLabels] });
 }
 
 /** Émissions Radio France par mois et par candidat (candidat au moins un thème), sous la matrice. */
@@ -1005,7 +1113,13 @@ function lineOptions(unit, { legend, tickFormat, tooltipLabel, tooltipAfter }) {
             const decl = (items[0]?.chart?.data.datasets || [])
               .filter((/** @type {any} */ ds) => ds._decl && ds.data[index] != null)
               .map((/** @type {any} */ ds) => '▲ ' + t('decl.marker', { name: ds._decl.name, date: shortDate(ds._decl.declaration) }));
-            return [...ev, ...decl].join('\n');
+            const datasets = items[0]?.chart?.data.datasets || [];
+            const retraits = datasets.filter((/** @type {any} */ ds) => ds._retrait && ds.data[index] != null)
+              .map((/** @type {any} */ ds) => '✕ ' + t('campaign.withdrawal', { name: nameOf(ds._retrait.id) })
+                + (ds._retrait.ralliement ? ' — ' + t('campaign.rallies', { to: nameOf(ds._retrait.ralliement) }) : ''));
+            const alliances = datasets.filter((/** @type {any} */ ds) => ds._alliance && ds.data[index] != null)
+              .map((/** @type {any} */ ds) => '★ ' + allianceText(ds._alliance));
+            return [...ev, ...decl, ...retraits, ...alliances].join('\n');
           },
         },
       },

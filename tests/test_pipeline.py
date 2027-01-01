@@ -78,6 +78,26 @@ class PollParserTest(unittest.TestCase):
         self.assertGreater(avg["hi"], avg["mean"])
 
 
+class WithdrawalTest(unittest.TestCase):
+    """La courbe d'un candidat retiré s'arrête le jour du retrait ; il sort de la projection."""
+    polls = [{"pollster": "Ifop", "end_date": "2026-12-01", "sample": 1000,
+              "scores": {"A": 20.0, "B": 5.0}}]
+    cands = [{"id": "a", "wiki": "A"}]
+    former = [{"id": "b", "wiki": "B"}]
+
+    def test_line_stops_on_withdrawal_day(self):
+        history, projection = model.build(self.polls, {}, self.cands, date(2026, 12, 5), date(2026, 12, 1),
+                                          withdrawals={"b": "2026-12-03"}, former=self.former)
+        with_b = [h["date"] for h in history if "b" in h["polls"]]
+        self.assertEqual(with_b, ["2026-12-01", "2026-12-02", "2026-12-03"])
+        self.assertEqual([p["id"] for p in projection], ["a"])
+
+    def test_withdrawn_candidate_leaves_projection(self):
+        _, projection = model.build(self.polls, {}, self.cands, date(2026, 12, 5), date(2026, 12, 1),
+                                    withdrawals={"a": "2026-12-04"})
+        self.assertEqual(projection, [])
+
+
 class MediaModelTest(unittest.TestCase):
     def _days(self, recent_tone, base_tone, n=10):
         days = {}

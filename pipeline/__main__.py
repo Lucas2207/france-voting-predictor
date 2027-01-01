@@ -24,6 +24,7 @@ OWN_VIDEOS_FILE = DATA / "own_videos.json"
 MEDIAMETRIE_FILE = DATA / "mediametrie.json"
 YOUTUBE_CHANNELS = Path("config/youtube_channels.json")
 PARTIES_FILE = Path("config/parties.json")
+CAMPAIGN_FILE = Path("config/campagne.json")
 OUTPUT = Path("live_data.json")
 START_DATE = date(2026, 7, 1)  # période couverte : presse, vidéos et audiences depuis cette date
 CLAUDE_CALL_BUDGET = int(os.environ.get("CLAUDE_CALL_BUDGET", "150"))  # appels à Claude par exécution
@@ -242,9 +243,12 @@ def main():
     survey = _load(Path("data/medias_candidats.json"), {"rows": []})
     # Liste des entretiens repérés : pour nous seulement, pas publiée sur la page
     _save(Path("data/local/entretiens_reperes.json"), {"entretiens": interview_titles.find_interviews(days, candidates)})
+    campaign = _load(CAMPAIGN_FILE, {"retraits": [], "anciens_candidats": [], "alliances": []})
     history, projection = model.build(poll_data["polls"], days, candidates, today,
                                       history_start=today - timedelta(days=HISTORY_DAYS),
-                                      dossier_rows=survey["rows"])
+                                      dossier_rows=survey["rows"],
+                                      withdrawals={r["id"]: r["date"] for r in campaign["retraits"]},
+                                      former=campaign["anciens_candidats"])
     wiki_events = [{
         "date": n["date"], "title": n["text"], "description": "", "category": "campagne",
         "candidates": [], "origin": "wikipedia",
@@ -288,6 +292,8 @@ def main():
         "today": today.isoformat(),
         "candidates": candidates,
         "projection": projection,
+        "campaign": {"withdrawals": campaign["retraits"], "former_candidates": campaign["anciens_candidats"],
+                     "alliances": campaign["alliances"]},
         "history": history,
         "polls": [p for p in poll_data["polls"] if p["end_date"] >= (today - timedelta(days=HISTORY_DAYS)).isoformat()],
         "media_daily": model.daily_media(days, candidates),

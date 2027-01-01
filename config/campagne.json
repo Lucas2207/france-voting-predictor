@@ -1,0 +1,56 @@
+{
+  "_doc": "Événements de campagne qui modifient le graphique des sondages. 'retraits' : la courbe d'un candidat s'arrête le jour de son retrait (date incluse), un repère ✕ le signale, et il sort de la projection ; 'ralliement' = id du candidat qu'il soutient, ou null. 'anciens_candidats' : personnes absentes de candidates.json (retirées) dont on trace quand même les intentions de vote jusqu'au retrait ; 'wiki' = nom exact dans le tableau des sondages Wikipédia. 'alliances' : ralliement d'une personnalité ou d'un parti à un candidat ; un repère est placé sur la courbe du candidat soutenu à cette date. Chaque entrée cite sa source.",
+  "retraits": [
+    {
+      "id": "ruffin",
+      "date": "2026-11-21",
+      "ralliement": null,
+      "source": "Annotation du tableau des sondages (Wikipédia) : « François Ruffin, président de Debout ! (D!), retire sa candidature (21/11/2026) » ; sans soutenir d'autre candidat (LCP, https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de)"
+    },
+    {
+      "id": "tondelier",
+      "date": "2026-12-13",
+      "ralliement": "melenchon",
+      "source": "Annotation du tableau des sondages (Wikipédia), 13/12/2026 ; France 24, 10/12/2026"
+    }
+  ],
+  "anciens_candidats": [
+    {
+      "id": "tondelier",
+      "name": "Marine Tondelier",
+      "wiki": "Marine Tondelier",
+      "party": "Les Écologistes",
+      "badge": "LE",
+      "color": "#2F7D32",
+      "main": true,
+      "declaration": "2025-10-22",
+      "source_statut": "Candidature annoncée le 22 octobre 2025 dans le cadre d'une primaire à gauche (annotation Wikipédia) ; retrait le 13 décembre 2026 en faveur de Jean-Luc Mélenchon."
+    }
+  ],
+  "alliances": [
+    {
+      "date": "2026-08-24",
+      "soutien": "jadot",
+      "soutien_nom": "Yannick Jadot",
+      "candidat": "glucksmann",
+      "accord": null,
+      "source": "https://www.cnews.fr/france/2026-08-24/presidentielle-2027-lecologiste-yannick-jadot-annonce-son-ralliement-raphael"
+    },
+    {
+      "date": "2026-12-03",
+      "soutien": "bouamrane",
+      "soutien_nom": "Karim Bouamrane",
+      "candidat": "glucksmann",
+      "accord": null,
+      "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rallie-raphael-glucksmann"
+    },
+    {
+      "date": "2026-12-13",
+      "soutien": "tondelier",
+      "soutien_nom": "Marine Tondelier (Les Écologistes)",
+      "candidat": "melenchon",
+      "accord": "Les Écologistes – LFI",
+      "source": "https://www.france24.com/fr/france/20261210-france-presidentielle-2027-les-ecologistes-se-prononcent-accord-coalition-la-france-insoumise-tondelier-melenchon"
+    }
+  ]
+}
